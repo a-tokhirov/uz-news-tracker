@@ -73,13 +73,15 @@ def main() -> int:
     # 2. screen headlines in batches ------------------------------------------------
     ai = make_ai(cfg)
     relevant = []
+    api_failed = False
     try:
         for batch in chunks(new_items, cfg.batch_size):
             try:
                 results = ai.classify(batch)
             except Exception as e:  # noqa: BLE001
                 log.error("classification failed, will retry these next run: %s", e)
-                exit_code = 1
+                status["api_error"] = {"at": iso(run_started), "message": str(e)[:300]}
+                api_failed = True  # reported once a day in the digest, not as a failed run every 30 min
                 break
             for it in batch:
                 r = results.get(it["id"])
@@ -99,6 +101,8 @@ def main() -> int:
                     )
                     relevant.append(it)
         log.info("%d new headlines, %d relevant", len(new_items), len(relevant))
+        if not api_failed:
+            status.pop("api_error", None)
 
         # 3. read and analyse relevant articles ---------------------------------------
         recent_alerts = store.load_alerts()

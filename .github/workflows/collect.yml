@@ -2,16 +2,14 @@ name: Collect news
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes (off the hour, when GitHub is less busy)
-  workflow_dispatch:          # "Run workflow" button for manual runs
+    - cron: "7,37 * * * *"   # every 30 minutes
+  workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: news-tracker        # never let two runs overlap (collect and digest share this)
+  group: news-tracker        # collect and digest never overlap
   cancel-in-progress: false
 
 jobs:
@@ -36,7 +34,6 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          PAGES_URL: ${{ vars.PAGES_URL }}
         run: python collect.py
 
       - name: Save data to the repository
@@ -49,30 +46,3 @@ jobs:
           git commit -q -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
           exit 1
-
-      - uses: actions/configure-pages@v5
-        if: always()
-      - uses: actions/upload-pages-artifact@v3
-        if: always()
-        with:
-          path: docs
-
-  # Publishing runs as its own job after the files are fully uploaded (GitHub's recommended setup),
-  # with one automatic retry, because GitHub's Pages service occasionally isn't ready on the first try.
-  deploy:
-    needs: collect
-    if: always() && needs.collect.result != 'cancelled'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.second.outputs.page_url || steps.first.outputs.page_url }}
-    steps:
-      - id: first
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-      - if: steps.first.outcome == 'failure'
-        run: sleep 45
-      - id: second
-        if: steps.first.outcome == 'failure'
-        uses: actions/deploy-pages@v4

@@ -86,7 +86,6 @@ def main() -> None:
         TRACKER_FIXTURES=str(fx),
         TRACKER_DATA_DIR=str(tmp / "data"),
         TRACKER_STATE_DIR=str(tmp / "state"),
-        PAGES_URL="https://example.github.io/uz-news-tracker/",
     )
 
     p = run("collect.py", env)
@@ -114,6 +113,25 @@ def main() -> None:
     assert p.returncode == 0, "digest failed"
     digests = json.loads((tmp / "data" / "digests.json").read_text())
     assert digests and digests[0]["count"] == len(articles)
+
+    # a second scheduled run the same morning must not send again
+    p = run("digest.py", env)
+    assert p.returncode == 0 and "already sent" in p.stderr, "second digest run should skip"
+    # a manual run always sends
+    p = run("digest.py", dict(env, FORCE_DIGEST="true"))
+    assert p.returncode == 0 and "already sent" not in p.stderr, "forced digest should send"
+
+    # when the AI credit has run out, the digest carries a warning
+    st = json.loads((tmp / "data" / "status.json").read_text())
+    st["api_error"] = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                       "message": "Your credit balance is too low to access the Anthropic API."}
+    (tmp / "data" / "status.json").write_text(json.dumps(st))
+    for f in (ROOT / "out").glob("digest-*.html"):
+        f.unlink()
+    p = run("digest.py", dict(env, FORCE_DIGEST="true"))
+    html = next((ROOT / "out").glob("digest-*.html")).read_text()
+    assert "credit has run out" in html, "credit warning missing from digest"
+    assert "Full archive" not in html, "emails should no longer link to a web page"
 
     out = ROOT / "out"
     emails = sorted(out.glob("*.html"))

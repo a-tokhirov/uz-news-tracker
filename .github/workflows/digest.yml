@@ -1,14 +1,17 @@
 name: Daily digest
 
+# Four attempts every morning (Tashkent = UTC+5). GitHub occasionally drops or delays a scheduled run;
+# the first attempt that sends the email records it, and the later ones see that and stop immediately.
 on:
   schedule:
-    - cron: "40 2 * * *"   # 02:40 UTC = 07:40 Tashkent; GitHub queues can add 10-30 min, so it lands around 08:00
-  workflow_dispatch:
+    - cron: "40 2 * * *"   # ~07:40 Tashkent (usually lands 07:45-08:10)
+    - cron: "25 3 * * *"   # 08:25 backup
+    - cron: "10 4 * * *"   # 09:10 backup
+    - cron: "15 5 * * *"   # 10:15 last backup
+  workflow_dispatch:        # manual run: always sends
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: news-tracker
@@ -36,7 +39,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          PAGES_URL: ${{ vars.PAGES_URL }}
+          FORCE_DIGEST: ${{ github.event_name == 'workflow_dispatch' }}
         run: python digest.py
 
       - name: Save data to the repository
@@ -49,30 +52,3 @@ jobs:
           git commit -q -m "digest: $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
           exit 1
-
-      - uses: actions/configure-pages@v5
-        if: always()
-      - uses: actions/upload-pages-artifact@v3
-        if: always()
-        with:
-          path: docs
-
-  # Publishing runs as its own job after the files are fully uploaded (GitHub's recommended setup),
-  # with one automatic retry, because GitHub's Pages service occasionally isn't ready on the first try.
-  deploy:
-    needs: digest
-    if: always() && needs.digest.result != 'cancelled'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.second.outputs.page_url || steps.first.outputs.page_url }}
-    steps:
-      - id: first
-        uses: actions/deploy-pages@v4
-        continue-on-error: true
-      - if: steps.first.outcome == 'failure'
-        run: sleep 45
-      - id: second
-        if: steps.first.outcome == 'failure'
-        uses: actions/deploy-pages@v4

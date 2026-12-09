@@ -95,16 +95,24 @@ def render_alert(items: list[dict], tz: str, pages_url: str | None) -> tuple[str
     return subject, html, text
 
 
-def render_digest(digest: dict | None, articles: list[dict], date_label: str, tz: str, pages_url: str | None):
+def render_digest(digest: dict | None, articles: list[dict], date_label: str, tz: str, pages_url: str | None,
+                  warning: str | None = None):
     kicker = f"Daily digest · {date_label}"
     subject = f"Uzbekistan Economy: {date_label}"
     if not articles:
         body = f"<p {P}>Nothing relevant to the economy, markets or infrastructure in the last 24 hours.</p>"
+        if warning:
+            body = f'<p style="font-size:16px;line-height:1.5;color:#8a1c1c;background:#fdecea;padding:12px 14px;margin:0 0 22px;">&#9888; {escape(warning)}</p>' + body
         return subject + " (quiet day)", _page(kicker, "Uzbekistan Economy", body, _footer(pages_url, "")), \
             "No relevant stories in the last 24 hours."
 
     by_id = {a["id"]: a for a in articles}
     sections, text, used = [], [], set()
+    banner = ""
+    if warning:
+        banner = (f'<p style="font-size:16px;line-height:1.5;color:#8a1c1c;background:#fdecea;'
+                  f'padding:12px 14px;margin:0 0 22px;">&#9888; {escape(warning)}</p>')
+        text.append("WARNING: " + warning)
 
     if digest and digest.get("day_in_brief"):
         sections.append(f"<h2 {H2}>Today</h2><p {P}>{escape(digest['day_in_brief'])}</p>")
@@ -147,7 +155,7 @@ def render_digest(digest: dict | None, articles: list[dict], date_label: str, tz
             text.extend(f"- {a['title_en']} ({a['source_name']}) {a['url']}" for a in groups[cat])
         sections.append("".join(parts))
 
-    html = _page(kicker, "Uzbekistan Economy", RULE.join(sections),
+    html = _page(kicker, "Uzbekistan Economy", banner + RULE.join(sections),
                  _footer(pages_url, f"{len(articles)} relevant stories in the last 24 hours."))
     return subject, html, "\n\n".join(text)
 

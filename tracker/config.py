@@ -63,11 +63,7 @@ def _pages_url_from_env() -> str | None:
     explicit = os.getenv("PAGES_URL")
     if explicit:
         return explicit.rstrip("/") + "/"
-    repo = os.getenv("GITHUB_REPOSITORY")  # set automatically inside GitHub Actions
-    if repo and "/" in repo:
-        owner, name = repo.split("/", 1)
-        return f"https://{owner.lower()}.github.io/{name}/"
-    return None
+    return None  # no public web page: emails carry no archive link
 
 
 def load_config() -> Config:
