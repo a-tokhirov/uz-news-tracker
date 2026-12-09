@@ -80,6 +80,7 @@ def main() -> int:
             "count": len(articles),
             "day_in_brief": (digest or {}).get("day_in_brief", ""),
             "top_stories": (digest or {}).get("top_stories", []),
+            "numbers": (digest or {}).get("numbers", []),
             "watch": (digest or {}).get("watch", []),
         }
     )
