@@ -207,14 +207,22 @@ class ClaudeAI:
         self.usage = {"input_tokens": 0, "output_tokens": 0}
 
     def _call(self, model: str, system: str, tool: dict, user: str, max_tokens: int) -> dict:
-        resp = self.client.messages.create(
-            model=model,
-            max_tokens=max_tokens,
-            system=system,
-            tools=[tool],
-            tool_choice={"type": "tool", "name": tool["name"]},
-            messages=[{"role": "user", "content": user}],
-        )
+        import anthropic
+
+        args = dict(model=model, max_tokens=max_tokens, tools=[tool], messages=[{"role": "user", "content": user}])
+        try:
+            resp = self.client.messages.create(
+                system=system, tool_choice={"type": "tool", "name": tool["name"]}, **args
+            )
+        except anthropic.BadRequestError as e:
+            # Some models (e.g. Sonnet 5.5) don't accept a forced tool choice. Ask instead.
+            if "tool_choice" not in str(e):
+                raise
+            resp = self.client.messages.create(
+                system=system + f"\n\nAnswer ONLY by calling the {tool['name']} tool. Do not reply in plain text.",
+                tool_choice={"type": "auto"},
+                **args,
+            )
         self.usage["input_tokens"] += resp.usage.input_tokens
         self.usage["output_tokens"] += resp.usage.output_tokens
         for block in resp.content:
@@ -271,7 +279,7 @@ class ClaudeAI:
         ]
         user = f"Digest date: {date_label}\nStories (one JSON object per line):\n" + "\n".join(lines)
         return self._call(
-            self.cfg.models["digest"], _system(self.cfg, DIGEST_RULES), DIGEST_TOOL, user, max_tokens=3000
+            self.cfg.models["digest"], _system(self.cfg, DIGEST_RULES), DIGEST_TOOL, user, max_tokens=8000
         )
 
 
