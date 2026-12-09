@@ -2,10 +2,71 @@
  {
   "date": "2026-12-09",
   "label": "Wed 09 Dec 2026",
-  "created": "2026-12-09T13:09:54Z",
+  "created": "2026-12-09T13:11:22Z",
   "count": 44,
-  "day_in_brief": "",
-  "top_stories": [],
-  "watch": []
+  "day_in_brief": "The 2027 budget dominated the day. Parliament passed it in first reading on 9 December. State revenue is projected to fall 5.9% to 416 trn sums on conservative gold assumptions, and spending rises to 464.7 trn sums. The consolidated deficit widens from 1.5% of GDP in 2026 to 2.7% in 2027. Borrowing ceilings rise about 48%, to 133 trn sums, and domestic and external limits are merged. The Audit Chamber warned about external debt. Reserves fell to $58.7bn, the lowest in 12–14 months, on a gold price drop. Gold is about 90% of reserves, and the FX portion is $5.42bn. In capital markets, Uzum placed a $206m sum-denominated three-year Eurobond at 17.25%, the first Eurobond from a non-bank private company in Uzbekistan. The CBU issued the country's first Islamic banking licence, to Open Bank. JBIC signed a transport MoU and expressed interest in financing the $5bn Tashkent airport PPP.",
+  "top_stories": [
+   {
+    "id": "b58881f02a8bb302",
+    "headline": "Uzum places $206m sum-denominated Eurobond in Vienna at 17.25%",
+    "take": "Uzum upsized the three-year Eurobond from a $150m target on demand mostly from large US institutional investors. The coupon is below the 18% on its September domestic bond. It is the first Eurobond from a non-bank private Uzbek issuer, so it sets a precedent for other corporate issuers of sum-denominated paper abroad."
+   },
+   {
+    "id": "0f688892ff668c66",
+    "headline": "2027 budget: revenues fall, deficit widens to 2.7% of GDP; passed in first reading",
+    "take": "Consolidated revenue is projected at about 570 trn sums, down 6.7%, and the state budget at 416 trn sums, down 5.9%. The consolidated deficit is forecast at 2.7% of GDP, and public debt at 24.7% of GDP at end-2026. Parliament approved the bill in first reading on 9 December, assuming 7% growth and 6% inflation. Core tax rates are unchanged, and the plan relies on growth, formalisation and FDI to deliver revenue.",
+    "also_ids": [
+     "0d30f5186d932147",
+     "18cf1db3e1b9ec25",
+     "29f470ef7bbb2115",
+     "48abc2a648e3e9ee",
+     "8269d16619cbf716",
+     "b7c4673fbb120519"
+    ]
+   },
+   {
+    "id": "34983826e4bd127c",
+    "headline": "2027 borrowing ceilings up ~48% to 133 trn sums; domestic and external limits merged",
+    "take": "The draft sets 85 trn sums for budget support, $4bn for external investment-project borrowing and $6bn for new PPP commitments. The Audit Chamber warns that merging the limits risks a sharp rise in external debt. It also says debt service will reach 23.6% of revenue by 2029, and that under 10% of funds have been disbursed on 25 projects worth $2.9bn. This points to a larger sovereign and PPP funding pipeline for IFIs, banks and Eurobond markets.",
+    "also_ids": [
+     "d5e98a1e35f00962",
+     "120835327bf93f41"
+    ]
+   },
+   {
+    "id": "b24175a511e0d0d2",
+    "headline": "Reserves fall to $58.7bn, a 12–14-month low, on gold price slide",
+    "take": "Reserves fell $4.89bn in November, and the CBU attributes about $4.7bn of that to the gold price. They have declined for three straight months, by $13.4bn in total. FX holdings are only $5.42bn. The buffer is exposed to gold valuation, and gold exports have stalled.",
+    "also_ids": [
+     "0dd6be37b23b8cb9",
+     "a21db8a4f4e9be76"
+    ]
+   },
+   {
+    "id": "e30785dcd71fedc8",
+    "headline": "JBIC signs transport MoU, eyes financing for $5bn Tashkent airport PPP",
+    "take": "The MoU covers roads, rail, urban transit, aircraft fleet renewal and logistics. The parties discussed financing without state guarantees, and JBIC confirmed interest in the airport PPP. The airport consortium is Vision Invest, Sojitz, Incheon and Uzbekistan Airports. No amounts or terms are disclosed yet."
+   },
+   {
+    "id": "b3bd5c233b6982d9",
+    "headline": "Senate approves escrow-based shared construction law",
+    "take": "Buyer funds go into escrow at authorised banks with deposit insurance cover and are released only after handover. Only registered specialised developers may raise funds. This creates a new funding base and lending segment for banks and shuts weaker developers out of pre-sale financing. Implementing rules and the developer registry will determine the impact.",
+    "also_ids": [
+     "ee5b3bd4e91e6781",
+     "28d0a230a9aff8e6"
+    ]
+   },
+   {
+    "id": "ec92ee9ef31f465b",
+    "headline": "CBU grants first Islamic banking licence to Open Bank",
+    "take": "Licence No 1-I is the first issued under Article 51 of the Banking Law. It opens a licensed route for Islamic finance and could attract Gulf funding. Other banks may follow with their own applications."
+   }
+  ],
+  "watch": [
+   "Second and third readings of the 2027 budget bill, including whether the merged borrowing ceiling survives the Audit Chamber's objections",
+   "Gold price direction and the 1 January reserves print",
+   "Terms of JBIC and other lenders' participation in the Tashkent airport PPP",
+   "Implementing regulations for escrow accounts and the 5% excise rise from 1 April 2027, plus the Tax Committee overhaul due by end-January"
+  ]
  }
 ]
