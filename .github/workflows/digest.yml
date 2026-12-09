@@ -8,7 +8,12 @@ on:
     - cron: "25 3 * * *"   # 08:25 backup
     - cron: "10 4 * * *"   # 09:10 backup
     - cron: "15 5 * * *"   # 10:15 last backup
-  workflow_dispatch:        # manual run: always sends
+  workflow_dispatch:        # started from outside (e.g. a timer service) or by hand
+    inputs:
+      force:
+        description: "Send even if today's digest already went out"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,7 +44,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          FORCE_DIGEST: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE_DIGEST: ${{ inputs.force == true }}
         run: python digest.py
 
       - name: Save data to the repository
