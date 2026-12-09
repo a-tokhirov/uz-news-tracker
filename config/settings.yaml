@@ -1,0 +1,20 @@
+# Tracker settings. Secrets (API key, email password) are NOT stored here:
+# they go in GitHub -> Settings -> Secrets and variables -> Actions.
+
+timezone: Asia/Tashkent
+
+models:
+  classify: claude-haiku-5-5   # reads every headline, decides what's relevant
+  analyze: claude-haiku-5-5    # reads the full text of relevant articles
+  digest: claude-sonnet-5-5    # writes the daily digest (one call a day)
+
+thresholds:
+  min_importance: 5        # stories scored below this (1-10) are dropped
+  deep_min: 5              # at or above this, the full article is read and analysed
+  alert_min: 8             # at or above this, an instant email alert goes out
+  alert_max_age_hours: 6   # never alert on stories older than this
+
+batch_size: 30             # headlines per AI call when classifying
+max_item_age_days: 3       # ignore feed items older than this (stops a backlog on day one)
+archive_days: 365          # how long stories stay on the web archive
+article_chars: 6000        # how much article text the AI reads per story

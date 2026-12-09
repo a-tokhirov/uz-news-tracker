@@ -1,0 +1,297 @@
+"""The AI layer: classify headlines, analyse full articles, write the daily digest.
+
+All three calls force the model to answer through a tool with a JSON schema, so the
+output is always machine-readable.
+"""
+from __future__ import annotations
+
+import json
+import logging
+import re
+
+from .config import CATEGORIES, Config
+
+log = logging.getLogger("ai")
+
+CATEGORY_KEYS = list(CATEGORIES.keys())
+
+# --------------------------------------------------------------------------- schemas
+CLASSIFY_TOOL = {
+    "name": "record_classifications",
+    "description": "Record a relevance decision for EVERY news item provided, in the same order.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "items": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "id": {"type": "string"},
+                        "relevant": {"type": "boolean"},
+                        "category": {"type": "string", "enum": CATEGORY_KEYS},
+                        "importance": {"type": "integer", "minimum": 1, "maximum": 10},
+                        "title_en": {
+                            "type": "string",
+                            "description": "Plain English headline. Only when relevant.",
+                        },
+                        "summary_en": {
+                            "type": "string",
+                            "description": "One factual English sentence from the title and snippet. Only when relevant.",
+                        },
+                    },
+                    "required": ["id", "relevant", "category", "importance"],
+                },
+            }
+        },
+        "required": ["items"],
+    },
+}
+
+ANALYZE_TOOL = {
+    "name": "record_analysis",
+    "description": "Record the analysis of one news article.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "title_en": {"type": "string", "description": "Clear, specific English headline."},
+            "summary_en": {
+                "type": "string",
+                "description": "2-3 sentences: what happened, with the key numbers, parties and dates.",
+            },
+            "why_it_matters": {
+                "type": "string",
+                "description": "1-2 sentences on the consequence for investors, deal flow, rates, "
+                "valuations or the sector. Concrete, no filler. Empty string if there is none.",
+            },
+            "key_figures": {
+                "type": "array",
+                "items": {"type": "string"},
+                "description": "Up to 4 key figures, e.g. '$350m loan', 'rate cut to 13.5%'.",
+            },
+            "entities": {
+                "type": "array",
+                "items": {"type": "string"},
+                "description": "Companies, banks, agencies and investors named in the story (max 6).",
+            },
+            "category": {"type": "string", "enum": CATEGORY_KEYS},
+            "importance": {"type": "integer", "minimum": 1, "maximum": 10},
+            "repeat_of_recent_alert": {
+                "type": "boolean",
+                "description": "True if this story reports the same event as one of the recent alerts listed.",
+            },
+        },
+        "required": [
+            "title_en", "summary_en", "why_it_matters", "key_figures",
+            "entities", "category", "importance", "repeat_of_recent_alert",
+        ],
+    },
+}
+
+DIGEST_TOOL = {
+    "name": "record_digest",
+    "description": "Record the daily digest.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "day_in_brief": {
+                "type": "string",
+                "description": "3-5 sentences: the day's economic and financial picture for Uzbekistan. "
+                "Lead with what matters most. No filler.",
+            },
+            "top_stories": {
+                "type": "array",
+                "maxItems": 7,
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "id": {"type": "string", "description": "id of the best article for this story"},
+                        "also_ids": {
+                            "type": "array",
+                            "items": {"type": "string"},
+                            "description": "ids of other articles covering the same event",
+                        },
+                        "headline": {"type": "string"},
+                        "take": {
+                            "type": "string",
+                            "description": "2 sentences: what happened and what it means for "
+                            "investors / deal flow / the sector.",
+                        },
+                    },
+                    "required": ["id", "headline", "take"],
+                },
+            },
+            "watch": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {"type": "string"},
+                "description": "Short items worth watching next: pending decisions, upcoming data, "
+                "open questions raised by today's news.",
+            },
+        },
+        "required": ["day_in_brief", "top_stories", "watch"],
+    },
+}
+
+CLASSIFY_RULES = """You screen Uzbek, Russian and English news headlines for the reader described above.
+For each item decide whether it is relevant, pick one category, and score importance 1-10 using the scale.
+Irrelevant items: relevant=false, category "other", importance 1-4, and leave title_en/summary_en out.
+Relevant items: write title_en (plain English headline) and summary_en (one factual sentence).
+Do not invent facts that are not in the title or snippet. Return every id you were given."""
+
+ANALYZE_RULES = """You analyse one news article for the reader described above.
+Write in plain, precise English. Use only facts in the article; keep numbers, currencies and dates exact.
+Re-score importance with the scale now that you have the full text.
+why_it_matters must be specific (who gains or loses, effect on rates, funding, valuations, deal pipeline);
+if the story has no real consequence, say so briefly or leave it empty."""
+
+DIGEST_RULES = """You write the daily morning digest for the reader described above from the stories
+collected in the last 24 hours. Merge stories that cover the same event (list the extra ids in also_ids).
+Pick at most 7 top stories, ordered by importance to an investor. Be direct; no filler, no hype,
+no generic statements. Use only facts from the stories given."""
+
+
+def _system(cfg: Config, rules: str) -> str:
+    return f"{cfg.focus}\n\n---\n\n{rules}"
+
+
+# --------------------------------------------------------------------------- real client
+class ClaudeAI:
+    def __init__(self, cfg: Config):
+        import anthropic
+
+        if not cfg.anthropic_key:
+            raise RuntimeError("ANTHROPIC_API_KEY is not set")
+        self.cfg = cfg
+        self.client = anthropic.Anthropic(api_key=cfg.anthropic_key, max_retries=4, timeout=120)
+        self.usage = {"input_tokens": 0, "output_tokens": 0}
+
+    def _call(self, model: str, system: str, tool: dict, user: str, max_tokens: int) -> dict:
+        resp = self.client.messages.create(
+            model=model,
+            max_tokens=max_tokens,
+            system=system,
+            tools=[tool],
+            tool_choice={"type": "tool", "name": tool["name"]},
+            messages=[{"role": "user", "content": user}],
+        )
+        self.usage["input_tokens"] += resp.usage.input_tokens
+        self.usage["output_tokens"] += resp.usage.output_tokens
+        for block in resp.content:
+            if block.type == "tool_use":
+                return block.input
+        raise RuntimeError(f"model returned no tool call (stop_reason={resp.stop_reason})")
+
+    def classify(self, items: list[dict]) -> dict[str, dict]:
+        lines = [
+            json.dumps(
+                {"id": it["id"], "source": it["source_name"], "title": it["title"], "snippet": it["snippet"][:250]},
+                ensure_ascii=False,
+            )
+            for it in items
+        ]
+        out = self._call(
+            self.cfg.models["classify"],
+            _system(self.cfg, CLASSIFY_RULES),
+            CLASSIFY_TOOL,
+            "Items (one JSON object per line):\n" + "\n".join(lines),
+            max_tokens=200 + 120 * len(items),
+        )
+        return {r["id"]: r for r in out.get("items", []) if "id" in r}
+
+    def analyze(self, item: dict, text: str, recent_alerts: list[str]) -> dict:
+        recent = "\n".join(f"- {t}" for t in recent_alerts) or "(none)"
+        body = text or f"(Full text unavailable. Snippet:) {item['snippet']}"
+        user = (
+            f"Source: {item['source_name']}\nPublished: {item['published']}\n"
+            f"Original headline: {item['title']}\n\nArticle text:\n{body}\n\n"
+            f"Recent alerts already sent:\n{recent}"
+        )
+        return self._call(
+            self.cfg.models["analyze"], _system(self.cfg, ANALYZE_RULES), ANALYZE_TOOL, user, max_tokens=900
+        )
+
+    def digest(self, articles: list[dict], date_label: str) -> dict:
+        lines = [
+            json.dumps(
+                {
+                    "id": a["id"],
+                    "source": a["source_name"],
+                    "category": a["category"],
+                    "importance": a["importance"],
+                    "title": a["title_en"],
+                    "summary": a["summary_en"],
+                    "why": a.get("why_it_matters", ""),
+                },
+                ensure_ascii=False,
+            )
+            for a in articles
+        ]
+        user = f"Digest date: {date_label}\nStories (one JSON object per line):\n" + "\n".join(lines)
+        return self._call(
+            self.cfg.models["digest"], _system(self.cfg, DIGEST_RULES), DIGEST_TOOL, user, max_tokens=3000
+        )
+
+
+# --------------------------------------------------------------------------- offline stand-in
+class MockAI:
+    """Keyword-based stand-in used for offline tests (TRACKER_MOCK=1). No API calls."""
+
+    KEYWORDS = {
+        "macro_monetary": r"резерв|инфляц|ставк|ввп|reserve|inflation|rate|gdp|cbu|центральн|markaziy bank",
+        "banking_capital_markets": r"банк|bank|облигац|bond|ipo|бирж|exchange|акци",
+        "infrastructure_energy": r"электростан|солнечн|ветр|plant|solar|energy|энерг|дорог|railway|стадион|stadium|строител",
+        "investment_ifis": r"инвест|invest|adb|ebrd|ifc|world bank|кредит|loan|заём",
+        "fiscal_regulation": r"закон|налог|бюджет|budget|tax|law|указ|бухгалтер",
+        "trade_industry": r"экспорт|импорт|export|import|завод|factory|gold|золот|copper|мед[ьи]",
+    }
+
+    def __init__(self, cfg: Config):
+        self.cfg = cfg
+        self.usage = {"input_tokens": 0, "output_tokens": 0}
+
+    def _cat(self, text: str) -> str | None:
+        t = text.lower()
+        for cat, pat in self.KEYWORDS.items():
+            if re.search(pat, t):
+                return cat
+        return None
+
+    def classify(self, items: list[dict]) -> dict[str, dict]:
+        out = {}
+        for it in items:
+            cat = self._cat(it["title"] + " " + it["snippet"])
+            imp = 4 if not cat else (8 if re.search(r"\$|млрд|billion|млн|million", it["title"], re.I) else 6)
+            out[it["id"]] = {
+                "id": it["id"],
+                "relevant": bool(cat),
+                "category": cat or "other",
+                "importance": imp,
+                "title_en": f"[EN] {it['title']}" if cat else None,
+                "summary_en": it["snippet"][:160] if cat else None,
+            }
+        return out
+
+    def analyze(self, item: dict, text: str, recent_alerts: list[str]) -> dict:
+        return {
+            "title_en": item.get("title_en") or item["title"],
+            "summary_en": (text or item["snippet"])[:220],
+            "why_it_matters": "Mock analysis: would explain the consequence for investors.",
+            "key_figures": re.findall(r"\$\s?\d[\d.,]*\s?\w*", item["title"])[:3],
+            "entities": [],
+            "category": item["category"],
+            "importance": item["importance"],
+            "repeat_of_recent_alert": any(item["title"][:30] in a for a in recent_alerts),
+        }
+
+    def digest(self, articles: list[dict], date_label: str) -> dict:
+        top = sorted(articles, key=lambda a: -a["importance"])[:5]
+        return {
+            "day_in_brief": f"Mock digest for {date_label}: {len(articles)} relevant stories collected.",
+            "top_stories": [{"id": a["id"], "headline": a["title_en"], "take": a["summary_en"]} for a in top],
+            "watch": ["Mock watch item"],
+        }
+
+
+def make_ai(cfg: Config):
+    return MockAI(cfg) if cfg.mock else ClaudeAI(cfg)

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uzbekistan Economy · News Tracker</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{ --ink:#222; --grey:#555; --muted:#888; --rule:#333; --line:#ddd; --link:#0000ee; --hot:#c4161c; }
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
+  a{color:var(--link)}
+  .wrap{max-width:700px;margin:0 auto;padding:40px 20px 90px}
+  hr{border:none;border-top:1px solid var(--rule);margin:34px 0 28px}
+
+  .masthead{text-align:center}
+  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);font-weight:700}
+  .masthead h1{font-size:52px;line-height:1.05;font-weight:800;letter-spacing:-.025em;margin:10px 0 8px}
+  .status{font-size:14px;color:var(--muted)}
+  .status button{font:inherit;color:var(--muted);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
+  .status .bad{color:var(--hot)}
+  #sources{display:none;font-size:14px;color:var(--grey);text-align:left;margin:14px auto 0;max-width:460px}
+  #sources.open{display:block}
+  #sources div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:4px 0}
+
+  h2{font-size:30px;line-height:1.2;font-weight:700;margin:0 0 6px}
+  .meta{font-size:14px;color:var(--muted);margin:0 0 14px}
+  .meta .hot{color:var(--hot);font-weight:700}
+  p{margin:0 0 18px}
+  blockquote{margin:0 0 18px;padding:0 0 0 40px;color:var(--grey);font-size:17px}
+  ul{padding-left:28px;margin:10px 0 0}
+  li{margin:0 0 8px}
+
+  .controls{display:grid;gap:12px;font-size:15px}
+  .controls .row{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+  input[type=search]{flex:1;min-width:220px;font:inherit;font-size:17px;padding:6px 0;border:none;border-bottom:1px solid var(--rule);outline:none;background:transparent}
+  select{font:inherit;font-size:15px;border:none;border-bottom:1px solid var(--line);background:transparent;padding:4px 0;color:var(--ink);cursor:pointer}
+  .cats button{font:inherit;font-size:15px;background:none;border:none;padding:0;color:var(--link);text-decoration:underline;cursor:pointer}
+  .cats button[aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:none}
+  .count{color:var(--muted);margin-left:auto}
+
+  .day{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);font-weight:700;margin:0 0 22px}
+  .story + .story{border-top:1px solid var(--line);padding-top:26px;margin-top:8px}
+  .story h2{font-size:26px}
+  .story h2 a{color:var(--ink);text-decoration:none}
+  .story h2 a:hover{text-decoration:underline}
+  .orig{font-size:14px;color:var(--muted)}
+  .empty{color:var(--muted);text-align:center;padding:40px 0}
+  #more{display:block;margin:30px auto 0;font:inherit;font-size:16px;background:none;border:none;color:var(--link);text-decoration:underline;cursor:pointer}
+  [hidden]{display:none !important}
+  @media (max-width:600px){
+    body{font-size:17px} .masthead h1{font-size:38px} h2{font-size:25px} .story h2{font-size:22px}
+    blockquote{padding-left:22px} .count{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">Economy · Finance · Infrastructure</div>
+    <h1>Uzbekistan Economy</h1>
+    <div class="status"><span id="lastrun">Loading…</span> · <button type="button" id="healthbtn"><span id="healthtxt">sources</span></button></div>
+    <div id="sources"></div>
+  </header>
+
+  <section id="digest" hidden></section>
+
+  <hr>
+  <div class="controls">
+    <div class="row">
+      <input type="search" id="q" placeholder="Search headlines, companies, figures" aria-label="Search">
+    </div>
+    <div class="row">
+      <select id="minimp" aria-label="Minimum importance">
+        <option value="5">Importance 5+</option>
+        <option value="6">Importance 6+</option>
+        <option value="7">Importance 7+</option>
+        <option value="8">Importance 8+ (alerts)</option>
+      </select>
+      <select id="range" aria-label="Date range">
+        <option value="1">Last 24 hours</option>
+        <option value="7" selected>Last 7 days</option>
+        <option value="30">Last 30 days</option>
+        <option value="0">All time</option>
+      </select>
+      <select id="src" aria-label="Source"><option value="">All sources</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="row cats" id="cats"></div>
+  </div>
+
+  <main id="list"></main>
+  <button id="more" hidden>Show more</button>
+</div>
+
+<script>
+const TZ = "Asia/Tashkent";
+const CATS = {
+  macro_monetary:"Macro & CBU", banking_capital_markets:"Banking & capital markets",
+  infrastructure_energy:"Infrastructure & energy", investment_ifis:"Investment & IFIs",
+  corporates_privatization:"Corporates & privatisation", fiscal_regulation:"Fiscal & regulation",
+  trade_industry:"Trade & industry", global_markets:"Global markets", other:"Other"
+};
+const PAGE = 60;
+let ALL = [], shown = PAGE, activeCats = new Set();
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtTime = iso => new Intl.DateTimeFormat("en-GB",{timeZone:TZ,hour:"2-digit",minute:"2-digit"}).format(new Date(iso));
+const fmtDay = iso => new Intl.DateTimeFormat("en-GB",{timeZone:TZ,weekday:"long",day:"numeric",month:"long"}).format(new Date(iso));
+const dayKey = iso => new Intl.DateTimeFormat("en-CA",{timeZone:TZ}).format(new Date(iso));
+function ago(iso){
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return "just now"; if (m < 60) return m + " min ago";
+  const h = Math.round(m/60); if (h < 48) return h + " h ago";
+  return Math.round(h/24) + " days ago";
+}
+async function getJSON(path, fallback){
+  try { const r = await fetch(path + "?t=" + Date.now()); if (!r.ok) throw 0; return await r.json(); }
+  catch { return fallback; }
+}
+
+function renderStatus(st){
+  if (!st || !st.last_run){ $("lastrun").textContent = "No runs yet"; $("healthbtn").hidden = true; return; }
+  $("lastrun").textContent = "Updated " + ago(st.last_run);
+  const srcs = Object.entries(st.sources || {});
+  const bad = srcs.filter(([,s]) => !s.ok);
+  $("healthtxt").innerHTML = bad.length ? `<span class="bad">${bad.length} of ${srcs.length} sources failing</span>` : `${srcs.length} sources OK`;
+  $("sources").innerHTML = srcs.map(([id,s]) =>
+    `<div><span>${esc(s.name)}</span><span${s.ok ? "" : ' class="bad"'}>${s.ok ? "OK" : "failing: " + esc(s.error || "")}</span></div>`
+  ).join("") + (st.last_email_error ? `<div><span>Last email error</span><span class="bad">${esc(st.last_email_error)}</span></div>` : "");
+  $("healthbtn").onclick = () => $("sources").classList.toggle("open");
+}
+
+function renderDigest(digests, byId){
+  const d = (digests || [])[0];
+  if (!d || (!d.day_in_brief && !(d.top_stories || []).length)) return;
+  const tops = (d.top_stories || []).map(t => {
+    const a = byId[t.id];
+    const head = a ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(t.headline)}</a>` : esc(t.headline);
+    return `<li><b>${head}.</b> ${esc(t.take)}</li>`;
+  }).join("");
+  const watch = (d.watch || []).length ? `<p class="meta" style="font-size:16px;color:#555"><b>What to watch:</b> ${d.watch.map(esc).join("; ")}.</p>` : "";
+  $("digest").innerHTML = `<hr><div class="kicker" style="margin-bottom:10px">Daily digest · ${esc(d.label || d.date)}</div>
+    <h2>Today</h2><p>${esc(d.day_in_brief || "")}</p>${tops ? `<ul>${tops}</ul>` : ""}${watch}`;
+  $("digest").hidden = false;
+}
+
+function buildControls(){
+  const sources = [...new Map(ALL.map(a => [a.source, a.source_name])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
+  $("src").innerHTML = `<option value="">All sources</option>` + sources.map(([id,n]) => `<option value="${esc(id)}">${esc(n)}</option>`).join("");
+  const present = Object.keys(CATS).filter(c => ALL.some(a => a.category === c));
+  $("cats").innerHTML = present.map(c => `<button data-cat="${c}" aria-pressed="false">${CATS[c]}</button>`).join("");
+  $("cats").querySelectorAll("button").forEach(b => b.onclick = () => {
+    const c = b.dataset.cat;
+    activeCats.has(c) ? activeCats.delete(c) : activeCats.add(c);
+    b.setAttribute("aria-pressed", activeCats.has(c));
+    shown = PAGE; render();
+  });
+}
+
+function filtered(){
+  const q = $("q").value.trim().toLowerCase();
+  const minImp = +$("minimp").value, days = +$("range").value, src = $("src").value;
+  const since = days ? Date.now() - days * 864e5 : 0;
+  return ALL.filter(a =>
+    a.importance >= minImp &&
+    (!since || new Date(a.published) >= since) &&
+    (!src || a.source === src) &&
+    (!activeCats.size || activeCats.has(a.category)) &&
+    (!q || [a.title_en, a.title, a.summary_en, a.why_it_matters, ...(a.entities||[]), ...(a.key_figures||[])].join(" ").toLowerCase().includes(q))
+  );
+}
+
+function storyHTML(a){
+  const imp = a.importance >= 8 ? `<span class="hot">importance ${a.importance}/10</span>` : `importance ${a.importance}/10`;
+  const figs = (a.key_figures || []).length ? `<p class="meta">Key figures: ${a.key_figures.map(esc).join(" · ")}</p>` : "";
+  const orig = a.title && a.title !== a.title_en && a.lang !== "en" ? `<p class="orig">Original headline: ${esc(a.title)}</p>` : "";
+  return `<article class="story">
+    <h2><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title_en)}</a></h2>
+    <p class="meta">${esc(CATS[a.category] || "")} · ${fmtTime(a.published)} · ${imp}</p>
+    <p><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source_name)}</a> reports:</p>
+    <blockquote>${esc(a.summary_en)}</blockquote>
+    ${a.why_it_matters ? `<p>${esc(a.why_it_matters)}</p>` : ""}
+    ${figs}${orig}
+  </article>`;
+}
+
+function render(){
+  const items = filtered();
+  $("count").textContent = items.length + (items.length === 1 ? " story" : " stories");
+  if (!items.length){
+    $("list").innerHTML = `<hr><div class="empty">${ALL.length ? "No stories match these filters." : "No stories yet. The first run fills this page."}</div>`;
+    $("more").hidden = true; return;
+  }
+  let html = "", lastDay = "";
+  for (const a of items.slice(0, shown)){
+    const k = dayKey(a.published);
+    if (k !== lastDay){ html += `<hr><div class="day">${fmtDay(a.published)}</div>`; lastDay = k; }
+    html += storyHTML(a);
+  }
+  $("list").innerHTML = html;
+  $("more").hidden = items.length <= shown;
+}
+
+(async function init(){
+  const [articles, digests, status] = await Promise.all([
+    getJSON("data/articles.json", []), getJSON("data/digests.json", []), getJSON("data/status.json", null)
+  ]);
+  ALL = articles.sort((a,b) => b.published.localeCompare(a.published));
+  renderStatus(status);
+  renderDigest(digests, Object.fromEntries(ALL.map(a => [a.id, a])));
+  buildControls();
+  ["q","minimp","range","src"].forEach(id => $(id).addEventListener("input", () => { shown = PAGE; render(); }));
+  $("more").onclick = () => { shown += PAGE; render(); };
+  render();
+})();
+</script>
+</body>
+</html>

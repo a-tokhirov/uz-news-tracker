@@ -1,0 +1,78 @@
+# News sources the tracker reads every run.
+# type: rss  -> a normal RSS feed
+# type: html -> a plain web page; links whose path matches link_pattern are treated as articles
+# Set enabled: false to switch a source off without deleting it.
+
+sources:
+  - id: gazeta
+    name: Gazeta.uz
+    type: rss
+    url: https://www.gazeta.uz/ru/rss/
+    lang: ru
+    enabled: true
+
+  - id: spot
+    name: Spot.uz
+    type: rss
+    url: https://www.spot.uz/ru/rss/
+    lang: ru
+    enabled: true
+
+  - id: kun
+    name: Kun.uz
+    type: rss
+    url: https://kun.uz/news/rss
+    lang: uz
+    enabled: true
+
+  - id: uzdaily
+    name: UzDaily
+    type: rss
+    url: https://www.uzdaily.uz/en/rss
+    lang: en
+    enabled: true
+
+  - id: review
+    name: Review.uz
+    type: rss
+    url: https://review.uz/rss
+    lang: ru
+    enabled: true
+
+  - id: podrobno
+    name: Podrobno.uz
+    type: rss
+    url: https://podrobno.uz/rss/
+    lang: ru
+    enabled: true
+
+  - id: uza
+    name: UzA (national news agency)
+    type: rss
+    url: https://uza.uz/ru/rss
+    lang: ru
+    enabled: true
+
+  - id: kursiv
+    name: Kursiv Uzbekistan
+    type: rss
+    url: https://uz.kursiv.media/en/feed/
+    lang: en
+    enabled: true
+
+  - id: cbu
+    name: Central Bank of Uzbekistan
+    type: html
+    url: https://cbu.uz/ru/press_center/news/
+    link_pattern: '^/ru/press_center/news/\d+/?$'
+    lang: ru
+    enabled: true
+
+  # Daryo.uz has no public RSS feed and builds its pages with JavaScript,
+  # so it can't be read reliably. Left here switched off for reference.
+  - id: daryo
+    name: Daryo.uz
+    type: rss
+    url: https://daryo.uz/feed
+    lang: uz
+    enabled: false
