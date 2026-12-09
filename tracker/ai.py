@@ -54,15 +54,15 @@ ANALYZE_TOOL = {
     "input_schema": {
         "type": "object",
         "properties": {
-            "title_en": {"type": "string", "description": "Clear, specific English headline."},
+            "title_en": {"type": "string", "description": "Clear, specific English headline, at most 14 words."},
             "summary_en": {
                 "type": "string",
-                "description": "2-3 sentences: what happened, with the key numbers, parties and dates.",
+                "description": "1-2 sentences, at most 45 words: what happened, with the key number, parties and date.",
             },
             "why_it_matters": {
                 "type": "string",
-                "description": "1-2 sentences on the consequence for investors, deal flow, rates, "
-                "valuations or the sector. Concrete, no filler. Empty string if there is none.",
+                "description": "One or two sentences, at most 35 words, on the consequence for investors, deal flow, "
+                "rates, valuations or the sector. Concrete, no filler. Empty string if there is none.",
             },
             "key_figures": {
                 "type": "array",
@@ -72,7 +72,9 @@ ANALYZE_TOOL = {
             "entities": {
                 "type": "array",
                 "items": {"type": "string"},
-                "description": "Companies, banks, agencies and investors named in the story (max 6).",
+                "description": "Companies, banks, government bodies and investors that the story is about (max 6). "
+                "Use short standard names (e.g. 'Ministry of Economy and Finance', 'CBU', 'EBRD'). "
+                "Never list the news outlet that published the story.",
             },
             "category": {"type": "string", "enum": CATEGORY_KEYS},
             "importance": {"type": "integer", "minimum": 1, "maximum": 10},
@@ -80,10 +82,15 @@ ANALYZE_TOOL = {
                 "type": "boolean",
                 "description": "True if this story reports the same event as one of the recent alerts listed.",
             },
+            "same_event_as": {
+                "type": "string",
+                "description": "If one of the recent archive stories listed reports the SAME event or announcement "
+                "(not merely the same topic), its id. Otherwise an empty string.",
+            },
         },
         "required": [
             "title_en", "summary_en", "why_it_matters", "key_figures",
-            "entities", "category", "importance", "repeat_of_recent_alert",
+            "entities", "category", "importance", "repeat_of_recent_alert", "same_event_as",
         ],
     },
 }
@@ -135,7 +142,10 @@ DIGEST_TOOL = {
 
 CLASSIFY_RULES = """You screen Uzbek, Russian and English news headlines for the reader described above.
 For each item decide whether it is relevant, pick one category, and score importance 1-10 using the scale.
-Irrelevant items: relevant=false, category "other", importance 1-4, and leave title_en/summary_en out.
+relevant=true for ANY story with a real economic, financial, business or infrastructure angle for Uzbekistan,
+even a minor one (minor ones simply get a low score of 3-4). relevant=false only for stories with no such angle
+(sport, culture, crime, accidents, general politics): give those category "other", importance 1-2, and leave
+title_en/summary_en out.
 Relevant items: write title_en (plain English headline) and summary_en (one factual sentence).
 Do not invent facts that are not in the title or snippet. Return every id you were given."""
 
@@ -153,6 +163,36 @@ no generic statements. Use only facts from the stories given."""
 
 def _system(cfg: Config, rules: str) -> str:
     return f"{cfg.focus}\n\n---\n\n{rules}"
+
+
+_LEAK_SPLIT = re.compile(r'</parameter>\s*<parameter name="([a-z_]+)">', re.I)
+_LEAK_TAG = re.compile(r"</?(parameter|invoke|antml)[^>]*>", re.I)
+
+
+def clean_tool_output(d):
+    """Occasionally the model spills its own markup into a text field, e.g.
+    summary_en = 'Facts...</parameter> <parameter name="why_it_matters">Comment...'.
+    Move each spilled part into the field it names (if that field is empty) and strip the tags."""
+    if isinstance(d, list):
+        return [clean_tool_output(x) for x in d]
+    if not isinstance(d, dict):
+        return d
+    out = dict(d)
+    for key, val in d.items():
+        if isinstance(val, str) and "parameter" in val:
+            parts = _LEAK_SPLIT.split(val)  # [own text, name1, text1, name2, text2, ...]
+            out[key] = parts[0]
+            for name, text in zip(parts[1::2], parts[2::2]):
+                if name in out and not out.get(name):
+                    out[name] = text
+        elif isinstance(val, (dict, list)):
+            out[key] = clean_tool_output(val)
+    for key, val in out.items():
+        if isinstance(val, str):
+            out[key] = _LEAK_TAG.sub("", val).strip()
+        elif isinstance(val, list):
+            out[key] = [_LEAK_TAG.sub("", v).strip() if isinstance(v, str) else v for v in val]
+    return out
 
 
 # --------------------------------------------------------------------------- real client
@@ -179,7 +219,7 @@ class ClaudeAI:
         self.usage["output_tokens"] += resp.usage.output_tokens
         for block in resp.content:
             if block.type == "tool_use":
-                return block.input
+                return clean_tool_output(block.input)
         raise RuntimeError(f"model returned no tool call (stop_reason={resp.stop_reason})")
 
     def classify(self, items: list[dict]) -> dict[str, dict]:
@@ -199,13 +239,15 @@ class ClaudeAI:
         )
         return {r["id"]: r for r in out.get("items", []) if "id" in r}
 
-    def analyze(self, item: dict, text: str, recent_alerts: list[str]) -> dict:
+    def analyze(self, item: dict, text: str, recent_alerts: list[str], recent_stories: list[tuple] = ()) -> dict:
         recent = "\n".join(f"- {t}" for t in recent_alerts) or "(none)"
+        archive = "\n".join(f"{i} | {t}" for i, t in recent_stories) or "(none)"
         body = text or f"(Full text unavailable. Snippet:) {item['snippet']}"
         user = (
             f"Source: {item['source_name']}\nPublished: {item['published']}\n"
             f"Original headline: {item['title']}\n\nArticle text:\n{body}\n\n"
-            f"Recent alerts already sent:\n{recent}"
+            f"Recent alerts already sent:\n{recent}\n\n"
+            f"Recent archive stories (id | headline):\n{archive}"
         )
         return self._call(
             self.cfg.models["analyze"], _system(self.cfg, ANALYZE_RULES), ANALYZE_TOOL, user, max_tokens=900
@@ -272,8 +314,10 @@ class MockAI:
             }
         return out
 
-    def analyze(self, item: dict, text: str, recent_alerts: list[str]) -> dict:
+    def analyze(self, item: dict, text: str, recent_alerts: list[str], recent_stories: list[tuple] = ()) -> dict:
+        same = next((i for i, t in recent_stories if t[:25] == (item.get("title_en") or "")[:25]), "")
         return {
+            "same_event_as": same,
             "title_en": item.get("title_en") or item["title"],
             "summary_en": (text or item["snippet"])[:220],
             "why_it_matters": "Mock analysis: would explain the consequence for investors.",

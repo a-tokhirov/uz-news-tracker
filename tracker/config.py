@@ -10,15 +10,15 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 
-CATEGORIES = {
-    "macro_monetary": "Macro & CBU",
-    "banking_capital_markets": "Banking & capital markets",
-    "infrastructure_energy": "Infrastructure & energy",
-    "investment_ifis": "Investment & IFIs",
-    "corporates_privatization": "Corporates & privatisation",
-    "fiscal_regulation": "Fiscal & regulation",
-    "trade_industry": "Trade & industry",
-    "global_markets": "Global markets",
+CATEGORIES = {  # internal key -> desk name shown on the page and in emails
+    "macro_monetary": "Economy & Rates",
+    "banking_capital_markets": "Banks & Markets",
+    "fiscal_regulation": "Budget & Policy",
+    "investment_ifis": "Deals & Investment",
+    "infrastructure_energy": "Infrastructure & Energy",
+    "corporates_privatization": "Companies & Privatization",
+    "trade_industry": "Trade & Industry",
+    "global_markets": "Global",
     "other": "Other",
 }
 
@@ -27,6 +27,7 @@ CATEGORIES = {
 class Config:
     timezone: str
     models: dict
+    archive_min: int
     min_importance: int
     deep_min: int
     alert_min: int
@@ -81,6 +82,7 @@ def load_config() -> Config:
     cfg = Config(
         timezone=settings.get("timezone", "Asia/Tashkent"),
         models=settings["models"],
+        archive_min=int(th.get("archive_min", th["min_importance"])),
         min_importance=int(th["min_importance"]),
         deep_min=int(th["deep_min"]),
         alert_min=int(th["alert_min"]),

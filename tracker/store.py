@@ -66,8 +66,13 @@ class Store:
     def load_articles(self) -> list:
         return load_json(self.articles_path, [])
 
-    def add_articles(self, new: list, archive_days: int) -> int:
-        articles = {a["id"]: a for a in self.load_articles()}
+    def add_articles(self, new: list, archive_days: int, fix=None) -> int:
+        """Merge new stories into the archive. `fix`, if given, is applied to every stored story
+        (used to repair older entries when the cleaning rules improve)."""
+        stored = self.load_articles()
+        if fix:
+            stored = [fix(a) for a in stored]
+        articles = {a["id"]: a for a in stored}
         for a in new:
             articles[a["id"]] = a
         cutoff = now_utc() - timedelta(days=archive_days)

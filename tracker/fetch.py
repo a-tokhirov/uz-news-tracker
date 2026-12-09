@@ -149,6 +149,35 @@ class _LinkParser(HTMLParser):
             self._href = None
 
 
+_MONTHS = {
+    # Russian, Uzbek (Latin) and English month abbreviations -> month number
+    "янв": 1, "фев": 2, "мар": 3, "апр": 4, "мая": 5, "май": 5, "июн": 6, "июл": 7,
+    "авг": 8, "сен": 9, "окт": 10, "ноя": 11, "дек": 12,
+    "yan": 1, "fev": 2, "iyn": 6, "iyl": 7, "avg": 8, "noy": 11, "dek": 12,
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7,
+    "aug": 8, "sep": 9, "oct": 10, "okt": 10, "nov": 11, "dec": 12,
+}
+_DATE_IN_TEXT = re.compile(r"(\d{1,2})\s+([A-Za-zА-Яа-яЁё]{3,})\.?,?\s+(\d{4})")
+
+
+def _date_from_text(text: str) -> tuple[datetime | None, str]:
+    """Find a date like '26 окт 2026' in link text. Returns (date, text without the date)."""
+    m = None
+    for m in _DATE_IN_TEXT.finditer(text):
+        pass  # keep the last match: listing pages put the date after the title
+    if not m:
+        return None, text
+    month = _MONTHS.get(m.group(2)[:3].lower())
+    if not month:
+        return None, text
+    try:
+        d = datetime(int(m.group(3)), month, int(m.group(1)), 12, 0, tzinfo=timezone.utc)
+    except ValueError:
+        return None, text
+    stripped = (text[: m.start()] + text[m.end():]).strip(" ·|-—")
+    return d, stripped
+
+
 def _parse_html(src: dict, raw: bytes) -> list[dict]:
     parser = _LinkParser()
     parser.feed(raw.decode("utf-8", errors="replace"))
@@ -160,11 +189,11 @@ def _parse_html(src: dict, raw: bytes) -> list[dict]:
         full = urljoin(src["url"], href)
         if not pattern.search(urlsplit(full).path):
             continue
-        title = clean_text(text)
+        published, title = _date_from_text(clean_text(text))
         if len(title) < 15 or full in seen:
             continue
         seen.add(full)
-        items.append(_make_item(src, full, title, "", None))
+        items.append(_make_item(src, full, title, "", published))
         if len(items) >= 25:
             break
     return items

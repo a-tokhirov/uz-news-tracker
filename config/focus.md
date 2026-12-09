@@ -49,5 +49,6 @@ Exchange, NAPM (privatisation agency), ACWA Power, Masdar.
   results or major news from watchlist companies; big tender launches or awards.
 - 5-6: sector news with clear economic substance; smaller deals; government programmes with a
   measurable fiscal or market effect; regional investment figures.
-- 1-4: everything else, including vague announcements, opinion without news, and
-  non-economic stories.
+- 3-4: minor economic or business news: small regional projects, routine announcements,
+  vague plans with no numbers, company news of little consequence. Kept in the archive only.
+- 1-2: no economic angle at all (sport, culture, crime, accidents, general politics).

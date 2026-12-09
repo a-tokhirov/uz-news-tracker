@@ -3,217 +3,483 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uzbekistan Economy · News Tracker</title>
+<title>Uzbekistan Economy · Latest</title>
 <meta name="robots" content="noindex">
 <style>
-  :root{ --ink:#222; --grey:#555; --muted:#888; --rule:#333; --line:#ddd; --link:#0000ee; --hot:#c4161c; }
+  :root{
+    --black:#000; --nav:#1f1f1f; --ink:#000; --body:#333; --grey:#666; --muted:#8c8c8c;
+    --line:#e3e3e3; --band:#f2f2f2; --red:#e2231a; --sel:#f4f4f4; --link:#000;
+    --sans:"Helvetica Neue",Helvetica,Arial,"Nimbus Sans",sans-serif;
+  }
   *{box-sizing:border-box}
-  body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
+  html,body{height:100%}
+  body{margin:0;background:#fff;color:var(--ink);font:15px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
+  button{font:inherit;color:inherit}
   a{color:var(--link)}
-  .wrap{max-width:700px;margin:0 auto;padding:40px 20px 90px}
-  hr{border:none;border-top:1px solid var(--rule);margin:34px 0 28px}
 
-  .masthead{text-align:center}
-  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);font-weight:700}
-  .masthead h1{font-size:52px;line-height:1.05;font-weight:800;letter-spacing:-.025em;margin:10px 0 8px}
-  .status{font-size:14px;color:var(--muted)}
-  .status button{font:inherit;color:var(--muted);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
-  .status .bad{color:var(--hot)}
-  #sources{display:none;font-size:14px;color:var(--grey);text-align:left;margin:14px auto 0;max-width:460px}
+  /* header: black band with wordmark and search */
+  .head{background:var(--black);color:#fff;display:flex;align-items:center;gap:24px;padding:14px 28px}
+  .wordmark{font-weight:800;font-size:28px;letter-spacing:-.035em;line-height:1;white-space:nowrap;color:#fff;text-decoration:none}
+  .wordmark span{font-weight:400;letter-spacing:-.02em;opacity:.85}
+  .search{flex:1;max-width:560px;margin-left:auto;position:relative}
+  .search input{width:100%;font:inherit;font-size:14px;padding:9px 12px 9px 36px;border:1px solid #fff;border-radius:2px;background:#000;color:#fff;outline:none}
+  .search input::placeholder{color:#9a9a9a}
+  .search input:focus{background:#fff;color:#000}
+  .search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:#9a9a9a;pointer-events:none}
+
+  /* nav band: live status, time and score filters */
+  .nav{background:var(--nav);color:#fff;display:flex;align-items:center;flex-wrap:wrap;gap:6px 26px;padding:0 28px;min-height:46px;font-size:15px}
+  .live{color:var(--red);font-weight:700;white-space:nowrap}
+  .live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:7px;vertical-align:1px}
+  .live small{color:#bdbdbd;font-weight:400;font-size:13px;margin-left:6px}
+  .tabs{display:flex;gap:18px}
+  .tabs button{background:none;border:none;color:#e6e6e6;padding:12px 0;cursor:pointer;font-weight:700;border-bottom:3px solid transparent}
+  .tabs button:hover{color:#fff}
+  .tabs button[aria-pressed=true]{color:#fff;border-bottom-color:#fff}
+  .sep{width:1px;height:20px;background:#444}
+  .navlabel{color:#9a9a9a;font-size:13px}
+  .navright{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:13px;color:#bdbdbd}
+  .navright button{background:none;border:none;color:#bdbdbd;cursor:pointer;padding:0;text-decoration:underline}
+  .navright button:hover{color:#fff}
+  .navright label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+  .navright input{accent-color:#fff}
+  .bad{color:#ff6b63!important}
+  #sources{display:none;background:var(--band);border-bottom:1px solid var(--line);padding:10px 28px;font-size:13px;columns:3;column-gap:32px}
   #sources.open{display:block}
-  #sources div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:4px 0}
+  #sources div{display:flex;justify-content:space-between;gap:10px;break-inside:avoid;padding:1px 0}
+  #sources .bad{color:var(--red)!important}
 
-  h2{font-size:30px;line-height:1.2;font-weight:700;margin:0 0 6px}
-  .meta{font-size:14px;color:var(--muted);margin:0 0 14px}
-  .meta .hot{color:var(--hot);font-weight:700}
-  p{margin:0 0 18px}
-  blockquote{margin:0 0 18px;padding:0 0 0 40px;color:var(--grey);font-size:17px}
-  ul{padding-left:28px;margin:10px 0 0}
-  li{margin:0 0 8px}
+  /* three columns */
+  .grid{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(360px,35%);height:calc(100vh - 106px);border-top:1px solid var(--line)}
+  .pane{overflow:auto}
 
-  .controls{display:grid;gap:12px;font-size:15px}
-  .controls .row{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
-  input[type=search]{flex:1;min-width:220px;font:inherit;font-size:17px;padding:6px 0;border:none;border-bottom:1px solid var(--rule);outline:none;background:transparent}
-  select{font:inherit;font-size:15px;border:none;border-bottom:1px solid var(--line);background:transparent;padding:4px 0;color:var(--ink);cursor:pointer}
-  .cats button{font:inherit;font-size:15px;background:none;border:none;padding:0;color:var(--link);text-decoration:underline;cursor:pointer}
-  .cats button[aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:none}
-  .count{color:var(--muted);margin-left:auto}
+  /* left: desks */
+  .desks{border-right:1px solid var(--line);padding:22px 0 30px}
+  .desks h4{margin:0 24px 10px;font-size:20px;font-weight:800;letter-spacing:-.02em}
+  .desks ul{list-style:none;margin:0;padding:0}
+  .desks li button{display:flex;width:100%;justify-content:space-between;gap:10px;background:none;border:none;padding:8px 24px;font-size:15px;font-weight:500;text-align:left;cursor:pointer;color:var(--ink);border-left:4px solid transparent}
+  .desks li button:hover{background:var(--band)}
+  .desks li button[aria-pressed=true]{font-weight:800;border-left-color:var(--black);background:var(--band)}
+  .desks li button.zero{color:#b3b3b3}
+  .desks .n{font-size:13px;color:var(--muted);font-weight:400}
+  .desks .all{border-bottom:1px solid var(--line);margin-bottom:6px;padding-bottom:6px}
 
-  .day{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);font-weight:700;margin:0 0 22px}
-  .story + .story{border-top:1px solid var(--line);padding-top:26px;margin-top:8px}
-  .story h2{font-size:26px}
-  .story h2 a{color:var(--ink);text-decoration:none}
-  .story h2 a:hover{text-decoration:underline}
-  .orig{font-size:14px;color:var(--muted)}
-  .empty{color:var(--muted);text-align:center;padding:40px 0}
-  #more{display:block;margin:30px auto 0;font:inherit;font-size:16px;background:none;border:none;color:var(--link);text-decoration:underline;cursor:pointer}
-  [hidden]{display:none !important}
-  @media (max-width:600px){
-    body{font-size:17px} .masthead h1{font-size:38px} h2{font-size:25px} .story h2{font-size:22px}
-    blockquote{padding-left:22px} .count{margin-left:0}
+  /* middle: latest list */
+  .list{border-right:1px solid var(--line)}
+  .listtop{position:sticky;top:0;z-index:2;background:#fff;display:flex;align-items:center;gap:10px;padding:18px 22px 12px;border-bottom:1px solid var(--line)}
+  .listtop h2{margin:0 8px 0 0;color:var(--red);font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .pill{border:1px solid #000;background:#fff;color:#000;border-radius:999px;padding:4px 16px;font-size:14px;font-weight:700;cursor:pointer}
+  .pill[aria-pressed=true]{background:#000;color:#fff}
+  .count{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
+  .active{display:flex;flex-wrap:wrap;gap:6px;padding:8px 22px;border-bottom:1px solid var(--line);font-size:13px}
+  .active button{background:var(--band);border:none;border-radius:2px;padding:2px 8px;cursor:pointer}
+  .day{position:sticky;top:66px;z-index:1;padding:7px 22px;background:var(--band);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+  .row{display:grid;grid-template-columns:62px 26px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:11px 22px;border-bottom:1px solid var(--line);cursor:pointer}
+  .row:hover{background:#fafafa}
+  .row.sel{background:var(--sel);box-shadow:inset 4px 0 0 var(--black)}
+  .row .t{font-size:13px;color:var(--red);font-weight:500;white-space:nowrap}
+  .row .sc{font-size:12px;font-weight:700;color:var(--muted);text-align:center}
+  .row .sc.hot{color:#fff;background:var(--red);border-radius:2px;padding:0 3px}
+  .row .sc.mid{color:#000}
+  .row .h{font-size:16px;font-weight:700;line-height:1.3;letter-spacing:-.005em;color:#000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row.read .h{font-weight:500;color:#333}
+  .row.minor .h{font-weight:500;color:var(--grey)}
+  .row .dup{font-size:12px;color:var(--muted);white-space:nowrap}
+  mark{background:#ffe98a;color:inherit;padding:0}
+  .empty{padding:50px 22px;color:var(--muted);text-align:center}
+  #more{display:block;margin:20px auto 34px}
+
+  /* right: reader */
+  .reader{padding:22px 30px 50px}
+  .kick{font-size:15px;color:#000}
+  .kick b{font-weight:700}
+  .kick .meta{color:var(--muted);font-size:13px;margin-left:6px}
+  .reader h1{font-size:32px;line-height:1.08;font-weight:800;letter-spacing:-.03em;margin:8px 0 14px}
+  .reader .sum{font-size:17px;line-height:1.5;color:var(--body);margin:0 0 18px}
+  .box{border:1px solid var(--line);margin:0 0 18px}
+  .box .bh{background:var(--band);padding:8px 14px;font-size:15px;font-weight:700;border-bottom:1px solid var(--line)}
+  .box .bb{padding:12px 14px;font-size:15px;line-height:1.5;color:var(--body)}
+  .box ul{margin:0;padding-left:18px}
+  .box li{margin:2px 0}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{border:1px solid #000;background:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;cursor:pointer}
+  .chip:hover{background:#000;color:#fff}
+  .srcs a{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line);font-weight:700;text-decoration:none;color:#000}
+  .srcs a:first-child{border-top:none}
+  .srcs a:hover{text-decoration:underline}
+  .srcs a span{color:var(--muted);font-weight:400;font-size:13px}
+  .orig{font-size:13px;color:var(--muted);margin:0 0 14px}
+  .rnav{display:flex;gap:8px;align-items:center;margin-top:20px;font-size:13px;color:var(--muted)}
+  .rnav .pill{font-size:13px;padding:3px 14px}
+  .digest h1{margin-top:4px}
+  .digest ol{margin:0;padding:0;list-style:none;counter-reset:n}
+  .digest li{counter-increment:n;display:grid;grid-template-columns:28px 1fr;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--body)}
+  .digest li::before{content:counter(n);font-size:20px;font-weight:800;color:#000;line-height:1.1}
+  .digest .hl{display:block;font-size:17px;font-weight:800;letter-spacing:-.01em;color:#000;cursor:pointer;margin-bottom:3px;line-height:1.25}
+  .digest .hl:hover{text-decoration:underline}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+  kbd{font-family:inherit;font-size:11px;border:1px solid #bbb;border-bottom-width:2px;border-radius:3px;padding:0 5px;background:#fff;color:#000}
+
+  [hidden]{display:none!important}
+  .mdesks{display:none}
+
+  @media (max-width:1150px){ .grid{grid-template-columns:200px minmax(0,1fr) minmax(320px,38%)} .wordmark{font-size:24px} }
+  @media (max-width:860px){
+    .head{flex-wrap:wrap;padding:12px 16px;gap:12px} .search{max-width:none;flex-basis:100%}
+    .wordmark{font-size:22px}
+    .nav{padding:0 16px;gap:0 14px;font-size:14px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .nav .tabs{gap:12px} .nav .tabs button{padding:10px 0;white-space:nowrap}
+    .navlabel,.sep,.navright label,#markRead{display:none}
+    .navright{margin-left:0;gap:12px;white-space:nowrap}
+    .live small{display:none}
+    .count{display:none}
+    .grid{display:block;height:auto}
+    .pane{overflow:visible}
+    .desks,.reader.desktop{display:none}
+    .mdesks{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;border-bottom:1px solid var(--line);scrollbar-width:none}
+    .mdesks .pill{white-space:nowrap;font-size:13px}
+    .listtop{padding:14px 16px 10px;position:static}
+    .day{top:0;padding:6px 16px}
+    .row{grid-template-columns:52px 22px minmax(0,1fr) auto;padding:11px 16px}
+    .row .h{white-space:normal}
+    .inline{padding:6px 16px 22px;border-bottom:1px solid var(--line);background:#fff}
+    .inline h1{display:none}
+    .inline .sum{font-size:15.5px}
   }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="masthead">
-    <div class="kicker">Economy · Finance · Infrastructure</div>
-    <h1>Uzbekistan Economy</h1>
-    <div class="status"><span id="lastrun">Loading…</span> · <button type="button" id="healthbtn"><span id="healthtxt">sources</span></button></div>
-    <div id="sources"></div>
-  </header>
+<header class="head">
+  <a class="wordmark" href="#">Uzbekistan <span>Economy</span></a>
+  <div class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.39-1.42 1.42-5.39-5.39A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+    <input id="q" type="search" placeholder='Search   eurobond   -gold   "state budget"' aria-label="Search" autocomplete="off">
+  </div>
+</header>
+<nav class="nav">
+  <span class="live" id="live">Live<small id="lastrun"></small></span>
+  <div class="tabs" id="segRange" aria-label="Time range">
+    <button data-v="today">Today</button><button data-v="1">24 Hours</button><button data-v="7">7 Days</button><button data-v="30">30 Days</button><button data-v="0">All</button>
+  </div>
+  <span class="sep"></span>
+  <span class="navlabel">Importance</span>
+  <div class="tabs" id="segImp" aria-label="Minimum importance">
+    <button data-v="3">Any</button><button data-v="5">5+</button><button data-v="7">7+</button><button data-v="8">8+</button>
+  </div>
+  <div class="navright">
+    <label><input type="checkbox" id="dedupe" checked> Merge duplicates</label>
+    <button type="button" id="markRead">Mark all read</button>
+    <button type="button" id="reset">Reset</button>
+    <button type="button" id="healthbtn"><span id="healthtxt">Sources</span></button>
+  </div>
+</nav>
+<div id="sources"></div>
 
-  <section id="digest" hidden></section>
-
-  <hr>
-  <div class="controls">
-    <div class="row">
-      <input type="search" id="q" placeholder="Search headlines, companies, figures" aria-label="Search">
-    </div>
-    <div class="row">
-      <select id="minimp" aria-label="Minimum importance">
-        <option value="5">Importance 5+</option>
-        <option value="6">Importance 6+</option>
-        <option value="7">Importance 7+</option>
-        <option value="8">Importance 8+ (alerts)</option>
-      </select>
-      <select id="range" aria-label="Date range">
-        <option value="1">Last 24 hours</option>
-        <option value="7" selected>Last 7 days</option>
-        <option value="30">Last 30 days</option>
-        <option value="0">All time</option>
-      </select>
-      <select id="src" aria-label="Source"><option value="">All sources</option></select>
+<div class="grid">
+  <aside class="pane desks">
+    <h4>Desks</h4>
+    <ul id="fCat"></ul>
+  </aside>
+  <main class="pane list" id="listPane">
+    <div class="listtop">
+      <h2>Latest</h2>
+      <button class="pill" id="pAll" type="button">All</button>
+      <button class="pill" id="pUnread" type="button">Unread</button>
       <span class="count" id="count"></span>
     </div>
-    <div class="row cats" id="cats"></div>
-  </div>
-
-  <main id="list"></main>
-  <button id="more" hidden>Show more</button>
+    <div class="mdesks" id="mDesks"></div>
+    <div class="active" id="activeBar" hidden></div>
+    <div id="list"></div>
+    <button class="pill" id="more" hidden>Show more</button>
+  </main>
+  <section class="pane reader desktop" id="reader"></section>
 </div>
 
 <script>
 const TZ = "Asia/Tashkent";
 const CATS = {
-  macro_monetary:"Macro & CBU", banking_capital_markets:"Banking & capital markets",
-  infrastructure_energy:"Infrastructure & energy", investment_ifis:"Investment & IFIs",
-  corporates_privatization:"Corporates & privatisation", fiscal_regulation:"Fiscal & regulation",
-  trade_industry:"Trade & industry", global_markets:"Global markets", other:"Other"
+  macro_monetary:"Economy & Rates", banking_capital_markets:"Banks & Markets",
+  fiscal_regulation:"Budget & Policy", investment_ifis:"Deals & Investment",
+  infrastructure_energy:"Infrastructure & Energy", corporates_privatization:"Companies & Privatization",
+  trade_industry:"Trade & Industry", global_markets:"Global", other:"Other"
 };
-const PAGE = 60;
-let ALL = [], shown = PAGE, activeCats = new Set();
+const PAGE = 150;
+const DEFAULTS = {q:"", r:"7", i:"3", cat:[], ent:[], d:"1", u:"0"};
+
+let ALL = [], DIGEST = null, VIEW = [], shown = PAGE, selId = null, state = {...DEFAULTS};
+let lastVisit = 0, readIds = new Set();
+const mobile = () => window.matchMedia("(max-width:860px)").matches;
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmtTime = iso => new Intl.DateTimeFormat("en-GB",{timeZone:TZ,hour:"2-digit",minute:"2-digit"}).format(new Date(iso));
-const fmtDay = iso => new Intl.DateTimeFormat("en-GB",{timeZone:TZ,weekday:"long",day:"numeric",month:"long"}).format(new Date(iso));
+const fmt = (iso, o) => new Intl.DateTimeFormat("en-GB", {timeZone:TZ, ...o}).format(new Date(iso));
 const dayKey = iso => new Intl.DateTimeFormat("en-CA",{timeZone:TZ}).format(new Date(iso));
-function ago(iso){
+const todayKey = () => dayKey(new Date().toISOString());
+function rel(iso){
   const m = Math.round((Date.now() - new Date(iso)) / 60000);
-  if (m < 1) return "just now"; if (m < 60) return m + " min ago";
-  const h = Math.round(m/60); if (h < 48) return h + " h ago";
-  return Math.round(h/24) + " days ago";
+  if (m < 1) return "now"; if (m < 60) return m + " min";
+  if (m < 24*60) return Math.round(m/60) + " hr";
+  return fmt(iso, {day:"numeric", month:"short"});
 }
-async function getJSON(path, fallback){
-  try { const r = await fetch(path + "?t=" + Date.now()); if (!r.ok) throw 0; return await r.json(); }
-  catch { return fallback; }
-}
+async function getJSON(p, fb){ try { const r = await fetch(p + "?t=" + Date.now()); if (!r.ok) throw 0; return await r.json(); } catch { return fb; } }
 
-function renderStatus(st){
-  if (!st || !st.last_run){ $("lastrun").textContent = "No runs yet"; $("healthbtn").hidden = true; return; }
-  $("lastrun").textContent = "Updated " + ago(st.last_run);
-  const srcs = Object.entries(st.sources || {});
-  const bad = srcs.filter(([,s]) => !s.ok);
-  $("healthtxt").innerHTML = bad.length ? `<span class="bad">${bad.length} of ${srcs.length} sources failing</span>` : `${srcs.length} sources OK`;
-  $("sources").innerHTML = srcs.map(([id,s]) =>
-    `<div><span>${esc(s.name)}</span><span${s.ok ? "" : ' class="bad"'}>${s.ok ? "OK" : "failing: " + esc(s.error || "")}</span></div>`
-  ).join("") + (st.last_email_error ? `<div><span>Last email error</span><span class="bad">${esc(st.last_email_error)}</span></div>` : "");
-  $("healthbtn").onclick = () => $("sources").classList.toggle("open");
-}
+/* ---------- per-browser memory (optional; page works without it) ---------- */
+function loadLocal(){ try { lastVisit = +localStorage.getItem("uznt_lastVisit") || 0; readIds = new Set(JSON.parse(localStorage.getItem("uznt_read") || "[]")); } catch {} }
+function saveRead(){ try { localStorage.setItem("uznt_read", JSON.stringify([...readIds].slice(-3000))); } catch {} }
+function saveVisit(){ try { localStorage.setItem("uznt_lastVisit", String(Date.now())); } catch {} }
+const isNew = a => lastVisit && new Date(a.collected || a.published).getTime() > lastVisit;
+const isUnread = a => isNew(a) && !readIds.has(a.id);
 
-function renderDigest(digests, byId){
-  const d = (digests || [])[0];
-  if (!d || (!d.day_in_brief && !(d.top_stories || []).length)) return;
-  const tops = (d.top_stories || []).map(t => {
-    const a = byId[t.id];
-    const head = a ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(t.headline)}</a>` : esc(t.headline);
-    return `<li><b>${head}.</b> ${esc(t.take)}</li>`;
-  }).join("");
-  const watch = (d.watch || []).length ? `<p class="meta" style="font-size:16px;color:#555"><b>What to watch:</b> ${d.watch.map(esc).join("; ")}.</p>` : "";
-  $("digest").innerHTML = `<hr><div class="kicker" style="margin-bottom:10px">Daily digest · ${esc(d.label || d.date)}</div>
-    <h2>Today</h2><p>${esc(d.day_in_brief || "")}</p>${tops ? `<ul>${tops}</ul>` : ""}${watch}`;
-  $("digest").hidden = false;
+/* ---------- filters live in the page link (bookmarkable) ---------- */
+function readHash(){
+  const p = new URLSearchParams(location.hash.slice(1));
+  const list = k => (p.get(k) || "").split(",").filter(Boolean);
+  state = {q:p.get("q") || "", r:p.get("r") || DEFAULTS.r, i:p.get("i") || DEFAULTS.i,
+           cat:list("cat"), ent:list("ent"), d:p.get("d") ?? DEFAULTS.d, u:p.get("u") || DEFAULTS.u};
 }
-
-function buildControls(){
-  const sources = [...new Map(ALL.map(a => [a.source, a.source_name])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
-  $("src").innerHTML = `<option value="">All sources</option>` + sources.map(([id,n]) => `<option value="${esc(id)}">${esc(n)}</option>`).join("");
-  const present = Object.keys(CATS).filter(c => ALL.some(a => a.category === c));
-  $("cats").innerHTML = present.map(c => `<button data-cat="${c}" aria-pressed="false">${CATS[c]}</button>`).join("");
-  $("cats").querySelectorAll("button").forEach(b => b.onclick = () => {
-    const c = b.dataset.cat;
-    activeCats.has(c) ? activeCats.delete(c) : activeCats.add(c);
-    b.setAttribute("aria-pressed", activeCats.has(c));
-    shown = PAGE; render();
-  });
-}
-
-function filtered(){
-  const q = $("q").value.trim().toLowerCase();
-  const minImp = +$("minimp").value, days = +$("range").value, src = $("src").value;
-  const since = days ? Date.now() - days * 864e5 : 0;
-  return ALL.filter(a =>
-    a.importance >= minImp &&
-    (!since || new Date(a.published) >= since) &&
-    (!src || a.source === src) &&
-    (!activeCats.size || activeCats.has(a.category)) &&
-    (!q || [a.title_en, a.title, a.summary_en, a.why_it_matters, ...(a.entities||[]), ...(a.key_figures||[])].join(" ").toLowerCase().includes(q))
-  );
-}
-
-function storyHTML(a){
-  const imp = a.importance >= 8 ? `<span class="hot">importance ${a.importance}/10</span>` : `importance ${a.importance}/10`;
-  const figs = (a.key_figures || []).length ? `<p class="meta">Key figures: ${a.key_figures.map(esc).join(" · ")}</p>` : "";
-  const orig = a.title && a.title !== a.title_en && a.lang !== "en" ? `<p class="orig">Original headline: ${esc(a.title)}</p>` : "";
-  return `<article class="story">
-    <h2><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title_en)}</a></h2>
-    <p class="meta">${esc(CATS[a.category] || "")} · ${fmtTime(a.published)} · ${imp}</p>
-    <p><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source_name)}</a> reports:</p>
-    <blockquote>${esc(a.summary_en)}</blockquote>
-    ${a.why_it_matters ? `<p>${esc(a.why_it_matters)}</p>` : ""}
-    ${figs}${orig}
-  </article>`;
-}
-
-function render(){
-  const items = filtered();
-  $("count").textContent = items.length + (items.length === 1 ? " story" : " stories");
-  if (!items.length){
-    $("list").innerHTML = `<hr><div class="empty">${ALL.length ? "No stories match these filters." : "No stories yet. The first run fills this page."}</div>`;
-    $("more").hidden = true; return;
+function writeHash(){
+  const p = new URLSearchParams();
+  for (const [k, v] of Object.entries(state)){
+    const val = Array.isArray(v) ? v.join(",") : v, def = Array.isArray(DEFAULTS[k]) ? "" : DEFAULTS[k];
+    if (val !== def && val !== "") p.set(k, val);
   }
-  let html = "", lastDay = "";
-  for (const a of items.slice(0, shown)){
-    const k = dayKey(a.published);
-    if (k !== lastDay){ html += `<hr><div class="day">${fmtDay(a.published)}</div>`; lastDay = k; }
-    html += storyHTML(a);
+  history.replaceState(null, "", p.toString() ? "#" + p.toString() : location.pathname);
+}
+
+/* ---------- search: words (AND), -exclude, "exact phrase" ---------- */
+function parseQuery(q){
+  const terms = [], neg = [];
+  for (const m of q.toLowerCase().matchAll(/(-?)"([^"]+)"|(-?)(\S+)/g)){
+    const negative = m[1] === "-" || m[3] === "-", t = (m[2] || m[4] || "").trim();
+    if (!t || t === "-") continue; (negative ? neg : terms).push(t);
   }
+  return {terms, neg};
+}
+const hay = a => (a._hay ||= [a.title_en, a.title, a.summary_en, a.why_it_matters, a.source_name, ...(a.entities||[]), ...(a.key_figures||[])].join(" ").toLowerCase());
+function hi(text, terms){
+  let out = esc(text);
+  for (const t of terms){ if (t.length < 2) continue;
+    out = out.replace(new RegExp("(" + esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }
+  return out;
+}
+
+/* ---------- entities: tidy names, drop the outlets themselves ---------- */
+function prepEntities(){
+  const outlets = new Set(ALL.map(a => a.source_name.toLowerCase()));
+  for (const a of ALL){
+    const seen = new Set();
+    a.entities = (a.entities || []).map(e => String(e).replace(/\s+of the Republic of Uzbekistan$/i, "").replace(/\s+of Uzbekistan$/i, "").trim())
+      .filter(e => { const k = e.toLowerCase(); if (!e || seen.has(k) || outlets.has(k) || /\.uz$/i.test(e)) return false; seen.add(k); return true; });
+  }
+}
+
+/* ---------- merge duplicates: AI same-event links + similar headlines within 36 h ---------- */
+const STOP = new Set("the a an and or of to in on for from with by at as is are be its it this that after over into new says said will up uzbekistan uzbek uzbekistan's".split(" "));
+const toks = a => (a._tok ||= new Set((a.title_en || "").toLowerCase().replace(/[^a-z0-9$%. ]/g, " ").split(/\s+/).filter(w => w.length > 2 && !STOP.has(w))));
+function jaccard(x, y){ let i = 0; for (const w of x) if (y.has(w)) i++; return i / (x.size + y.size - i || 1); }
+function cluster(items){
+  const idx = new Map(items.map((a, i) => [a.id, i])), parent = items.map((_, i) => i);
+  const find = i => parent[i] === i ? i : (parent[i] = find(parent[i]));
+  const join = (i, j) => { const a = find(i), b = find(j); if (a !== b) parent[b] = a; };
+  items.forEach((a, i) => { if (a.same_event_as && idx.has(a.same_event_as)) join(idx.get(a.same_event_as), i); });
+  for (let i = 0; i < items.length; i++){
+    const ti = new Date(items[i].published).getTime();
+    for (let j = i + 1; j < items.length; j++){
+      if (ti - new Date(items[j].published).getTime() > 36*3600e3) break;
+      if (jaccard(toks(items[i]), toks(items[j])) >= (items[j].category === items[i].category ? 0.3 : 0.42)) join(i, j);
+    }
+  }
+  const by = new Map();
+  items.forEach((a, i) => { const r = find(i); (by.get(r) || by.set(r, []).get(r)).push(a); });
+  return [...by.values()].map(g => {
+    const latest = g.reduce((m, a) => a.published > m ? a.published : m, "");
+    g.sort((x, y) => y.importance - x.importance || (y.full_text ? 1 : 0) - (x.full_text ? 1 : 0) || x.published.localeCompare(y.published));
+    return {lead:g[0], also:g.slice(1), published:latest};
+  }).sort((x, y) => y.published.localeCompare(x.published));
+}
+
+/* ---------- filtering ---------- */
+function passes(a, skip){
+  const s = state;
+  if (a.importance < +s.i) return false;
+  if (s.r === "today"){ if (dayKey(a.published) !== todayKey()) return false; }
+  else if (+s.r && new Date(a.published) < Date.now() - +s.r * 864e5) return false;
+  if (skip !== "cat" && s.cat.length && !s.cat.includes(a.category)) return false;
+  if (s.ent.length && !s.ent.some(e => (a.entities || []).includes(e))) return false;
+  if (s.u === "1" && !isUnread(a)) return false;
+  if (s.q){ const {terms, neg} = parseQuery(s.q), h = hay(a);
+    if (!terms.every(t => h.includes(t)) || neg.some(t => h.includes(t))) return false; }
+  return true;
+}
+function renderDesks(){
+  const cnt = new Map(); let total = 0;
+  for (const a of ALL) if (passes(a, "cat")){ cnt.set(a.category, (cnt.get(a.category) || 0) + 1); total++; }
+  const keys = Object.keys(CATS).filter(c => ALL.some(a => a.category === c));
+  const allOn = !state.cat.length;
+  $("fCat").innerHTML = `<li class="all"><button data-cat="" aria-pressed="${allOn}"><span>All news</span><span class="n">${total}</span></button></li>` +
+    keys.map(c => `<li><button data-cat="${c}" aria-pressed="${state.cat.includes(c)}" class="${cnt.get(c) ? "" : "zero"}"><span>${CATS[c]}</span><span class="n">${cnt.get(c) || 0}</span></button></li>`).join("");
+  $("mDesks").innerHTML = `<button class="pill" data-cat="" aria-pressed="${allOn}">All news</button>` +
+    keys.map(c => `<button class="pill" data-cat="${c}" aria-pressed="${state.cat.includes(c)}">${CATS[c]}</button>`).join("");
+}
+
+/* ---------- rendering ---------- */
+function syncControls(){
+  if (document.activeElement !== $("q")) $("q").value = state.q;
+  for (const b of $("segRange").children) b.setAttribute("aria-pressed", b.dataset.v === state.r);
+  for (const b of $("segImp").children) b.setAttribute("aria-pressed", b.dataset.v === state.i);
+  $("dedupe").checked = state.d === "1";
+  $("pAll").setAttribute("aria-pressed", state.u !== "1"); $("pUnread").setAttribute("aria-pressed", state.u === "1");
+  const chips = state.ent.map(e => `<button data-rment="${esc(e)}">${esc(e)} ✕</button>`);
+  $("activeBar").innerHTML = chips.length ? `<span style="color:var(--muted)">Filtered by:</span>` + chips.join("") : "";
+  $("activeBar").hidden = !chips.length;
+}
+function rowHTML(g, terms){
+  const a = g.lead;
+  const t = dayKey(g.published) === todayKey() ? rel(g.published) : fmt(g.published, {hour:"2-digit", minute:"2-digit"});
+  const sc = a.importance >= 8 ? "hot" : a.importance >= 6 ? "mid" : "";
+  const unread = isUnread(a) || g.also.some(isUnread);
+  const read = !unread && lastVisit && [a, ...g.also].every(x => readIds.has(x.id) || !isNew(x)) && [a, ...g.also].some(x => readIds.has(x.id));
+  return `<div class="row${a.importance <= 4 ? " minor" : ""}${read ? " read" : ""}${a.id === selId ? " sel" : ""}" data-id="${a.id}">
+    <span class="t">${t}</span><span class="sc ${sc}">${a.importance}</span>
+    <span class="h">${hi(a.title_en, terms)}</span><span class="dup" title="${g.also.length + 1} sources">${g.also.length ? "+" + g.also.length : ""}</span></div>`;
+}
+function render(keepScroll){
+  writeHash(); syncControls(); renderDesks();
+  const items = ALL.filter(a => passes(a));
+  VIEW = state.d === "1" ? cluster(items) : items.map(a => ({lead:a, also:[], published:a.published}));
+  $("count").textContent = VIEW.length === items.length ? `${items.length} stories` : `${VIEW.length} events · ${items.length} stories`;
+  if (!VIEW.length){
+    $("list").innerHTML = `<div class="empty">${ALL.length ? "No stories match these filters." : "No stories yet. The first run fills this page."}</div>`;
+    $("more").hidden = true; renderReader(); return;
+  }
+  const {terms} = parseQuery(state.q);
+  let html = "", last = "";
+  for (const g of VIEW.slice(0, shown)){
+    const k = dayKey(g.published);
+    if (k !== last){ html += `<div class="day">${k === todayKey() ? "Today" : fmt(g.published, {weekday:"long", day:"numeric", month:"long"})}</div>`; last = k; }
+    html += rowHTML(g, terms);
+  }
+  const sc = $("listPane").scrollTop;
   $("list").innerHTML = html;
-  $("more").hidden = items.length <= shown;
+  if (keepScroll) $("listPane").scrollTop = sc;
+  $("more").hidden = VIEW.length <= shown;
+  if (selId && !VIEW.some(g => g.lead.id === selId)) selId = null;
+  renderReader();
+}
+
+function storyHTML(g){
+  const a = g.lead, {terms} = parseQuery(state.q);
+  const ents = (a.entities || []).map(e => `<button class="chip" data-ent="${esc(e)}">${esc(e)}</button>`).join("");
+  const figs = (a.key_figures || []).map(f => `<li>${esc(f)}</li>`).join("");
+  const srcs = [a, ...g.also].map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source_name)} ↗<span>${fmt(x.published, {day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"})}</span></a>`).join("");
+  return `<div class="kick"><b>${esc(CATS[a.category] || "")}</b><span class="meta">${fmt(a.published, {day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"})} · Importance ${a.importance}/10</span></div>
+    <h1>${hi(a.title_en, terms)}</h1>
+    <p class="sum">${hi(a.summary_en, terms)}</p>
+    ${a.why_it_matters ? `<div class="box"><div class="bh">Why it matters</div><div class="bb">${esc(a.why_it_matters)}</div></div>` : ""}
+    ${figs ? `<div class="box"><div class="bh">Key figures</div><div class="bb"><ul>${figs}</ul></div></div>` : ""}
+    ${ents ? `<div class="box"><div class="bh">In this story</div><div class="bb chips">${ents}</div></div>` : ""}
+    <div class="box"><div class="bh">${g.also.length ? `Read the original (${g.also.length + 1} sources)` : "Read the original"}</div><div class="bb srcs">${srcs}</div></div>
+    ${a.title && a.title !== a.title_en ? `<p class="orig">Original headline: ${esc(a.title)}</p>` : ""}`;
+}
+const hint = () => `<div class="hint"><kbd>↑</kbd> <kbd>↓</kbd> move · <kbd>Enter</kbd> open original · <kbd>/</kbd> search · <kbd>Esc</kbd> back to the digest</div>`;
+function digestHTML(){
+  const d = DIGEST;
+  if (!d || (!d.day_in_brief && !(d.top_stories || []).length))
+    return `<div class="kick"><b>Reader</b></div><h1>Select a story</h1><p class="sum">Click any headline to read it here.</p>${hint()}`;
+  const tops = (d.top_stories || []).map(t => `<li><div><span class="hl" data-go="${esc(t.id)}">${esc(t.headline)}</span>${esc(t.take)}</div></li>`).join("");
+  const watch = (d.watch || []).length ? `<div class="box" style="margin-top:16px"><div class="bh">What to watch</div><div class="bb"><ul>${d.watch.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div></div>` : "";
+  return `<div class="digest"><div class="kick"><b>Morning Digest</b><span class="meta">${esc(d.label || d.date)}</span></div>
+    <h1>The day in Uzbekistan's economy</h1><p class="sum">${esc(d.day_in_brief || "")}</p>${tops ? `<ol>${tops}</ol>` : ""}${watch}</div>${hint()}`;
+}
+function renderReader(){
+  document.querySelectorAll(".inline").forEach(n => n.remove());
+  const g = VIEW.find(x => x.lead.id === selId);
+  if (mobile()){
+    if (g){ const row = document.querySelector(`.row[data-id="${selId}"]`); row && row.insertAdjacentHTML("afterend", `<div class="inline reader">${storyHTML(g)}</div>`); }
+    return;
+  }
+  const i = g ? VIEW.indexOf(g) : -1;
+  $("reader").innerHTML = g ? storyHTML(g) + `<div class="rnav"><button class="pill" data-step="-1">↑ Previous</button><button class="pill" data-step="1">Next ↓</button><button class="pill" data-step="0">Digest</button><span>${i + 1} of ${VIEW.length}</span></div>` : digestHTML();
+  $("reader").scrollTop = 0;
+}
+function select(id, scroll){
+  selId = id;
+  const g = VIEW.find(x => x.lead.id === id);
+  if (g){ [g.lead, ...g.also].forEach(a => readIds.add(a.id)); saveRead(); }
+  document.querySelectorAll(".row").forEach(r => { r.classList.toggle("sel", r.dataset.id === id); if (r.dataset.id === id && lastVisit) r.classList.add("read"); });
+  renderReader();
+  if (scroll){ const r = document.querySelector(`.row[data-id="${id}"]`); r && r.scrollIntoView({block:"nearest"}); }
+}
+function step(n){
+  if (!VIEW.length) return;
+  let i = VIEW.findIndex(g => g.lead.id === selId);
+  i = i < 0 ? 0 : Math.min(VIEW.length - 1, Math.max(0, i + n));
+  if (i >= shown){ shown = i + PAGE; render(true); }
+  select(VIEW[i].lead.id, true);
+}
+function renderStatus(st){
+  if (!st || !st.last_run){ $("lastrun").textContent = "waiting for first run"; return; }
+  const m = Math.round((Date.now() - new Date(st.last_run)) / 60000);
+  $("lastrun").textContent = "updated " + (m < 60 ? m + " min ago" : Math.round(m/60) + " hr ago");
+  const srcs = Object.entries(st.sources || {}), bad = srcs.filter(([,s]) => !s.ok);
+  $("healthtxt").innerHTML = bad.length ? `<span class="bad">${bad.length} of ${srcs.length} sources failing</span>` : `${srcs.length} sources OK`;
+  $("sources").innerHTML = srcs.map(([,s]) => `<div><span>${esc(s.name)}</span><span${s.ok ? "" : ' class="bad"'}>${s.ok ? "OK" : "failing: " + esc(s.error || "")}</span></div>`).join("")
+    + (st.last_email_error ? `<div><span>Last email error</span><span class="bad">${esc(st.last_email_error)}</span></div>` : "");
+}
+
+/* ---------- events ---------- */
+function wire(){
+  let qt; $("q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { state.q = e.target.value; shown = PAGE; render(); }, 120); });
+  $("segRange").onclick = e => { const v = e.target.dataset.v; if (v !== undefined){ state.r = v; shown = PAGE; render(); } };
+  $("segImp").onclick = e => { const v = e.target.dataset.v; if (v !== undefined){ state.i = v; shown = PAGE; render(); } };
+  $("dedupe").onchange = e => { state.d = e.target.checked ? "1" : "0"; render(); };
+  $("pAll").onclick = () => { state.u = "0"; shown = PAGE; render(); };
+  $("pUnread").onclick = () => { state.u = "1"; shown = PAGE; render(); };
+  $("reset").onclick = () => { state = {...DEFAULTS, cat:[], ent:[]}; selId = null; shown = PAGE; render(); };
+  $("markRead").onclick = () => { ALL.forEach(a => readIds.add(a.id)); saveRead(); render(true); };
+  $("healthbtn").onclick = () => $("sources").classList.toggle("open");
+  const deskClick = e => {
+    const b = e.target.closest("[data-cat]"); if (!b) return;
+    const c = b.dataset.cat;
+    state.cat = !c ? [] : state.cat.includes(c) ? state.cat.filter(x => x !== c) : [...state.cat, c];
+    shown = PAGE; render();
+  };
+  $("fCat").onclick = deskClick; $("mDesks").onclick = deskClick;
+  $("list").onclick = e => { const r = e.target.closest(".row"); if (r) select(r.dataset.id === selId && mobile() ? null : r.dataset.id); };
+  $("more").onclick = () => { shown += PAGE; render(true); };
+  document.addEventListener("click", e => {
+    const rm = e.target.closest("[data-rment]"); if (rm){ state.ent = state.ent.filter(x => x !== rm.dataset.rment); render(); return; }
+    const ent = e.target.closest("[data-ent]"); if (ent){ const v = ent.dataset.ent; if (!state.ent.includes(v)) state.ent = [...state.ent, v]; shown = PAGE; render(); return; }
+    const go = e.target.closest("[data-go]"); if (go){ const id = go.dataset.go, find = () => VIEW.find(x => x.lead.id === id || x.also.some(a => a.id === id));
+      let g = find(); if (!g){ state = {...DEFAULTS, cat:[], ent:[], r:"0"}; render(); g = find(); }
+      if (g){ const i = VIEW.indexOf(g); if (i >= shown){ shown = i + PAGE; render(true); } select(g.lead.id, true); } return; }
+    const st = e.target.closest("[data-step]"); if (st){ const n = +st.dataset.step; n ? step(n) : select(null); }
+  });
+  document.addEventListener("keydown", e => {
+    if (e.target.matches("input[type=search], input[type=text], textarea")){ if (e.key === "Escape" || e.key === "Enter") e.target.blur(); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "/"){ e.preventDefault(); $("q").focus(); $("q").select(); }
+    else if (e.key === "ArrowDown" || e.key === "j"){ e.preventDefault(); step(1); }
+    else if (e.key === "ArrowUp" || e.key === "k"){ e.preventDefault(); step(-1); }
+    else if ((e.key === "Enter" || e.key === "o") && selId){ const a = ALL.find(x => x.id === selId); a && window.open(a.url, "_blank", "noopener"); }
+    else if (e.key === "Escape"){ select(null); }
+  });
+  window.addEventListener("hashchange", () => { readHash(); render(); });
+  window.addEventListener("pagehide", saveVisit);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") saveVisit(); });
 }
 
 (async function init(){
+  loadLocal(); readHash(); wire();
   const [articles, digests, status] = await Promise.all([
     getJSON("data/articles.json", []), getJSON("data/digests.json", []), getJSON("data/status.json", null)
   ]);
-  ALL = articles.sort((a,b) => b.published.localeCompare(a.published));
+  ALL = articles.sort((a, b) => b.published.localeCompare(a.published));
+  prepEntities();
+  DIGEST = (digests || [])[0] || null;
   renderStatus(status);
-  renderDigest(digests, Object.fromEntries(ALL.map(a => [a.id, a])));
-  buildControls();
-  ["q","minimp","range","src"].forEach(id => $(id).addEventListener("input", () => { shown = PAGE; render(); }));
-  $("more").onclick = () => { shown += PAGE; render(); };
   render();
+  setInterval(() => { renderStatus(status); }, 60e3);
 })();
 </script>
 </body>

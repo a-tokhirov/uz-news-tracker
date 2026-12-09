@@ -22,7 +22,10 @@ def main() -> int:
     store = Store(cfg.data_dir, cfg.state_dir)
     now = now_utc()
     since = now - timedelta(hours=24)
-    articles = [a for a in store.load_articles() if parse_iso(a["collected"]) >= since]
+    articles = [
+        a for a in store.load_articles()
+        if parse_iso(a["collected"]) >= since and a["importance"] >= cfg.min_importance
+    ]
     articles.sort(key=lambda a: (-a["importance"], a["published"]))
     date_label = today_label(cfg.timezone)
     log.info("%d stories in the last 24 hours", len(articles))

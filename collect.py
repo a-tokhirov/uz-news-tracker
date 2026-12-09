@@ -6,14 +6,25 @@ import logging
 import sys
 from datetime import timedelta
 
-from tracker.ai import make_ai
+from tracker.ai import clean_tool_output, make_ai
 from tracker.config import load_config, setup_logging
-from tracker.fetch import fetch_article_text, fetch_source, iso, now_utc, parse_iso
+from tracker.fetch import _date_from_text, fetch_article_text, fetch_source, iso, now_utc, parse_iso
 from tracker.mailer import send_email
 from tracker.render import render_alert
 from tracker.store import Store
 
 log = logging.getLogger("collect")
+
+
+def repair(a: dict, html_ids: set) -> dict:
+    """Fix stories saved by older versions: spilled AI markup, and undated items from
+    HTML listing pages whose real date is in the headline."""
+    a = clean_tool_output(a)
+    if a.get("source") in html_ids:
+        d, title = _date_from_text(a.get("title", ""))
+        if d:
+            a["published"], a["title"] = iso(d), title
+    return a
 
 
 def chunks(seq, n):
@@ -76,7 +87,7 @@ def main() -> int:
                 if not r:
                     log.warning("model skipped item %s", it["id"])
                     continue
-                if r.get("relevant") and int(r.get("importance", 0)) >= cfg.min_importance:
+                if r.get("relevant") and int(r.get("importance", 0)) >= cfg.archive_min:
                     it.update(
                         category=r.get("category", "other"),
                         importance=int(r["importance"]),
@@ -92,12 +103,19 @@ def main() -> int:
         # 3. read and analyse relevant articles ---------------------------------------
         recent_alerts = store.load_alerts()
         recent_titles = [a["title_en"] for a in recent_alerts]
+        # stories from the last 48 h, so the AI can say "this is the same event as story X"
+        recent_cut = run_started - timedelta(hours=48)
+        recent_stories = [
+            (a["id"], a["title_en"]) for a in store.load_articles()
+            if parse_iso(a["collected"]) >= recent_cut and a["importance"] >= cfg.deep_min
+        ][:150]
+        known_ids = {i for i, _ in recent_stories}
         for it in relevant:
             if it["importance"] < cfg.deep_min:
                 continue
             text = "" if cfg.fixtures_dir else fetch_article_text(it["url"], cfg.article_chars)
             try:
-                a = ai.analyze(it, text, recent_titles)
+                a = ai.analyze(it, text, recent_titles, recent_stories)
             except Exception as e:  # noqa: BLE001 - keep the headline-level summary
                 log.warning("analysis failed for %s: %s", it["url"], e)
                 continue
@@ -112,11 +130,17 @@ def main() -> int:
                 full_text=bool(text),
             )
             it["_repeat"] = bool(a.get("repeat_of_recent_alert"))
+            same = (a.get("same_event_as") or "").strip()
+            if same in known_ids and same != it["id"]:
+                it["same_event_as"] = same
+            recent_stories.insert(0, (it["id"], it["title_en"]))  # later stories in this run can link to it
+            known_ids.add(it["id"])
 
         # 4. save ------------------------------------------------------------------------
-        keep = [it for it in relevant if it["importance"] >= cfg.min_importance]
+        keep = [it for it in relevant if it["importance"] >= cfg.archive_min]
         records = [{k: v for k, v in it.items() if not k.startswith("_")} for it in keep]
-        total = store.add_articles(records, cfg.archive_days)
+        html_ids = {s["id"] for s in cfg.sources if s["type"] == "html"}
+        total = store.add_articles(records, cfg.archive_days, fix=lambda a: repair(a, html_ids))
         log.info("archive now holds %d stories", total)
 
         # 5. alerts ---------------------------------------------------------------------
