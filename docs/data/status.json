@@ -3,69 +3,70 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-09T20:24:17Z",
    "items": 20,
-   "error": null
+   "error": "HTTPSConnectionPool(host='www.uzdaily.uz', port=443): Max retries exceeded with url: /en/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uzdaily.uz', port=443) at 0x7f40f06401d0>, 'Conne",
+   "last_error_at": "2026-12-09T21:43:53Z"
   },
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 30,
    "error": null
   },
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 20,
    "error": null
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 100,
    "error": null
   },
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-09T20:24:17Z",
+   "last_ok": "2026-12-09T21:43:53Z",
    "items": 10,
    "error": null
   }
  },
- "last_run": "2026-12-09T20:24:17Z",
- "last_run_new": 2,
+ "last_run": "2026-12-09T21:43:53Z",
+ "last_run_new": 0,
  "last_run_relevant": 0,
  "usage_last_run": {
   "input_tokens": 2607,
