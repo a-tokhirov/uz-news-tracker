@@ -57,11 +57,11 @@ ANALYZE_TOOL = {
             "title_en": {"type": "string", "description": "Clear, specific English headline, at most 14 words."},
             "summary_en": {
                 "type": "string",
-                "description": "1-2 sentences, at most 45 words: what happened, with the key number, parties and date.",
+                "description": "2-3 sentences, at most 70 words: what happened, with the key numbers, parties and dates.",
             },
             "why_it_matters": {
                 "type": "string",
-                "description": "One or two sentences, at most 35 words, on the consequence for investors, deal flow, "
+                "description": "One or two sentences, at most 50 words, on the consequence for investors, deal flow, "
                 "rates, valuations or the sector. Concrete, no filler. Empty string if there is none.",
             },
             "key_figures": {
@@ -103,12 +103,13 @@ DIGEST_TOOL = {
         "properties": {
             "day_in_brief": {
                 "type": "string",
-                "description": "3 sentences, at most 70 words: the day's economic and financial picture for "
-                "Uzbekistan. Lead with what matters most. No filler.",
+                "description": "6-8 sentences (120-180 words): the day's economic and financial picture for Uzbekistan. "
+                "Lead with what matters most, connect related stories (e.g. budget, debt and reserves), and end "
+                "with what it means for investors. No filler.",
             },
             "top_stories": {
                 "type": "array",
-                "maxItems": 5,
+                "maxItems": 8,
                 "items": {
                     "type": "object",
                     "properties": {
@@ -121,22 +122,36 @@ DIGEST_TOOL = {
                         "headline": {"type": "string"},
                         "take": {
                             "type": "string",
-                            "description": "2 short sentences, at most 40 words: what happened and what it means "
-                            "for investors / deal flow / the sector.",
+                            "description": "3-4 sentences (60-90 words): what happened with the key numbers, the context "
+                            "(why now, what came before), who gains or loses, and what it means for investors, "
+                            "deal flow or the sector.",
                         },
                     },
                     "required": ["id", "headline", "take"],
                 },
             },
+            "numbers": {
+                "type": "array",
+                "maxItems": 8,
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "figure": {"type": "string", "description": "the number, e.g. '$58.7bn', '2.7% of GDP'"},
+                        "meaning": {"type": "string", "description": "what it is, in under 15 words"},
+                    },
+                    "required": ["figure", "meaning"],
+                },
+                "description": "5-8 key figures from today's stories, most important first.",
+            },
             "watch": {
                 "type": "array",
-                "maxItems": 3,
+                "maxItems": 5,
                 "items": {"type": "string"},
-                "description": "Up to 3 short items (at most 15 words each) worth watching next: pending decisions, upcoming data, "
+                "description": "Up to 5 items (one sentence each) worth watching next: pending decisions, upcoming data, "
                 "open questions raised by today's news.",
             },
         },
-        "required": ["day_in_brief", "top_stories", "watch"],
+        "required": ["day_in_brief", "top_stories", "numbers", "watch"],
     },
 }
 
@@ -157,7 +172,7 @@ if the story has no real consequence, say so briefly or leave it empty."""
 
 DIGEST_RULES = """You write the daily morning digest for the reader described above from the stories
 collected in the last 24 hours. Merge stories that cover the same event (list the extra ids in also_ids).
-Pick at most 5 top stories, ordered by importance to an investor. Be direct; no filler, no hype,
+Pick 5 to 8 top stories (fewer on a quiet day), ordered by importance to an investor. Be direct; no filler, no hype,
 no generic statements. Use only facts from the stories given."""
 
 
@@ -258,7 +273,7 @@ class ClaudeAI:
             f"Recent archive stories (id | headline):\n{archive}"
         )
         return self._call(
-            self.cfg.models["analyze"], _system(self.cfg, ANALYZE_RULES), ANALYZE_TOOL, user, max_tokens=900
+            self.cfg.models["analyze"], _system(self.cfg, ANALYZE_RULES), ANALYZE_TOOL, user, max_tokens=1200
         )
 
     def digest(self, articles: list[dict], date_label: str) -> dict:
@@ -279,7 +294,7 @@ class ClaudeAI:
         ]
         user = f"Digest date: {date_label}\nStories (one JSON object per line):\n" + "\n".join(lines)
         return self._call(
-            self.cfg.models["digest"], _system(self.cfg, DIGEST_RULES), DIGEST_TOOL, user, max_tokens=8000
+            self.cfg.models["digest"], _system(self.cfg, DIGEST_RULES), DIGEST_TOOL, user, max_tokens=12000
         )
 
 
@@ -341,6 +356,7 @@ class MockAI:
         return {
             "day_in_brief": f"Mock digest for {date_label}: {len(articles)} relevant stories collected.",
             "top_stories": [{"id": a["id"], "headline": a["title_en"], "take": a["summary_en"]} for a in top],
+            "numbers": [{"figure": "$1bn", "meaning": "Mock figure"}],
             "watch": ["Mock watch item"],
         }
 

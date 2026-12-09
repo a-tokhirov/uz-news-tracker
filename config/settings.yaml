@@ -10,7 +10,7 @@ models:
 
 thresholds:
   archive_min: 3           # stories scored at least this go on the web archive (3-4 = minor economic news)
-  min_importance: 5        # stories scored at least this go in the daily digest email
+  min_importance: 4        # stories scored at least this go in the daily digest email
   deep_min: 5              # at or above this, the full article is read and analysed
   alert_min: 8             # at or above this, an instant email alert goes out
   alert_max_age_hours: 6   # never alert on stories older than this

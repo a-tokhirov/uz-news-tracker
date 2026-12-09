@@ -118,6 +118,18 @@ def render_digest(digest: dict | None, articles: list[dict], date_label: str, tz
         sections.append(f"<h2 {H2}>Today</h2><p {P}>{escape(digest['day_in_brief'])}</p>")
         text.append(digest["day_in_brief"])
 
+    numbers = (digest or {}).get("numbers") or []
+    if numbers:
+        rows = "".join(
+            f'<tr><td style="padding:7px 14px 7px 0;font-size:19px;font-weight:800;white-space:nowrap;vertical-align:top;'
+            f'color:{INK};border-bottom:1px solid #e5e5e5;">{escape(n.get("figure", ""))}</td>'
+            f'<td style="padding:7px 0;font-size:16px;line-height:1.45;color:{GREY};border-bottom:1px solid #e5e5e5;">'
+            f'{escape(n.get("meaning", ""))}</td></tr>'
+            for n in numbers
+        )
+        sections.append(f'<h2 {H2}>Numbers of the day</h2><table style="border-collapse:collapse;width:100%;margin-top:8px;">{rows}</table>')
+        text.append("Numbers: " + "; ".join(f"{n.get('figure')} {n.get('meaning')}" for n in numbers))
+
     top = (digest or {}).get("top_stories") or [
         {"id": a["id"]} for a in sorted(articles, key=lambda a: -a["importance"])[:7]
     ]
@@ -147,8 +159,9 @@ def render_digest(digest: dict | None, articles: list[dict], date_label: str, tz
             if cat not in groups:
                 continue
             lis = "".join(
-                f'<li style="margin:0 0 8px;"><a href="{escape(a["url"])}" {A}>{escape(a["title_en"])}</a>'
-                f' <span style="color:{MUTED};font-size:15px;">{escape(a["source_name"])}</span></li>'
+                f'<li style="margin:0 0 14px;"><a href="{escape(a["url"])}" {A}>{escape(a["title_en"])}</a>'
+                f' <span style="color:{MUTED};font-size:14px;">{escape(a["source_name"])} · {a["importance"]}/10</span>'
+                f'<div style="font-size:15px;line-height:1.5;color:{GREY};margin-top:3px;">{escape(a["summary_en"])}</div></li>'
                 for a in sorted(groups[cat], key=lambda a: -a["importance"])
             )
             parts.append(f'<h3 {H3}>{escape(CATEGORIES[cat])}</h3><ul style="font-size:17px;line-height:1.5;padding-left:28px;margin:0;">{lis}</ul>')
