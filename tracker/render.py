@@ -57,6 +57,9 @@ def _meta(a: dict, tz: str) -> str:
 def _story(a: dict, tz: str, headline: str | None = None, take: str | None = None, also: list | None = None) -> str:
     """One story, newsletter style: headline, 'Source reports:', grey quote, then the take."""
     src = f'<a href="{escape(a["url"])}" {A}>{escape(a["source_name"])}</a>'
+    if also:  # one link per outlet, not one per article
+        seen = {a["source_name"]}
+        also = [x for x in also if not (x["source_name"] in seen or seen.add(x["source_name"]))]
     if also:
         src += " (also " + ", ".join(f'<a href="{escape(x["url"])}" {A}>{escape(x["source_name"])}</a>' for x in also) + ")"
     figs = ""
