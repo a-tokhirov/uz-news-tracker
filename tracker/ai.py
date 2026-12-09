@@ -103,12 +103,12 @@ DIGEST_TOOL = {
         "properties": {
             "day_in_brief": {
                 "type": "string",
-                "description": "3-5 sentences: the day's economic and financial picture for Uzbekistan. "
-                "Lead with what matters most. No filler.",
+                "description": "3 sentences, at most 70 words: the day's economic and financial picture for "
+                "Uzbekistan. Lead with what matters most. No filler.",
             },
             "top_stories": {
                 "type": "array",
-                "maxItems": 7,
+                "maxItems": 5,
                 "items": {
                     "type": "object",
                     "properties": {
@@ -121,8 +121,8 @@ DIGEST_TOOL = {
                         "headline": {"type": "string"},
                         "take": {
                             "type": "string",
-                            "description": "2 sentences: what happened and what it means for "
-                            "investors / deal flow / the sector.",
+                            "description": "2 short sentences, at most 40 words: what happened and what it means "
+                            "for investors / deal flow / the sector.",
                         },
                     },
                     "required": ["id", "headline", "take"],
@@ -130,9 +130,9 @@ DIGEST_TOOL = {
             },
             "watch": {
                 "type": "array",
-                "maxItems": 4,
+                "maxItems": 3,
                 "items": {"type": "string"},
-                "description": "Short items worth watching next: pending decisions, upcoming data, "
+                "description": "Up to 3 short items (at most 15 words each) worth watching next: pending decisions, upcoming data, "
                 "open questions raised by today's news.",
             },
         },
@@ -157,7 +157,7 @@ if the story has no real consequence, say so briefly or leave it empty."""
 
 DIGEST_RULES = """You write the daily morning digest for the reader described above from the stories
 collected in the last 24 hours. Merge stories that cover the same event (list the extra ids in also_ids).
-Pick at most 7 top stories, ordered by importance to an investor. Be direct; no filler, no hype,
+Pick at most 5 top stories, ordered by importance to an investor. Be direct; no filler, no hype,
 no generic statements. Use only facts from the stories given."""
 
 

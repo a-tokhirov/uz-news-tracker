@@ -24,7 +24,9 @@ def main() -> int:
     since = now - timedelta(hours=24)
     articles = [
         a for a in store.load_articles()
-        if parse_iso(a["collected"]) >= since and a["importance"] >= cfg.min_importance
+        if parse_iso(a["collected"]) >= since
+        and parse_iso(a["published"]) >= now - timedelta(hours=48)  # skip old items found late
+        and a["importance"] >= cfg.min_importance
     ]
     articles.sort(key=lambda a: (-a["importance"], a["published"]))
     date_label = today_label(cfg.timezone)
