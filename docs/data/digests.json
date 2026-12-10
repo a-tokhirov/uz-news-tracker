@@ -1,5 +1,137 @@
 [
  {
+  "date": "2026-12-10",
+  "label": "Thu 10 Dec 2026",
+  "created": "2026-12-10T03:35:57Z",
+  "sent": true,
+  "sent_at": "2026-12-10T03:35:57Z",
+  "count": 73,
+  "day_in_brief": "Uzbekistan's 2027 budget dominated the day, and it points to a heavier funding need. The draft passed first reading on 9 December. State revenue is set to fall 5.9% to UZS 416trn (14.8% of GDP) on conservative gold assumptions, while spending edges up to UZS 464.7trn. The consolidated deficit widens from 1.5% to 2.7% of GDP. Borrowing ceilings rise about 48%, to UZS 133trn equivalent, and the separate domestic and external limits are merged. The Audit Chamber warns of external debt risk. The same gold dependence shows in reserves, which fell to $58.7bn on 1 December as gold dropped 9%; reserves are down for a third straight month. Against this, Uzum priced a $206m sum-denominated Eurobond at 17.25%, the first by a non-bank private issuer, which shows foreign appetite for UZS paper. The Senate passed the escrow law for shared construction, which creates a new bank funding channel. JBIC's transport MoU and Fitch's positive outlook on Tashkent add to the pipeline. Investors should expect higher sovereign supply in 2027, a gold-driven reserve and fiscal path, and no change to core tax rates.",
+  "top_stories": [
+   {
+    "id": "b58881f02a8bb302",
+    "headline": "Uzum prices $206m sum-denominated Eurobond in Vienna at 17.25%",
+    "take": "Uzum placed three-year sum-denominated Eurobonds with a UZS equivalent of $206m, upsized from a $150m target on demand mostly from large US institutions. The 17.25% coupon is below the 18% on its September domestic bond. It is the first Eurobond by a non-bank private company in Uzbekistan; BCP Securities and Oman Investment Bank arranged it. This sets a precedent for private corporate issuers and shows foreign appetite for local-currency paper, which supports pipeline and pricing for other issuers."
+   },
+   {
+    "id": "0f688892ff668c66",
+    "headline": "2027 budget: revenues fall almost 6%, deficit widens to 2.7% of GDP",
+    "take": "The Ministry of Economy and Finance's 2027 draft sets state revenue at UZS 416trn (-5.9%) against spending of UZS 464.7trn. The consolidated deficit rises from 1.5% to 2.7% of GDP. Growth is assumed at 7% and inflation at 6%. Revenue falls because gold price assumptions have been reset conservatively. The bill passed first reading on 9 December and can still change. Public debt is forecast at 24.7% of GDP at end-2026, rising to 25.4% in 2028. Expect more sovereign borrowing; the gold assumption leaves upside to revenue.",
+    "also_ids": [
+     "0d30f5186d932147",
+     "29f470ef7bbb2115",
+     "18cf1db3e1b9ec25"
+    ]
+   },
+   {
+    "id": "34983826e4bd127c",
+    "headline": "2027 borrowing ceilings up ~48% with merged limit; Audit Chamber warns",
+    "take": "The draft sets a combined UZS 85trn ceiling for budget-support borrowing, $4bn for external investment-project loans and $6bn for new PPP commitments. Total limits rise about 48% to UZS 133trn from UZS 90trn. Debt repayment is UZS 43.9trn in 2027 and interest costs rise 11.3% to UZS 27.1trn. The Audit Chamber warns that dropping separate external limits risks a sharp rise in external debt. It also notes under 10% disbursement on 25 projects worth $2.9bn. Public debt was $48.86bn on 1 October, and 85% of it is external. This points to a larger IFI and Eurobond pipeline, and to debt-service and rating scrutiny.",
+    "also_ids": [
+     "3e6d38b1827d03c9",
+     "d5e98a1e35f00962",
+     "120835327bf93f41"
+    ]
+   },
+   {
+    "id": "b24175a511e0d0d2",
+    "headline": "Reserves fall to $58.7bn, a 14-month low, as gold slides",
+    "take": "Gold and FX reserves fell $4.89bn (7.7%) in November to $58.74bn as of 1 December. Gold fell 9% to $52.75bn, with the price down from $3,981 to $3,657 an ounce. Reserves have fallen three months in a row, by $13.4bn in total, and are 23.8% below the March peak. FX holdings rose to $5.42bn. Most of the drop is valuation, not outflows, but gold is about 90% of reserves. Reserve cover and the budget's gold-linked revenue both swing with gold.",
+    "also_ids": [
+     "0dd6be37b23b8cb9",
+     "a21db8a4f4e9be76",
+     "46d6b1117fefbe24"
+    ]
+   },
+   {
+    "id": "b3bd5c233b6982d9",
+    "headline": "Senate passes escrow law for shared-participation construction",
+    "take": "The Senate approved the shared-construction law on 9 December. Buyer funds go into escrow at authorised banks and are released only after handover. Only specialised developers registered in the unified system may raise funds, with a 10-year structural warranty. The law takes effect three months after signature. Banks gain escrow deposits and project-lending business, while weaker developers lose pre-sale funding. The CBU admits prices may rise. Implementing rules and the registry will decide the real effect.",
+    "also_ids": [
+     "67084ec47b8813dc",
+     "ee5b3bd4e91e6781",
+     "28d0a230a9aff8e6",
+     "8c0fc37aef3adab2",
+     "a8a93a7307600595",
+     "d2a609b832c435aa"
+    ]
+   },
+   {
+    "id": "e30785dcd71fedc8",
+    "headline": "JBIC signs transport MoU, eyes Tashkent airport financing without state guarantees",
+    "take": "The Ministry of Transport and JBIC signed an MoU on roads, rail and urban transit, aircraft fleet renewal, multimodal logistics and digitalisation. They discussed financing without state guarantees. JBIC confirmed interest in financing the new Tashkent international airport PPP, valued at $5bn. The consortium is Vision Invest (45%), Sojitz (30%), Incheon (15%) and Uzbekistan Airports (10%). No amounts or terms are disclosed. It could widen the lender group for the airport."
+   },
+   {
+    "id": "48abc2a648e3e9ee",
+    "headline": "2027 tax policy: core rates frozen, excise and fixed levies indexed, VAT refunds automated",
+    "take": "Minister Kuchkarov confirmed no main tax rate rises in 2027. VAT stays at 12% and profit tax at 15%. Excise on fuel, alcohol, tobacco and sweet drinks rises 5% from 1 April. Land, property, water and subsoil levies rise 6%. Low-risk taxpayers get automatic VAT refunds. Extra revenue is expected from activity (UZS 26trn), shadow-economy cuts (about UZS 15trn) and new FDI (at least UZS 10trn). The Tax Committee is also reviewing breaks (UZS 130trn this year), and the Accounts Chamber says phased removal of low-efficiency breaks could add UZS 1.8trn. The revenue plan carries execution risk.",
+    "also_ids": [
+     "dbc4ea4f9953676a",
+     "a2326b0c0f901928",
+     "91f84f28e5e4cc70",
+     "6abbfc0dffa4b503",
+     "4d70faa10c1cc938",
+     "8269d16619cbf716",
+     "cfb8f59444ccb9eb"
+    ]
+   },
+   {
+    "id": "950903acf6f6d53f",
+    "headline": "Fitch moves Tashkent city outlook to positive, affirms BB-",
+    "take": "Fitch revised the outlook on Tashkent's BB- ratings to positive after better debt transparency. It sees the standalone profile possibly reaching BB within 12-24 months. The debt payback ratio is expected below 9x through 2030, with a 7.4x base case. Better disclosure supports the case for a municipal bond debut. Structural weaknesses remain: taxes are 63% of operating revenue and over 90% of spending is inflexible."
+   },
+   {
+    "id": "85b8a97fee4c52ef",
+    "headline": "ADB lifts Uzbekistan 2026 growth forecast to 8%; EDB sees 7.5% in 2027",
+    "take": "ADB raised its 2026 GDP growth forecast to 8% and expects 7.5% in 2027. It sees inflation at 7% in 2026 and 5% in 2027, citing tight monetary policy and a flexible exchange rate. The EDB likewise raised its 2027 forecast to 7.5% from 6.7%. Both are above or close to the budget's 7% assumption. The disinflation path supports continued CBU tightness.",
+    "also_ids": [
+     "087cb6a1d52b3ff6"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$206m",
+    "meaning": "Uzum's sum-denominated Eurobond, 3-year, 17.25% coupon, upsized from $150m"
+   },
+   {
+    "figure": "2.7% of GDP",
+    "meaning": "Forecast 2027 consolidated deficit, up from 1.5% in 2026"
+   },
+   {
+    "figure": "UZS 416trn",
+    "meaning": "2027 state budget revenue, down 5.9%; spending UZS 464.7trn"
+   },
+   {
+    "figure": "UZS 133trn",
+    "meaning": "2027 total borrowing limits, up ~48% from UZS 90trn"
+   },
+   {
+    "figure": "$58.74bn",
+    "meaning": "Gold and FX reserves on 1 December, a 14-month low"
+   },
+   {
+    "figure": "$52.75bn",
+    "meaning": "Gold part of reserves, down 9% in November"
+   },
+   {
+    "figure": "$48.86bn",
+    "meaning": "Public debt on 1 October; external debt $41.76bn"
+   },
+   {
+    "figure": "$5bn",
+    "meaning": "Value of Tashkent airport PPP that JBIC may finance"
+   }
+  ],
+  "watch": [
+   "Second and final parliamentary readings of the 2027 budget, especially the merged UZS 85trn borrowing ceiling and the deficit figure.",
+   "Gold price in December and the 1 January reserves print, given gold is about 90% of reserves.",
+   "Implementing rules and registry for the escrow construction law, and how banks price escrow and developer loans.",
+   "Details of JBIC financing for the Tashkent airport PPP, and any lender mandates.",
+   "The EU's 22nd sanctions package, possibly approved on 14 December, which may bar dealings with Uzbek crypto exchange Asterium."
+  ]
+ },
+ {
   "date": "2026-12-09",
   "label": "Wed 09 Dec 2026",
   "created": "2026-12-09T14:07:29Z",
