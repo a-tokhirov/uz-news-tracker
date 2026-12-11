@@ -1,5 +1,126 @@
 [
  {
+  "date": "2026-12-11",
+  "label": "Fri 11 Dec 2026",
+  "created": "2026-12-11T05:07:47Z",
+  "sent": true,
+  "sent_at": "2026-12-11T05:07:47Z",
+  "count": 76,
+  "day_in_brief": "Uzum's debut soum-denominated Eurobond is the day's main capital-markets event. It raised over $200m at a 17.25% coupon, the first international issue by a private non-bank Uzbek company. The 2027 budget drafts dominate the fiscal news. The consolidated deficit doubles to UZS 74.3trn (2.7% of GDP) and revenue is forecast to fall 5.9% from the expected 2026 level. Gold miners supply 62.4% of 2026 corporate profit tax, so the budget is exposed to bullion prices. Gold fell to a 12-month low in soum terms after the Fed's 25bp hike to 4-4.25%. The sum, meanwhile, hit a seven-month low of 12,147.71 per dollar. Base tax rates stay flat in 2027, but excise rises 5% from April, resource taxes are indexed 6%, and the Tax Committee faces an overhaul and a review of UZS 130trn in tax breaks. Bank deposits grew 36% y/y, which eases funding pressure. The Senate passed the escrow law for shared construction. Regional pipelines (Surkhandarya hydro and logistics, a 500 MW Omani solar plan) are large but still at plan stage. For investors, the soum curve is now tested abroad, but gold and FX pressure and a wider deficit are the risks.",
+  "top_stories": [
+   {
+    "id": "837dfff3dae5db47",
+    "headline": "Uzum prices debut soum Eurobond, raising over $200m at 17.25%",
+    "take": "Uzum raised more than $200m through a three-year soum-denominated Eurobond listed in Vienna, upsized from an initial target of up to $150m on strong demand. The coupon is 17.25%. BCP Securities and Oman Investment Bank were lead arrangers, and proceeds fund fintech development. It is the first Eurobond from a private non-bank Uzbek company. It sets a pricing benchmark for local-currency international funding and may open the way for other fintechs and corporates."
+   },
+   {
+    "id": "c245f2ead231bb26",
+    "headline": "2027 budget: deficit doubles to UZS 74.3trn as revenue falls, spending rises",
+    "take": "The revised 2027 Budget Address lifts nominal GDP to UZS 2,801.6trn and revenue to UZS 416trn. Revenue is still 5.9% below the expected 2026 level, and the consolidated deficit doubles to UZS 74.3trn (2.7% of GDP). Spending pressures include UZS 7.0trn for wage and pension rises, a 50% jump in state administration spending to UZS 32.33trn (partly from moving UZS 6.2trn of off-budget funds onto the budget) and UZS 115.6trn for the Finance Ministry. Child and poverty aid is cut 20–42%. The draft skipped mandatory public consultation. A wider deficit points to higher borrowing needs and possible sovereign issuance.",
+    "also_ids": [
+     "8a9534a80adcddc1",
+     "486f7bacf72caa9b",
+     "b2714e704aee265e",
+     "341c9edef7550faa"
+    ]
+   },
+   {
+    "id": "eaf4d064b931d018",
+    "headline": "Tax picture for 2027: rates flat, excise up 5%, gold miners carry 62% of profit tax",
+    "take": "Base rates (CIT 15%, VAT 12%, PIT 12%) stay unchanged. Excise on fuel, alcohol and tobacco rises 5% from 1 April 2027, and fixed land, property and resource taxes are indexed 6%. Gold miners are expected to pay UZS 61.8trn of the UZS 99.1trn 2026 CIT, a 62.4% share. The president has ordered a radical Tax Committee overhaul by end-January, and the committee is preparing to cut ineffective tax breaks, which reached UZS 130trn in 2026. Revenue depends on gold prices and Navoi and Almalyk output, and tax-break repeal could raise some firms' effective burden.",
+    "also_ids": [
+     "e7197951c409419a",
+     "a03043032d09841b",
+     "d6184fcd5177834c",
+     "3220bf162170e178"
+    ]
+   },
+   {
+    "id": "63d20706be5fb507",
+    "headline": "Senate approves shared-construction law with escrow accounts",
+    "take": "The Senate approved the law on 9 December. It takes effect three months after presidential signature and applies to projects permitted afterwards. Developers may access buyer funds only after 30% of works are done and must hold at least 10% own funds. Buyer money sits in escrow at authorised banks, with deposit guarantees, and buyers can get refunds within three working days of terminating a contract. Developers need more own capital, while banks gain escrow deposits and project lending. The Central Bank has warned of upward pressure on housing prices. Home sales rose 15.9% in January–October.",
+    "also_ids": [
+     "c38bb82d67e99165",
+     "e076e8c1d9b09784",
+     "798712290aff4028"
+    ]
+   },
+   {
+    "id": "f52c4cdd6fb68331",
+    "headline": "Bank deposits up 36% y/y to UZS 514trn; loan-to-deposit ratio falls to 131%",
+    "take": "CBU data as of 1 November show assets up 22% to UZS 1,071trn, loans up 13% to UZS 672trn and capital up 17% to UZS 155trn. Deposits grew fastest, cutting the loan-to-deposit ratio from 157% to 131%. Funding pressure on banks eases and reliance on external funding falls. Soum shares of deposits (81%) and assets (66%) keep rising, which signals ongoing de-dollarisation. Lending growth trails deposit growth, which suggests capacity for credit expansion."
+   },
+   {
+    "id": "024bdedfb607b1e6",
+    "headline": "Sum hits seven-month low of 12,147.71 per dollar as gold slides after Fed hike",
+    "take": "The dollar has risen six sessions in a row, gaining over 145 sum since 3 December. The CBU gold price fell to UZS 1,607,640 per gram, a 12-month low, as the Fed's 25bp hike to 4-4.25% pushed spot gold to $3,760. The Fed also signals two more hikes in 2027. A weaker sum and lower gold weigh on the budget's gold-linked revenue. The EDB forecasts the sum at 12,500 in 2027 and 14,000 by 2029, GDP growth of 7.5% in 2027, and the CBU rate easing from 14% to 13.5%.",
+    "also_ids": [
+     "0ca39dddf326b8db",
+     "4d69c8ad43060447",
+     "f42ceaefdff530fb"
+    ]
+   },
+   {
+    "id": "b66c87d8a7ffbc39",
+    "headline": "Surkhandarya pipeline: $1.2bn for 42 hydropower plants, $435m Termez logistics hub",
+    "take": "At a presidential meeting, the region outlined $1.2bn for 42 hydropower plants (541 MW) on the upper Tupalang river, a $250m potash project and a $100m Smart Cotton project. Four Termez SEZ projects worth $435m would process Afghan raw materials. The 2027 targets are $5.1bn FDI, $1.5bn exports and 8.1% growth. No investors or financing structures are named, so treat these as pipeline signals rather than committed deals. They point to future work for energy investors, IFIs and logistics players.",
+    "also_ids": [
+     "a07eb9e68ef113ae",
+     "447fb9668dd88ecd"
+    ]
+   },
+   {
+    "id": "cc3294788885beda",
+    "headline": "Oman's Voltamp Energy discusses 500 MW, $350m solar plant in Ferghana",
+    "take": "Voltamp Energy talked with Ferghana regional officials about a 500 MW solar plant in Besharyk district, with estimated investment of $350m. The talks covered land, geological surveys and grid connection, and the sides agreed to prepare a roadmap. There is no timeline or financing commitment. Separately, the EDB notes that distributed solar already exceeds 2025 output and that curtailed renewable output could reach 3.5bn kWh by 2028, so grid connection is a key risk for new capacity.",
+    "also_ids": [
+     "946dfb2a63a4ed4f"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$200m+",
+    "meaning": "Uzum debut three-year soum Eurobond, upsized from $150m target"
+   },
+   {
+    "figure": "17.25%",
+    "meaning": "Coupon on Uzum's soum-denominated Eurobond"
+   },
+   {
+    "figure": "UZS 74.3trn (2.7% of GDP)",
+    "meaning": "Planned 2027 consolidated budget deficit, double the prior level"
+   },
+   {
+    "figure": "+36% to UZS 514trn",
+    "meaning": "Bank deposits y/y at 1 November; loan-to-deposit ratio down to 131%"
+   },
+   {
+    "figure": "12,147.71",
+    "meaning": "UZS per USD on 10 Dec, a seven-month high"
+   },
+   {
+    "figure": "62.4%",
+    "meaning": "Gold miners' share of 2026 corporate profit tax (UZS 61.8trn)"
+   },
+   {
+    "figure": "UZS 1,607,640/g",
+    "meaning": "CBU gold price, 12-month low, down 3.7% y/y"
+   },
+   {
+    "figure": "$1.2bn",
+    "meaning": "Planned investment in 42 Tupalang hydropower plants, 541 MW"
+   }
+  ],
+  "watch": [
+   "Whether the president signs the escrow law, and how banks price escrow and project loans before it takes effect three months later.",
+   "Whether other fintechs or corporates follow Uzum into soum Eurobonds, and at what coupon.",
+   "Final 2027 budget adoption: whether the gold price assumption holds and the consultation-process criticism is answered.",
+   "Tax Committee overhaul by end-January and the list of tax breaks to be cut.",
+   "Whether the sum's six-session slide continues, and how the CBU responds."
+  ]
+ },
+ {
   "date": "2026-12-10",
   "label": "Thu 10 Dec 2026",
   "created": "2026-12-10T03:35:57Z",
