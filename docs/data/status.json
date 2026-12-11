@@ -3,28 +3,28 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-11T10:46:11Z"
@@ -32,45 +32,45 @@
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 30,
    "error": null
   },
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 20,
    "error": null
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 100,
    "error": null
   },
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-11T20:49:56Z",
+   "last_ok": "2026-12-11T22:11:42Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-10T09:16:19Z"
   }
  },
- "last_run": "2026-12-11T20:49:56Z",
+ "last_run": "2026-12-11T22:11:42Z",
  "last_run_new": 1,
  "last_run_relevant": 0,
  "usage_last_run": {
-  "input_tokens": 2470,
+  "input_tokens": 2505,
   "output_tokens": 69
  }
 }
