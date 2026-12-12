@@ -3,28 +3,28 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-12T03:30:54Z"
@@ -32,46 +32,46 @@
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
-   "ok": false,
-   "last_ok": "2026-12-12T12:34:08Z",
+   "ok": true,
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 30,
-   "error": "HTTPSConnectionPool(host='podrobno.uz', port=443): Read timed out. (read timeout=25)",
+   "error": null,
    "last_error_at": "2026-12-12T13:58:55Z"
   },
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 20,
    "error": null
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 100,
    "error": null
   },
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-12T13:58:55Z",
+   "last_ok": "2026-12-12T15:08:07Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-12T09:57:16Z"
   }
  },
- "last_run": "2026-12-12T13:58:55Z",
- "last_run_new": 10,
- "last_run_relevant": 5,
+ "last_run": "2026-12-12T15:08:07Z",
+ "last_run_new": 5,
+ "last_run_relevant": 3,
  "usage_last_run": {
-  "input_tokens": 28330,
-  "output_tokens": 3171
+  "input_tokens": 14644,
+  "output_tokens": 1820
  }
 }
