@@ -1,5 +1,125 @@
 [
  {
+  "date": "2026-12-13",
+  "label": "Sun 13 Dec 2026",
+  "created": "2026-12-13T05:35:32Z",
+  "sent": true,
+  "sent_at": "2026-12-13T05:35:32Z",
+  "count": 56,
+  "day_in_brief": "Energy supply stress dominated the day, alongside a push for US capital. The US DFC approved $100m of equity for a 40/60 joint holding company with Uzbekistan's Fund for Reconstruction and Development. That implies about $250m of initial capital, with up to $2bn of further loans still subject to approvals. President Mirziyoyev meets President Trump in Miami on 15 December, where TRIPP corridor documents are due to be signed. At home, gas and fuel shortages are the main pressure point. Gas available to users is down 12% year on year, and Russia plans to lift supplies to 11bn cubic metres. Gas imports cost $1.6bn in January–September, up nearly 50%. Uzbekneftegaz faces a Competition Committee case over fuel prices while doubling its exchange petrol offer to 9,000 tonnes. Meanwhile the dollar reached 12,185.77 soums, its highest since April, with $8.2bn of excess FX demand year to date. For investors, the US-backed vehicle and Chinese hydropower funding are the constructive signals. Gas-dependent assets, the Uzbekneftegaz regulatory risk and a weakening soum are the risks to price in.",
+  "top_stories": [
+   {
+    "id": "e52072c611a40770",
+    "headline": "US DFC approves $100m equity for first Central Asia joint investment holding with Uzbekistan",
+    "take": "The DFC board approved $100m of equity on 11 December within a $3.7bn global package. It takes 40% of a new holding company, with Uzbekistan's Fund for Reconstruction and Development holding 60%, implying about $250m of initial capital. Priority sectors are energy, critical minerals, transport and manufacturing. DFC also aims to extend up to $2bn of loans, subject to project approvals, and some deals may need Congressional notification. This creates a co-investment channel for US capital, but disbursement timing is unset.",
+    "also_ids": [
+     "f5d3c1a86d083b03",
+     "e31ec7a358f56d7c"
+    ]
+   },
+   {
+    "id": "c4085a856404a4f9",
+    "headline": "Trump to meet Mirziyoyev at G20 in Miami on 15 December",
+    "take": "The White House says documents on peace and prosperity in Central Asia and the South Caucasus, plus a TRIPP (\"Trump Route\") document, will be signed. Mirziyoyev will also attend a business forum. This follows the 19 October package of 54 agreements worth up to $12bn, which is a potential figure rather than committed capital. US–Uzbek trade was $1.014bn in January–October, up 19.4%. Watch for signed commercial deals and corridor and logistics terms.",
+    "also_ids": [
+     "1838421f08ad6362"
+    ]
+   },
+   {
+    "id": "33459ac228113fb0",
+    "headline": "Energy minister admits gas shortfall and power cuts; EV and methane-car shift planned",
+    "take": "Gas available to households, industry and power plants is down 12% year on year. Authorities have set regional gas limits for the first time. The ministry is drafting deep cuts to EV recycling fees, subsidised car loans and charging infrastructure, and plans to phase out methane cars starting with state fleets. No rates or deadlines were given. This raises operating risk for gas-fired generation and industry, and could favour EV importers and charging investors if the measures materialise.",
+    "also_ids": [
+     "ec74503dd72e3891"
+    ]
+   },
+   {
+    "id": "6d09fd86866df669",
+    "headline": "Russia to lift gas supplies to Uzbekistan to 11bn cubic metres",
+    "take": "Russia plans to raise annual supplies to 11bn cubic metres, nearly 70% above last year. Novak puts the timing at end-2027, tied to a pipeline expansion agreement and higher transit through Kazakhstan. Uzbekistan spent $1.6bn on gas imports in January–September, up almost 50%, while domestic output fell to 27bn cubic metres. This increases import dependence and the external bill, and creates some pipeline-capacity opportunities. No financial terms were disclosed.",
+    "also_ids": [
+     "ada303690472b6d0",
+     "e16537a2da375960"
+    ]
+   },
+   {
+    "id": "163592f0477c470e",
+    "headline": "Uzbekneftegaz doubles exchange petrol offer to 9,000t as antitrust case opens",
+    "take": "On 11 December Uzbekneftegaz offered 9,000 tonnes of petrol on the commodity exchange and buyers took 8,540 tonnes, about 95%. Daily offers have roughly doubled from 4,600 tonnes in recent weeks. The same day the Competition Committee opened a case over alleged artificial shortages and inflated prices. The Energy Ministry is drafting incentives for petrol importers, and Tashkent authorities are pressing importers on lower prices. Expect pricing and margin pressure on a watchlist SOE.",
+    "also_ids": [
+     "d9e130c4b1d2bbaf",
+     "4ede29eaed270346",
+     "450cb37fd9bce53f",
+     "24665ef48fe1207e"
+    ]
+   },
+   {
+    "id": "62c7cd71fecfb03b",
+    "headline": "Uzbekhydroenergo signs $39.6m China Exim loan for five hydropower plants",
+    "take": "The loans fund modernisation of the Lower Bozsu (HPP-19, 22, 23) and Shakhrikhan (HPP-5A, 6A) cascades. Talks during the 30 November–6 December China trip also covered Mullalak, Pskem and Upper Pskem financing and AIIB cooperation. The amount is small, but it shows a Chinese funding pipeline for larger hydro projects. It also supports the company's preparation for a future IPO.",
+    "also_ids": [
+     "8d7e1632221ed424"
+    ]
+   },
+   {
+    "id": "8334ca2181dfca6a",
+    "headline": "Dollar rises to 12,185.77 soums, highest since April",
+    "take": "The dollar gained 13.65 soums on 12 December and over 183 soums in eight trading days, reversing a trend that had held it below 12,000 since early August. Banks offered dollars at 12,210–12,245. Excess FX demand is $8.2bn year to date, mostly from business. Importers and FX borrowers face higher costs, and local-currency asset pricing is exposed.",
+    "also_ids": []
+   },
+   {
+    "id": "f2078d64ef37bc37",
+    "headline": "Draft decree sets 300,000t white sugar import quota from 2027",
+    "take": "From 1 January 2027, imports are capped at 300,000 tonnes, split 100,000 tonnes each among beverage, confectionery and other food producers. Half goes to traditional importers by past volumes and half first-come, first-served. Above-quota sugar cannot enter free circulation, so duty payment is no longer an option. Resale is banned. Comment runs to 27 December and UzBev has called for suspension. Established importers gain; smaller traders and newer producers lose.",
+    "also_ids": [
+     "9e4d498c8af8dbe6",
+     "c467c0033c8bbc48"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$100m",
+    "meaning": "DFC equity for 40% of new US–Uzbek joint holding company"
+   },
+   {
+    "figure": "$2bn",
+    "meaning": "Additional DFC loans sought, subject to project approvals"
+   },
+   {
+    "figure": "12,185.77 soums",
+    "meaning": "Dollar rate on 12 Dec, highest since 17 April"
+   },
+   {
+    "figure": "-12%",
+    "meaning": "Year-on-year fall in gas supply to households, industry and power plants"
+   },
+   {
+    "figure": "11bn cu m",
+    "meaning": "Planned annual Russian gas supply to Uzbekistan, nearly 70% above last year"
+   },
+   {
+    "figure": "$1.6bn",
+    "meaning": "Gas imports in January–September, up nearly 50% year on year"
+   },
+   {
+    "figure": "$39.6m",
+    "meaning": "China Exim loans to Uzbekhydroenergo for five hydropower plants"
+   },
+   {
+    "figure": "9,000t",
+    "meaning": "Uzbekneftegaz daily petrol exchange offer, 95% sold"
+   }
+  ],
+  "watch": [
+   "Outcome of the Trump–Mirziyoyev meeting on 15 December: TRIPP documents and any commercial deals at the Miami business forum.",
+   "Whether DFC names the first projects of the joint holding and when Congressional notifications and the $2bn loans are approved.",
+   "The Competition Committee case against Uzbekneftegaz and the final petrol import incentive rules.",
+   "Whether the soum keeps weakening past 12,200 per dollar, and any central bank response.",
+   "Public comment on the sugar import quota, open to 27 December, and whether UzBev's suspension request succeeds."
+  ]
+ },
+ {
   "date": "2026-12-12",
   "label": "Sat 12 Dec 2026",
   "created": "2026-12-12T04:56:01Z",
