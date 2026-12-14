@@ -1,5 +1,131 @@
 [
  {
+  "date": "2026-12-14",
+  "label": "Mon 14 Dec 2026",
+  "created": "2026-12-14T04:22:18Z",
+  "sent": true,
+  "sent_at": "2026-12-14T04:22:18Z",
+  "count": 54,
+  "day_in_brief": "Fuel supply stress dominates the policy agenda. The government banned petrol exports until 1 April 2027 and eased imports, waiving conformity and origin certificates and extra customs duty. It also allowed cash sales at filling stations and Saturday exchange sessions, with a VAT offset from 15 December. November petrol imports fell 85.6% y/y to 11.5m litres while the average import price rose about 70%. The energy minister also confirmed that gas output is declining and that imported gas would raise domestic prices. This lands as annual inflation hit 7% in November, the highest since May, against a 6% target in the draft 2027 budget (revenue 416 trn soums, spending 464.7 trn, deficit within 3% of GDP). On supply, over 3,000 MWh of battery storage is running and Navoi-3 (650 MW, $786.7m) fired its first turbine. Mirziyoyev's US trip produced roadmaps with Honeywell, Glencore/Traxys and Eldridge/ReElement, plus an $850m diaspora package, but no disclosed deal values. For investors, energy and critical minerals are the real pipeline. Tariff and inflation risk is rising.",
+  "top_stories": [
+   {
+    "id": "2e445547fba7fddf",
+    "headline": "Uzbekistan bans petrol exports until April 2027, eases imports and allows cash sales",
+    "take": "The Cabinet fully banned motor petrol exports until 1 April 2027, with exceptions for tolling and Cabinet-approved volumes. Imports are eased: no conformity or origin certificate, no extra customs duty, and customs value set from Platts/Argus. Cash sales at filling stations return, exchange trading adds Saturdays, and a VAT offset applies from 15 December. November imports fell 85.6% y/y to 11.5m litres while import cost rose about 70%. The measures point to acute supply stress for Uzbekneftegaz and an antitrust probe, and to inflation risk.",
+    "also_ids": [
+     "f11c0fcf18c43c9c",
+     "bb4ae9faa73ead9c",
+     "d47d99c4d14e58da",
+     "4701b5605683ce64",
+     "62c4d893e985270e",
+     "7d671540d26e861a"
+    ]
+   },
+   {
+    "id": "6d1509b527a8be70",
+    "headline": "November inflation rises to 7%; 2027 budget passes first reading; Fitch turns Tashkent outlook positive",
+    "take": "Annual inflation rose to 7% in November, the highest since May, with prices up 1.2% m/m. The 2027 budget passed first reading with revenue of 416 trn soums, spending of 464.7 trn, 7% GDP growth, a 6% inflation target and a deficit within 3% of GDP. Inflation already exceeds the target before fuel and gas pressures are fully felt. The Senate approved the escrow law for shared construction, tightening developer rules. Fitch moved Tashkent's outlook to positive at BB-, a supportive signal for city debt.",
+    "also_ids": []
+   },
+   {
+    "id": "83a694c86bb54ad1",
+    "headline": "Energy minister: gas output is falling, imports will raise domestic prices",
+    "take": "Minister Khojaev said output is declining because large, long-developed fields are depleting, and new wells do not offset it. Uzbekistan now imports gas, and foreign suppliers will not sell at domestic prices, so more imports mean higher consumer prices. No tariff decision was announced. This points to tariff reform and subsidy pressure, and to a case for upstream, storage and efficiency investment. It adds to inflation risk alongside the petrol shortage.",
+    "also_ids": [
+     "43cca6d9230ea337",
+     "2fec72cca57a53f2",
+     "4677dd6c2afd2e90"
+    ]
+   },
+   {
+    "id": "d314ee34f0f7802e",
+    "headline": "Navoi thermal plant fires 650 MW turbine at third unit; $787m project",
+    "take": "Navoi TPP's third combined-cycle unit fired its 650 MW gas turbine on 10 December, with grid connection planned by end-2026. It should generate 4.8bn kWh a year and save 870m cubic metres of gas. Total project cost is $786.71m, with Mitsubishi and Calik Enerji as main contractors. It adds baseload capacity ahead of winter and reduces gas burn, which matters given declining output. It is a positive reference for Japanese and Turkish energy deal flow.",
+    "also_ids": []
+   },
+   {
+    "id": "21b564c8a5cc9026",
+    "headline": "Over 3,000 MWh of battery storage now operating; four-hour contracts, 4,500 MWh target for 2030",
+    "take": "The Energy Ministry says storage above 3,000 MWh is operating and discharging into morning and evening peaks. Agreements signed in November lengthened contract discharge from 1-1.5 hours to four hours. Targets are 4,500 MWh of storage and 12.2 GW of wind by 2030. Private storage installation is unrestricted and imports are allowed. Longer durations improve project economics and widen the pipeline for storage and wind investors and lenders. Daily data show wind and solar already displacing thermal output.",
+    "also_ids": [
+     "4e58f97940e200bf",
+     "7d1d302ae5971c3b"
+    ]
+   },
+   {
+    "id": "57c408f458cb7c97",
+    "headline": "Mirziyoyev agrees roadmaps with Glencore/Traxys, Honeywell and Eldridge/ReElement in Miami",
+    "take": "On the US trip, Mirziyoyev met Glencore and Traxys on critical minerals, mining, metallurgy and coal. He met Honeywell CEO Vimal Kapur on gas chemicals and automation, and Eldridge and ReElement, which reported a positive pilot of US-technology tungsten processing. Roadmaps were agreed with the first two, and Eldridge/ReElement reviewed an October roadmap. No amounts were disclosed. Uzbekneftegaz separately advanced LAB plant talks with Honeywell UOP as technology licensor. This is a pipeline signal for minerals processing and gas chemicals, not yet deals.",
+    "also_ids": [
+     "7e437a4df133bad5",
+     "6f8a4f14724ef338",
+     "d483cb7f25078f55",
+     "8e119cab0047baa3",
+     "f6a6c9ff76afb672",
+     "cccb9f7d779e2c15",
+     "c1c23b99758945aa",
+     "c17e2ea8a184c19f"
+    ]
+   },
+   {
+    "id": "7db85473c0451fb7",
+    "headline": "Uzbekistan targets $850m from US diaspora with three-year tax exemptions",
+    "take": "Meeting the diaspora in Miami on 12 December, Mirziyoyev presented an $850m project package. It includes a Pittsburgh University branch, a New Tashkent clinic, and a hotel and logistics centre. Diaspora businesses relocating to Uzbekistan would get three years of profit and property tax exemption and personal managers. The figure is a target with no committed financing, and the exemptions need legal implementation. An earlier 17 projects worth $278m were reported as initiated.",
+    "also_ids": [
+     "70fcd77e06cd8a40",
+     "aa339fdbb0978478"
+    ]
+   },
+   {
+    "id": "483bf5f993018277",
+    "headline": "Asia Alliance Bank named settlement agent for foreign securities in regulatory sandbox",
+    "take": "The National Agency of Perspective Projects appointed Asia Alliance Bank as settlement agent for foreign securities under the capital market Regulatory Sandbox. It follows the regulation on foreign securities circulation registered on 11 November 2026. This is a step toward a channel for trading foreign securities in Uzbekistan. It is relevant to brokers and banks planning sandbox participation. No financial figures were given.",
+    "also_ids": []
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "7%",
+    "meaning": "November annual inflation, highest since May; monthly prices up 1.2%"
+   },
+   {
+    "figure": "464.7 trn soums",
+    "meaning": "2027 budget spending, versus 416 trn revenue; deficit within 3% of GDP"
+   },
+   {
+    "figure": "-85.6% y/y",
+    "meaning": "November petrol imports, 11.5m litres; import cost up about 70%"
+   },
+   {
+    "figure": "1 April 2027",
+    "meaning": "End date of petrol export ban and temporary import and cash-sale easing"
+   },
+   {
+    "figure": "$786.71m",
+    "meaning": "Total cost of Navoi-3 650 MW combined-cycle unit"
+   },
+   {
+    "figure": "3,000+ MWh",
+    "meaning": "Battery storage operating; 4,500 MWh targeted by 2030"
+   },
+   {
+    "figure": "$850m",
+    "meaning": "Diaspora project package target, no committed financing"
+   },
+   {
+    "figure": "BB-",
+    "meaning": "Fitch rating on Tashkent, outlook revised to positive"
+   }
+  ],
+  "watch": [
+   "Whether the petrol export ban and import easing restore supply, and how the Competition Committee probe into Uzbekneftegaz proceeds.",
+   "December inflation and CBU reaction, given 7% in November against the 6% budget target.",
+   "Second and final readings of the 2027 budget, including excise and property tax indexation.",
+   "Any tariff decision on gas and electricity as gas imports rise.",
+   "Terms and values in the Glencore/Traxys and Honeywell roadmaps, and outcomes from the G20 summit in Miami on 14-15 December."
+  ]
+ },
+ {
   "date": "2026-12-13",
   "label": "Sun 13 Dec 2026",
   "created": "2026-12-13T05:35:32Z",
