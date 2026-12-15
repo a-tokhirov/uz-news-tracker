@@ -1,5 +1,147 @@
 [
  {
+  "date": "2026-12-15",
+  "label": "Tue 15 Dec 2026",
+  "created": "2026-12-15T04:11:59Z",
+  "sent": true,
+  "sent_at": "2026-12-15T04:11:59Z",
+  "count": 119,
+  "day_in_brief": "Uzbekistan's Miami G20 visit dominated the day. Boeing orders came to 52 aircraft. Uzbekistan Airways signed for 25 737 MAX jets at $4.3bn, on top of 22 787s at $8.5bn. My Freighter signed a non-binding letter of intent for five 777-8Fs. Mirziyoyev announced a new $33bn package of US initiatives. The US DFC approved $100m of equity for a joint holding with a 40% DFC stake, though the $33bn lacks contract-level detail. The macro backdrop is strong but strained. Nine-month GDP growth was 8.3%, and the 2027 budget implies a deficit of about 48 trillion soums. The som has risen nine straight days to about 12,200 per dollar. The CBU set out a 2026-2030 path toward a freely floating som and lower dollarisation. Energy is the weak spot. Gas output is down 16% year on year, the energy minister warned of winter curtailments, and fuel measures continue. For investors, the US pipeline is large but mostly unsigned, so track conversion into contracts. Near-term risks are winter gas and power supply and FX pressure.",
+  "top_stories": [
+   {
+    "id": "00efe2a34173b656",
+    "headline": "Uzbekistan Airways signs for 25 Boeing 737 MAX at $4.3bn; My Freighter adds five 777-8Fs",
+    "also_ids": [
+     "d2bdc35e9637b4b0",
+     "85898e897d9b06a0",
+     "15686d9770ba7b85",
+     "f7b51d58380cdf96",
+     "26013712cccd76ca",
+     "aacfd4beb884605d",
+     "2bf445f482fc5964"
+    ],
+    "take": "Uzbekistan Airways agreed to buy 25 737 MAX jets, valued by Boeing at $4.3bn, at the Miami forum on 13 December. Together with the 22 787s ($8.5bn), announced Boeing purchases reach $12.8bn. Centrum's My Freighter signed a letter of intent for five 777-8Fs, aiming for 15 freighters. Total Uzbek Boeing orders are 52 aircraft. Financing and delivery terms are undisclosed, and deliveries are likely in the 2030s. The deals create a pipeline for aircraft lessors and financiers, and the second narrow-body family adds fleet costs for the airline."
+   },
+   {
+    "id": "964f9392bc251518",
+    "headline": "Mirziyoyev unveils $33bn new US project package at Miami forum",
+    "also_ids": [
+     "80906d92f4abf10a",
+     "729f0fb11dfaac7a",
+     "2b748c519c0dc808",
+     "fe42f6dd49f795ef",
+     "3855ff16598e0665",
+     "faf60f311ef95f53",
+     "22c3458560d64ae0",
+     "8c4b1d54cec91784",
+     "dd7867136c2a7b2d",
+     "8adea667d8adb8d6"
+    ],
+    "take": "Mirziyoyev presented a new $33bn package of initiatives with US partners. It follows the $35bn programme agreed last year, of which $9bn is implemented. Priorities are critical minerals, transport, agriculture and water, digital technology and urban infrastructure. Named partners include Boeing, Wabtec, Nvidia, Traxys, Eldridge and Amazon Leo. Roadmaps were agreed with Honeywell and Traxys/Glencore, and a tungsten pilot with Eldridge/ReElement is under way. The $33bn is an umbrella figure with no project-level values or financing. Next checkpoint is the Tashkent International Investment Forum in June 2027."
+   },
+   {
+    "id": "d0572aacf3dc293c",
+    "headline": "US DFC to create joint Uzbek investment holding, with up to $100m of equity",
+    "also_ids": [
+     "b98386e817704128",
+     "83b195bc3b831dfc"
+    ],
+    "take": "The DFC board approved on 11 December up to $100m of equity for USIP Equity Holdco, the first joint investment holding in Central Asia. DFC would hold 40% and the Uzbekistan Reconstruction and Development Fund 60%. The vehicle targets minority stakes in energy, infrastructure, critical minerals, transport, ICT, pharma and chemicals. DFC also plans up to $2bn in direct project loans. This is a tangible co-investment channel for US and local capital, though governance details are still missing."
+   },
+   {
+    "id": "86b1f5131d189842",
+    "headline": "GDP up 8.3% in nine months; 2025 GDP revised up; 2027 budget deficit about 48 trn soums",
+    "take": "GDP grew 8.3% in January-September, well above the 6.6% forecast for the year. Fixed investment rose 20.1% to 584.2 trn soums. The World Bank now sees 7.9% growth for 2026 and the IMF about 8%, with an inflation warning. 2025 GDP was revised up to 2,126.8 trn soums ($169bn). The 2027 draft budget assumes 7% growth, revenues of 416 trn and spending of 464 trn soums. The larger GDP base changes ratio-based credit metrics.",
+    "also_ids": [
+     "e0646098d882aac7"
+    ]
+   },
+   {
+    "id": "2f82ae0949f71b45",
+    "headline": "CBU 2026-2030 plan: hedging tools, benchmark rate overhaul, lower dollarisation",
+    "also_ids": [
+     "6a28881285433ab7"
+    ],
+    "take": "The CBU plans to build hedging instruments and domestic FX market infrastructure to move toward a freely floating som. It will revise its benchmark rate methodology and cut FX deposits to 20% and FX loans to 38% of bank portfolios. The IMF reclassified the regime as floating in June. Meanwhile the official dollar rate rose to 12,198.58 soums, a high since April, after nine straight gains. Demand has exceeded supply by $8.2bn year to date. Banks and corporates with FX exposure should see new hedging and market-making opportunities."
+   },
+   {
+    "id": "a8e68e41b1357afc",
+    "headline": "Gas output falls 16%; energy minister warns of winter curtailments and grid weakness",
+    "also_ids": [
+     "2cf6dda30a26c7ea",
+     "4ab5f2f2958d59e9",
+     "5e1506b8ca2c7a31",
+     "94a149acf4cefbb3",
+     "4b5767810ca11019",
+     "5256e5c15afc1539"
+    ],
+    "take": "Gas output was 29.9 bcm in January-October, down 16% year on year, and new fields cannot offset declines at mature ones. The 2030 target was cut from 62 to 48.5 bcm. Gas available for domestic use is down 12%, and industry may be curtailed in severe frost. Over 40% of grids are outdated. Solar delivered as little as 200 MW from 4,250 MW in early December. The plan is to lift wind capacity from 1.9 GW to 12.2 GW and speed up 500 kV lines. This supports grid, storage and wind investment, but no tenders or financing were announced."
+   },
+   {
+    "id": "bbc139d8386b19fc",
+    "headline": "Fuel market: export ban to April 2027, online depot monitoring, Saturday exchange trading",
+    "also_ids": [
+     "c82c57da1ff0b5bf",
+     "23aa39ea4ab17720",
+     "c4c636aadbe24d31",
+     "fe476e6a076fca8f",
+     "4ab4d4e88bf86f88",
+     "4a7c68abdbd971de"
+    ],
+    "take": "Cabinet resolution No. 678 suspends petrol exports until 1 April 2027 and eases imports. VAT offset on imports starts 15 December. Depot loadings will be monitored online via Uzbekneftegaz software, and exchange trading will run on Saturdays. Early effects look positive. Exchange volumes rose 72% and AI-92 fell from 15.6m to 14.6m soums per tonne, after a 13.2% rise in November. Uzbekneftegaz is under tighter oversight and a competition probe, and has added 36 mobile stations."
+   },
+   {
+    "id": "eb5b4b4478dad9e0",
+    "headline": "Uzbek delegation in Stockholm on exchange modernisation and Capital Market Law",
+    "also_ids": [
+     "24bc708ee3bc2f37"
+    ],
+    "take": "A delegation from the capital market agency, the stock exchange and the depository is in Stockholm on 15-16 December. It is meeting Nasdaq specialists and East Capital on the draft Capital Market Law and an RFP to modernise trading, clearing and supervision systems. Separately, November Tashkent Stock Exchange turnover was 1.23 trn soums ($102m), and market capitalisation fell 2.7% to 782 trn soums. Free float is only about 1.7% of capitalisation. The RFP is a procurement opportunity for exchange-technology vendors."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$33bn",
+    "meaning": "New US-Uzbek initiatives package announced in Miami, on top of the $35bn programme"
+   },
+   {
+    "figure": "$4.3bn",
+    "meaning": "Value of Uzbekistan Airways' 25 Boeing 737 MAX order"
+   },
+   {
+    "figure": "8.3%",
+    "meaning": "GDP growth, January-September 2026"
+   },
+   {
+    "figure": "$100m",
+    "meaning": "DFC equity approved for joint holding; 40% stake, up to $2bn of loans planned"
+   },
+   {
+    "figure": "-16%",
+    "meaning": "Gas output, January-October 2026, to 29.9 bcm"
+   },
+   {
+    "figure": "12,198.58 soums",
+    "meaning": "Official dollar rate on 14 December, highest since April"
+   },
+   {
+    "figure": "12.2 GW",
+    "meaning": "Planned wind capacity, up from 1.9 GW"
+   },
+   {
+    "figure": "48 trn soums",
+    "meaning": "Implied 2027 budget deficit (revenues 416 trn, spending 464 trn)"
+   }
+  ],
+  "watch": [
+   "Whether the $33bn US package and the My Freighter letter of intent turn into signed contracts, with financing and delivery terms disclosed.",
+   "Governance and Uzbek counterparty details for the DFC-backed USIP Equity Holdco, and the first co-investments.",
+   "Whether the dollar rate keeps rising past 12,200 soums and how the CBU responds in its FX and rate policy.",
+   "Winter gas curtailments for industry and the pace of power outages if the weather turns severe.",
+   "Final 2027 budget and pension-reform costings requested by the Audit Chamber, and progress on the Capital Market Law and exchange modernisation RFP."
+  ]
+ },
+ {
   "date": "2026-12-14",
   "label": "Mon 14 Dec 2026",
   "created": "2026-12-14T04:22:18Z",
