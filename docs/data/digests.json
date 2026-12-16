@@ -1,5 +1,129 @@
 [
  {
+  "date": "2026-12-16",
+  "label": "Wed 16 Dec 2026",
+  "created": "2026-12-16T03:20:03Z",
+  "sent": true,
+  "sent_at": "2026-12-16T03:20:03Z",
+  "count": 112,
+  "day_in_brief": "Fiscal policy and energy dominated the day. The Legislative Chamber passed the 2027 budget with revenue of 416 trn soums and spending of 464.7 trn, a deficit of about 48.7 trn soums. It sent the budget to the Senate. The budget message builds in energy tariff increases, while debt service is set to climb from 72.4 trn soums in 2027 to 132.4 trn in 2029. Deputies also raised 2026 revenue to 442 trn soums and kept the deficit under 3% of GDP. The energy minister said domestic gas supply is down 12% year on year. Gas imports reached $1.82bn in January–October, up 62%, and he said import costs will feed into domestic prices. That links the tariff assumptions in the budget to a real supply squeeze. At the G20 in Miami, Uzbekistan signed the US-backed TRIPP corridor declaration, with over $350m pledged jointly with Kazakhstan. ReElement announced a planned $200m tungsten project using NMMC ore. For investors, the signals are rising energy costs, selective tax incentives for $50m+ real-estate projects, and a pipeline of corridor and critical-minerals deals. Most of those deals are still non-binding.",
+  "top_stories": [
+   {
+    "id": "b28c35f39a706131",
+    "headline": "Parliament passes 2027 budget: 416 trn soums revenue, 464.7 trn spending",
+    "take": "The Legislative Chamber approved the 2027 budget in final readings and sent it to the Senate. Revenue is 416 trn soums and spending 464.7 trn, implying a deficit of about 48.7 trn. Deputies added only about 163 bn soums of extra spending, mainly for children's programmes and the Uzbek language fund. The draft was published late, on 9 December, and was not put to public consultation. Senate approval and the signature are formalities, so attention shifts to how the deficit will be financed.",
+    "also_ids": [
+     "d1e6a915e333a739",
+     "86b1f066f7669313"
+    ]
+   },
+   {
+    "id": "fda0f1091d24cf40",
+    "headline": "Budget message builds in energy tariff hikes; debt service to reach 132.4 trn soums by 2029",
+    "take": "The 2027–2029 Budget Message assumes higher energy tariffs. Household gas subsidies fall from 5.9 trn soums to 5 trn, while total subsidies rise 15.4% to 29.2 trn. Public debt payments rise from 72.4 trn soums in 2027 to 132.4 trn in 2029. Debt was $48.86bn (23.6% of GDP) at 1 October, and the Audit Chamber puts debt service at about 24% of revenue by 2029. Tariff size and timing are unspecified. Expect more sovereign and market borrowing, and regulated-price risk for utilities.",
+    "also_ids": [
+     "0057b603b0ca3197"
+    ]
+   },
+   {
+    "id": "922fc8b8e261d24e",
+    "headline": "Gas supply down 12%; minister says rising imports will push up domestic prices",
+    "take": "Available domestic gas is 12% lower than last year, and the Cabinet has set regional consumption limits for the first time. Gas imports hit $1.82bn in January–October, up 62.3%, against $1.65bn for all of 2025. Uzbekneftegaz planned 22.8 bcm for 2026 versus 25.2 bcm in 2025. About 200,000 homes and 180,000 gas vehicles were added in a year. The minister said import costs will feed into domestic tariffs, which supports the tariff assumptions in the budget. Winter outages and industrial curtailment are the near-term risks, while tariff reform improves the long-term case for energy investment.",
+    "also_ids": [
+     "422a801b3acb8e7f",
+     "66394aa6c67e18e1",
+     "55a58ed797984b84",
+     "232998a8be645105"
+    ]
+   },
+   {
+    "id": "c113a5b4ac05aa7c",
+    "headline": "Uzbekistan signs US-backed TRIPP corridor declaration; $350m+ pledged with Kazakhstan",
+    "take": "At the Miami G20 on 15 December, Uzbekistan, Kazakhstan, Azerbaijan, Armenia, Turkey and the US signed a declaration on the TRIPP transport route. Trump said Kazakhstan and Uzbekistan would invest over $350m in rail and other infrastructure and commit to at least 11m tonnes of cargo a year. Mirziyoyev pledged at least 1m tonnes a year, rising to 5m. Opening is planned for 2027. Uzbekistan and Azerbaijan also signed a Zangezur rail memorandum covering a consortium for Uzbek investors. Project-level financing is not yet defined.",
+    "also_ids": [
+     "d4425c43f6dc1416",
+     "4658e20f5921e54c",
+     "12f19024d84d8cf9"
+    ]
+   },
+   {
+    "id": "777629be4d814d61",
+    "headline": "Lower house passes tax breaks for $50m+ urban and tourism projects",
+    "take": "The Tax Code bill covers investment projects of at least $50m in New Tashkent, the Shirin business centre and a residential complex in Samarkand. It offers 1% profit tax for 5–15 years and 20-year property and land tax exemptions. Dividends reinvested are exempt until 2040. This materially improves returns for large real-estate and hospitality developers. The Senate and presidential signature are still needed, and the qualifying projects are narrowly defined.",
+    "also_ids": [
+     "293495d32db4064e"
+    ]
+   },
+   {
+    "id": "d08e4fab0f1adefd",
+    "headline": "ReElement plans $200m tungsten plant; Eldridge eyes New Tashkent presence",
+    "take": "After meeting Mirziyoyev, ReElement Technologies said the initial investment would be about $200m. That could rise to $300–400m if magnet and battery recycling is added. NMMC ore would be processed first in Indiana. Eldridge plans a Tashkent office and participation in New Tashkent. US Commerce Secretary Lutnick also named uranium, tungsten and copper as priorities. The figures are company intentions rather than signed financing. The key question is whether processing moves onshore.",
+    "also_ids": [
+     "cc287454987e641d",
+     "5cb1a45604c00d90"
+    ]
+   },
+   {
+    "id": "97cb54651ea6e82f",
+    "headline": "2026 budget amendments lift revenue forecast to 442 trn soums; deficit held under 3% of GDP",
+    "take": "The lower house approved amendments raising the 2026 revenue forecast from 368.9 trn to 442 trn soums, and passed them to the Senate. Extra spending covers regions (over 14 trn), social needs (5.7 trn) and 700 bn for solar power purchases. It is funded from over-plan revenue and savings, so the amendments imply no new borrowing. The deficit stays under 3% of GDP. This supports the sovereign credit story as growth runs at about 8.1%.",
+    "also_ids": [
+     "37e27f3f97e65a89"
+    ]
+   },
+   {
+    "id": "76886e4e42e2a599",
+    "headline": "New tax breaks for tech-school hiring, 5th-zone districts, textiles",
+    "take": "Law ÖRQ-1205 sets 1% social tax for employers hiring under-30 technical college graduates, from September 2027. Firms in 5th-category districts get 1% rates on profit, turnover and social tax for 2026–2027, plus half-rate property and land tax. VAT is waived on investor purchases of textile assets held by commercial banks, until 2029. This eases the disposal of distressed textile assets from bank books. The revenue cost is not quantified.",
+    "also_ids": [
+     "c1a9c2f8a36258a2",
+     "97347ff43f378e13"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "464.7 trn soums",
+    "meaning": "2027 budget spending, against 416 trn revenue (deficit about 48.7 trn)"
+   },
+   {
+    "figure": "442 trn soums",
+    "meaning": "Raised 2026 revenue forecast, up from 368.9 trn; deficit under 3% of GDP"
+   },
+   {
+    "figure": "132.4 trn soums",
+    "meaning": "Planned public debt service in 2029, up from 72.4 trn in 2027"
+   },
+   {
+    "figure": "$48.86bn",
+    "meaning": "Public debt at 1 October 2026, 23.6% of GDP"
+   },
+   {
+    "figure": "-12%",
+    "meaning": "Year-on-year fall in gas available for domestic use"
+   },
+   {
+    "figure": "$1.82bn",
+    "meaning": "Gas imports January–October, up 62.3% year on year"
+   },
+   {
+    "figure": "$350m+",
+    "meaning": "Kazakh-Uzbek TRIPP infrastructure pledge, per Trump"
+   },
+   {
+    "figure": "$200m",
+    "meaning": "ReElement's initial planned Uzbek tungsten investment"
+   }
+  ],
+  "watch": [
+   "Senate approval and presidential signature of the 2027 budget and 2026 amendments, and the financing plan for the roughly 48.7 trn soum deficit.",
+   "Timing and size of domestic gas and energy tariff increases, given the 12% supply drop and the import bill.",
+   "Senate vote on the $50m+ urban investor tax incentives and the public procurement bill with local preferences.",
+   "Follow-up TRIPP agreements: Uzbek financing, rail tenders and the Zangezur consortium.",
+   "Whether ReElement and Eldridge sign binding terms with NMMC or the government for tungsten processing and New Tashkent."
+  ]
+ },
+ {
   "date": "2026-12-15",
   "label": "Tue 15 Dec 2026",
   "created": "2026-12-15T04:11:59Z",
