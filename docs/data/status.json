@@ -3,43 +3,43 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-17T09:50:53Z",
    "items": 20,
-   "error": null,
-   "last_error_at": "2026-12-17T07:59:44Z"
+   "error": "HTTPSConnectionPool(host='www.uzdaily.uz', port=443): Max retries exceeded with url: /en/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uzdaily.uz', port=443) at 0x7aa6b983a150>, 'Conne",
+   "last_error_at": "2026-12-17T10:46:25Z"
   },
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-12T16:39:26Z"
@@ -47,14 +47,14 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 20,
    "error": null
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 100,
    "error": null,
    "last_error_at": "2026-12-16T00:38:19Z"
@@ -62,17 +62,17 @@
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-17T09:50:53Z",
+   "last_ok": "2026-12-17T10:46:25Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-12T09:57:16Z"
   }
  },
- "last_run": "2026-12-17T09:50:53Z",
- "last_run_new": 10,
- "last_run_relevant": 4,
+ "last_run": "2026-12-17T10:46:25Z",
+ "last_run_new": 12,
+ "last_run_relevant": 8,
  "usage_last_run": {
-  "input_tokens": 10220,
-  "output_tokens": 1227
+  "input_tokens": 9680,
+  "output_tokens": 1690
  }
 }
