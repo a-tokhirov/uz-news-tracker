@@ -1,5 +1,131 @@
 [
  {
+  "date": "2026-12-17",
+  "label": "Thu 17 Dec 2026",
+  "created": "2026-12-17T03:19:35Z",
+  "sent": true,
+  "sent_at": "2026-12-17T03:19:35Z",
+  "count": 87,
+  "day_in_brief": "The central bank held its key rate at 14% on 16 December. November inflation rose 0.5pp to 7%, pushed up by administered tariffs and 10.2% services inflation. Core inflation is steady at 5.6%. Inflation expectations are sticky at about 9%. The CBU still forecasts about 7% inflation and about 8% GDP growth for 2026, and it targets 5% in 2027. No easing is signalled before the 17 February 2027 meeting. Fiscal policy is moving the other way: the lower house raised 2026 spending ceilings by 61trn soums (about $5bn) and lifted the 2026 growth forecast to 8.1%, and the Senate must still approve. Bank lending grew 11.3% in ten months, led by household credit. Pipeline news came from the G20 trip, with a $33bn US proposal package, a US DFC equity vehicle, a $4.3bn Boeing preliminary deal and the TRIPP corridor pledge. Most of it is unsigned. For investors, funding costs stay high and capital-markets reform is advancing with the sukuk-enabling draft law. Real deal flow will come from the DFC vehicle, the gold expansion and energy project re-tendering.",
+  "top_stories": [
+   {
+    "id": "f23442359aa9cbf4",
+    "headline": "CBU holds key rate at 14%; November inflation rises to 7%",
+    "take": "The CBU held its rate at 14% on 16 December, unchanged since March 2025. November inflation rose 0.5pp to 7% on regulated tariffs, with services at 10.2% and core at 5.6%. It kept 2026 forecasts of about 7% inflation and about 8% GDP growth, and aims for 5% in 2027. The next meeting is 17 February 2027. Soum funding costs stay high (October average loan rate 19.3%, deposits 17.1%), so borrowers and bank margins are under continued pressure and easing is pushed out.",
+    "also_ids": [
+     "c84bc0ceb323e73e",
+     "0af3560b9f7d51c0",
+     "2bf23a25adadf263",
+     "12e5b73220a701b3",
+     "61404939b3efee47",
+     "ab5b3011a5b225e0",
+     "95507b7e1615ae16"
+    ]
+   },
+   {
+    "id": "ddd37781b4e14e28",
+    "headline": "US DFC approves $100m equity for joint Uzbek holding, with $2bn lending ceiling",
+    "take": "The US DFC approved up to $100m of equity in a jointly owned holding company, with DFC at 40% and Uzbekistan's UFRD at 60%. A separate framework allows up to $2bn of lending, with each loan needing its own approval. The holding will take minority stakes in Uzbek businesses and joint ventures, likely in minerals, energy and infrastructure. It is a new route for US capital into Uzbek assets, but nothing is paid in yet, so near-term deal flow is limited.",
+    "also_ids": []
+   },
+   {
+    "id": "3342ff39ebb38dde",
+    "headline": "Uzbekistan plans $3bn gold push at Muruntau, targeting 4m oz by 2030",
+    "take": "NMMC targets about 30% more gold, to over 4m troy ounces a year by 2030, backed by $3bn of investment centred on Muruntau. It produced 2.3m oz in the first nine months of 2026 and sold 92.2% to the central bank. NMMC provided 24.4% of 2025 state budget revenue. Gold exports fell from $9.8bn to $2.8bn in ten months, so the expansion matters for reserves, the trade balance and fiscal planning. It is also a bellwether for any future NMMC bond or listing.",
+    "also_ids": []
+   },
+   {
+    "id": "9c71fae9b5311c2f",
+    "headline": "Lower house approves 2026 budget amendments with higher revenue and spending",
+    "take": "The Legislative Chamber passed the 2026 budget amendments on 15 December with no votes against. The 2026 GDP growth forecast rises to 8.1% from 6.6%, and expected revenue to 442trn soums from 368.9trn. Ministry spending ceilings rise 61.2trn to 389.6trn soums (about $5bn), with road, water and agriculture allocations. Officials say the deficit and debt stay within legal limits. The Senate still has to approve. The extra year-end spending sits awkwardly with the CBU's inflation fight.",
+    "also_ids": [
+     "0c0599357c1ef07a"
+    ]
+   },
+   {
+    "id": "faef8afab99eaabf",
+    "headline": "Senate committee reviews draft capital markets law with sukuk basis and investor protection",
+    "take": "The Senate Budget and Economic Issues Committee reviewed a draft capital market law and adopted a decision on it. The draft gives sukuk a legal basis, sets issuance and disclosure rules, and lets the designated regulator sue for investors without paying state duty. Issuers and professional participants would be liable for investor losses up to the amount of damage. It could widen the instrument range and tighten investor protection for the bond and listing pipeline. The final text and the regulator's identity are still pending.",
+    "also_ids": []
+   },
+   {
+    "id": "ba7dfb7eb039952e",
+    "headline": "Uzbekistan Airways agrees preliminarily on up to 25 Boeing 737 MAX jets worth $4.3bn",
+    "take": "Uzbekistan Airways reached a preliminary agreement with Boeing for up to 25 737 MAX aircraft, worth about $4.3bn, with deliveries in 2033-2036. Configuration, price, financing and delivery schedule are still to be negotiated at the intercorporate level. This is part of a wider G20 package of about $33bn in US proposals, which the state news agency describes as plans rather than signed contracts. Export-credit and aircraft lenders may see an opportunity, but there is no near-term cash impact.",
+    "also_ids": [
+     "5ca2d6489f9d54e1",
+     "a7fc2e3e5ef5677b"
+    ]
+   },
+   {
+    "id": "98cd84a6bde7d127",
+    "headline": "Uzbekistan and Kazakhstan join Trump Route corridor with $350m pledge",
+    "take": "At the G20 in Miami on 15 December, the two countries joined the US-backed TRIPP corridor linking Azerbaijan, Armenia and Nakhchivan. They pledged over $350m for railways and other infrastructure and support for at least 11m tonnes of freight a year. Spot.uz reports Uzbekistan's own readiness at $100-150m. Uzbekistan could initially move 1m tonnes a year, rising to 5m, and Trump targets an opening in 2027. A separate rail memorandum with Azerbaijan covers Nakhchivan projects. These are pledges, not financed projects.",
+    "also_ids": [
+     "1cfe8b149100b8b6",
+     "c0fc031841da3aa5"
+    ]
+   },
+   {
+    "id": "02ec0d156b1a2bc8",
+    "headline": "Energy ministry sorts stalled power projects into green, yellow and red to speed delivery",
+    "take": "Energy Minister Khodjaev said suspended generation, storage and transmission projects, scheduled to start between 2026 and 2032, were sorted into green, yellow and red categories and are being accelerated. Investors have struggled with finance and global instability, and some have asked to transfer projects. Wind is cited as about half the cost of thermal. The minister also admitted scheduled power cuts, with over 40% of grids worn, and tight winter gas. Expect re-tendered or transferred projects and grid investment needs.",
+    "also_ids": [
+     "701886d9d71ee702",
+     "c9b40526bdc92f75",
+     "4fec612a5bbede11"
+    ]
+   },
+   {
+    "id": "44ec2066bab9ef9f",
+    "headline": "Bank loans grow 11.3% to 672trn soums in ten months",
+    "take": "Outstanding bank loans rose 11.3% in January-October 2026 to 672trn soums. Household loans grew 14.1% to 251.3trn, with mortgages up 16.7% and microloans up 24%. Corporate loans rose 9.7% to 420.8trn, and leasing and factoring rose 74.1%. Retail credit is the fastest-growing segment, which supports bank loan books but also sustains demand pressure alongside 7% inflation.",
+    "also_ids": []
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "14%",
+    "meaning": "CBU key rate, held on 16 December; next meeting 17 February 2027"
+   },
+   {
+    "figure": "7%",
+    "meaning": "November annual inflation, up 0.5pp; services 10.2%, core 5.6%"
+   },
+   {
+    "figure": "389.6trn soums",
+    "meaning": "Revised 2026 ministry spending ceiling, up 61.2trn (about $5bn)"
+   },
+   {
+    "figure": "$100m / $2bn",
+    "meaning": "US DFC equity for joint holding / lending framework ceiling"
+   },
+   {
+    "figure": "$3bn",
+    "meaning": "Gold mining investment; NMMC targets over 4m oz a year by 2030"
+   },
+   {
+    "figure": "$4.3bn",
+    "meaning": "Preliminary Uzbekistan Airways deal for up to 25 Boeing 737 MAX jets"
+   },
+   {
+    "figure": "$33bn",
+    "meaning": "US company project proposals presented at G20; not signed contracts"
+   },
+   {
+    "figure": "672trn soums",
+    "meaning": "Bank loans outstanding, up 11.3% in ten months of 2026"
+   }
+  ],
+  "watch": [
+   "Senate vote on the 2026 budget amendments, which raise spending ceilings by 61.2trn soums.",
+   "CBU meeting on 17 February 2027, and whether administered tariffs keep inflation above 7%.",
+   "Final text of the capital markets law, including sukuk provisions and the designated regulator.",
+   "Whether the DFC holding gets capitalised and which first Uzbek assets it targets.",
+   "Conversion of G20 proposals (Boeing, TRIPP rail, SMRs) into signed financing, and the outcome of the Tashkent riverbank consultation (to 31 December)."
+  ]
+ },
+ {
   "date": "2026-12-16",
   "label": "Wed 16 Dec 2026",
   "created": "2026-12-16T03:20:03Z",
