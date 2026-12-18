@@ -1,5 +1,122 @@
 [
  {
+  "date": "2026-12-18",
+  "label": "Fri 18 Dec 2026",
+  "created": "2026-12-18T03:21:50Z",
+  "sent": true,
+  "sent_at": "2026-12-18T03:21:50Z",
+  "count": 97,
+  "day_in_brief": "Privatisation and capital markets lead the day. Uzbekistan and Britain agreed in principle to list at least five state enterprises in London, valued at £11-15bn, which could raise $3.8-5.1bn over two to three years. Navoi Mining, one of the likely names, plans a $3bn expansion to lift gold output 30% by 2030. Its IPO has been postponed, so more bonds are possible. The Senate is reviewing a draft Capital Market law, and the UZSE is talking to Nasdaq Stockholm about new infrastructure. Both are groundwork for these listings. The energy picture is weaker. Eastbound gas exports are suspended, Jan-Oct export revenue is down 29.6% and imports are up 62.3%, and Tashkent CHP unit 9 has switched to fuel oil. The soum has slipped above 12,200 per dollar. Inflation is 7.0% and the policy rate is expected to stay at 14%. The EU's 22nd sanctions package names Uzbek crypto group Asterium, which adds correspondent-bank risk for Russia-linked flows. For investors: the London pipeline is the main deal-flow signal, but the list and timing are unconfirmed. Winter gas stress is the main near-term macro risk.",
+  "top_stories": [
+   {
+    "id": "1402d5ceabff2ad6",
+    "headline": "UK deal paves way for London listings of at least five Uzbek state companies",
+    "take": "Uzbekistan agreed in principle with Britain, at the G20 in Miami on 16 December, to list at least five state enterprises in London. They are valued at £11-15bn ($14-19.1bn) and could raise $3.8-5.1bn over two to three years. Formal signing is due in coming months. Names cited include NMMC, Navoiyuran, Uzbekistan Airways, Almalyk MMC and Uzbekhydroenergo. This is the biggest IPO pipeline in the country's history and means mandates for banks and advisers. The final list and timing are unconfirmed."
+   },
+   {
+    "id": "6ee62e45ac9d9fa2",
+    "headline": "Navoi Mining plans $3bn gold expansion, targets over 4m oz by 2030",
+    "take": "NMMC plans $3bn of investment to raise output 30% over four years to more than 4m oz a year by 2030. The Muruntau pit would deepen to 1 km. The IPO announced in 2025 is postponed and more bonds are under consideration, after $1.5bn raised in 2024-25. NMMC supplies most gold to the CBU and accounts for about 7.3% of GDP and a quarter of budget revenue (Bloomberg profile via UzA). Expect further debt issuance and contractor demand.",
+    "also_ids": [
+     "158b81abc2be6322",
+     "9b5b0b4303d8cda3"
+    ]
+   },
+   {
+    "id": "ab705a7e3d29c838",
+    "headline": "Senate committee reviews draft Capital Market law with investor protections",
+    "take": "The Senate Budget and Economic Affairs Committee held a preliminary review of the draft law \"On the Capital Market\". It lets the President designate the regulator and sets out its licensing and enforcement powers. Issuers and professional participants become liable for investor losses, and the regulator can sue on investors' behalf without paying state duty. The draft also creates a legal basis for sukuk. It sets disclosure and liability rules ahead of the planned state-company listings, so the final text matters for deal teams."
+   },
+   {
+    "id": "8d1ebb29325bd18f",
+    "headline": "UZSE explores Nasdaq Stockholm technology for market modernisation",
+    "take": "A delegation from NAPP, the Toshkent exchange and the Central Securities Depository met Nasdaq Stockholm on 15-16 December. The talks are part of a UZSE request for proposals covering sukuk, repo, securities lending, index products and ETFs. No contract value or award has been disclosed. The upgrade would support the product range and liquidity needed for large IPOs."
+   },
+   {
+    "id": "87f0b28ebf87baaa",
+    "headline": "Eastbound gas exports halted; Tashkent CHP unit burns fuel oil",
+    "take": "Uzbekistan has suspended eastbound gas exports for November and December to protect domestic winter supply, according to Energy Ministry adviser Raupov. Jan-Oct export revenue was $399.8m, down 29.6%, while imports rose 62.3% to $1.82bn. Tashkent CHP unit 9 switched to fuel oil from 16 December, despite the 2025 presidential ban. The adviser on fuel and energy was dismissed over winter preparation failures. The supply squeeze raises generation costs and weighs on the external balance. It also puts the CNPC supply contract under question.",
+    "also_ids": [
+     "77fe7ce14bb32b56",
+     "b31016475f360290",
+     "b3d341733fce82ba",
+     "484516d8497d8796",
+     "d2509f408518d652",
+     "c67f0ee1ce3be8ea",
+     "ab32a921f31db4fa"
+    ]
+   },
+   {
+    "id": "00158140d2f441a2",
+    "headline": "Dollar above 12,200 soums as CBU expected to hold at 14%",
+    "take": "The dollar rose above 12,200 soums, up about 2% year to date and more than 3.7% above its mid-September level of 11,771. Analysts expect the CBU to hold the key rate at 14.00%. Q3 GDP grew 8.3% and November inflation was 7.0%. Inflation expectations are stable near 9%. Real rates stay positive at about 7 points, which supports local-currency bond pricing. The soum has been weakening against the dollar since September."
+   },
+   {
+    "id": "ce9a8fd72d6c3d1c",
+    "headline": "EU 22nd sanctions package hits Uzbek crypto group Asterium",
+    "take": "The EU's 22nd package freezes assets of six more Russian banks and bans dealings with 63 financial institutions, including third-country ones. It extends economic sanctions to end-2029. Uzbek crypto ecosystem Asterium and A7-linked entities are targeted, with restrictions effective 18 December. Asterium is one of three licensed crypto exchanges in Uzbekistan. Uzbek banks and fintechs with Russia-linked flows face higher compliance and correspondent-bank risk.",
+    "also_ids": [
+     "1ba4cfbb2b392e5d"
+    ]
+   },
+   {
+    "id": "03446cd7a802f843",
+    "headline": "Uzbekistan ready to invest $150m in TRIPP corridor; ReElement weighs $200m tungsten plant",
+    "take": "At the G20 Mirziyoyev backed the TRIPP declaration. Uzbekistan is ready to invest at least $150m in logistics centres and terminals, targeting 1m tonnes of cargo a year and 5m later. Separately, US-based ReElement is considering a tungsten oxide plant of about $200m, which could grow to $300-400m. Both are early-stage: no contractors, financing or signed agreements. An analyst quoted by Kursiv calls the corridor's impact modest.",
+    "also_ids": [
+     "94207129ddd301b7",
+     "ff15d87e963c9f14",
+     "02472ec59360e220"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "£11-15bn",
+    "meaning": "Valuation of at least five state companies planned for London listing"
+   },
+   {
+    "figure": "$3.8-5.1bn",
+    "meaning": "Potential proceeds from the London listings over two to three years"
+   },
+   {
+    "figure": "$3bn",
+    "meaning": "NMMC expansion investment targeting over 4m oz gold a year by 2030"
+   },
+   {
+    "figure": "12,200 soums",
+    "meaning": "Dollar rate, up from 11,771 in mid-September"
+   },
+   {
+    "figure": "14.00%",
+    "meaning": "CBU key rate, expected to be held; November inflation 7.0%"
+   },
+   {
+    "figure": "-29.6%",
+    "meaning": "Jan-Oct gas export revenue ($399.8m); gas imports up 62.3% to $1.82bn"
+   },
+   {
+    "figure": "8.3%",
+    "meaning": "Q3 GDP growth, year on year"
+   },
+   {
+    "figure": "$150m",
+    "meaning": "Minimum Uzbek investment planned in TRIPP logistics infrastructure"
+   },
+   {
+    "figure": "118.7%",
+    "meaning": "Year-on-year growth in microfinance loans to 20.6trn soums"
+   }
+  ],
+  "watch": [
+   "Formal signing of the UK listings agreement and the confirmed list of state companies, expected in coming months.",
+   "CBU rate decision outcome and any soum guidance after the dollar moved above 12,200.",
+   "Text and next readings of the draft Capital Market law, including liability and sukuk provisions.",
+   "Restart date for gas exports and further fuel-oil switching at thermal plants through winter.",
+   "Asterium's response to EU restrictions from 18 December and any Uzbek bank compliance steps."
+  ]
+ },
+ {
   "date": "2026-12-17",
   "label": "Thu 17 Dec 2026",
   "created": "2026-12-17T03:19:35Z",
