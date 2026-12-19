@@ -1,5 +1,133 @@
 [
  {
+  "date": "2026-12-19",
+  "label": "Sat 19 Dec 2026",
+  "created": "2026-12-19T03:16:25Z",
+  "sent": true,
+  "sent_at": "2026-12-19T03:16:25Z",
+  "count": 83,
+  "day_in_brief": "The macro backdrop was set by the Central Bank's 2027-2029 monetary guidelines, approved 18 November and now being reported. The CBU will consider easing only once inflation durably reaches 5%, which it expects in H2 2027. The policy rate has been 14% since March 2025, and 2026 inflation is forecast at about 7%. It also raised its 2026 current account deficit forecast to 4.5-5.5% of GDP from 3-3.5%. Energy is a driver of that gap. Gas imports rose 62.3% to $1.82bn in January-October, eastbound exports are suspended for November-December, and the energy minister has flagged higher domestic gas prices, which would feed inflation. On capital markets, the UK says at least five state companies could list in London within 2-3 years, raising £3-4bn, but names and timing are not set. The US G20 package is $13.46bn in identifiable deals, against the $33bn headline, and much of it is preliminary. Investors should treat the London listings and US deals as pipeline rather than committed capital. Rate cuts are unlikely before late 2027, and gas tariffs are the main inflation risk.",
+  "top_stories": [
+   {
+    "id": "608f02a7d6de99fd",
+    "headline": "CBU ties rate cuts to durable 5% inflation; no easing signalled before H2 2027",
+    "take": "The 2027-2029 monetary policy guidelines, approved 18 November, say easing will be considered only after inflation and expectations durably fall to 5%. The base case reaches target in H2 2027. 2026 inflation is now forecast at about 7%, up from 6.5%. The policy rate has been 14% since March 2025, and the real UZONIA rate is forecast at 6-7% in 2027. Funding costs and deposit yields stay high, and tariff pass-through is the main risk to the path.",
+    "also_ids": [
+     "d4d53cfb2989a1a4",
+     "e03bd5bcbaed37f0"
+    ]
+   },
+   {
+    "id": "64d56cc4018b2a8d",
+    "headline": "UK: at least five Uzbek state companies to list in London within 2-3 years, raising £3-4bn",
+    "take": "Under a UK-Uzbekistan capital markets partnership agreed at the Miami G20, at least five large state companies, worth £11-15bn combined, are expected to list in London. The UK expects them to raise £3-4bn, and says this is only a first wave of about £30bn of Uzbek companies over a decade. It follows the May UzNIF London IPO. No companies, timetable or mandates are named. If it proceeds, this is a significant mandate pool for advisers and a test of privatisation execution.",
+    "also_ids": [
+     "430d0d1178a86f3e"
+    ]
+   },
+   {
+    "id": "9f802907b9ca8a7e",
+    "headline": "CBU widens 2026 current account deficit forecast to 4.5-5.5% of GDP",
+    "take": "The CBU raised its 2026 deficit forecast from 3-3.5% of GDP and expects it to narrow to 3-4% in 2027. The 2025 deficit was 3.4%. It sees 2026 non-gold export growth of 24-28% and remittance growth of 8-10%, down from 12-16% previously. The gap will be financed mainly by FDI and external borrowing, so sovereign and quasi-sovereign borrowing stays high. Debt-service costs are flagged as a constraint on narrowing it. Lower gold prices add pressure: the EFSD says commodity terms of trade fell 9.1%.",
+    "also_ids": [
+     "5676eb3091985659",
+     "a8c2f0e673ccd1a9"
+    ]
+   },
+   {
+    "id": "9cb232c7b3c29de2",
+    "headline": "Gas squeeze: imports up 62% to $1.82bn, eastbound exports halted, domestic price rise mooted",
+    "take": "Energy Minister Khodjaev said rising imports could push up domestic gas prices. 2026 output is planned at 22.8bn cubic metres, down from 25.2bn in 2025. Eastbound exports, mainly to China, are suspended for November-December. Ten-month gas export revenue fell 29.6% to $400m. This widens the external gap and threatens inflation if tariffs rise. It strengthens the case for new gas-fired, wind and solar capacity.",
+    "also_ids": [
+     "dd6398d0d8df756a",
+     "09a2a33a7b79d746",
+     "b499d9870e2c5519"
+    ]
+   },
+   {
+    "id": "c0b737525c569a30",
+    "headline": "Identifiable US deals from G20 total $13.46bn, versus $33bn headline",
+    "take": "Kursiv identified ten projects worth $13.46bn. The largest are Uzbekistan Airways Boeing 737-8 orders ($4.3bn), 777-8F freighters ($3bn) and a $4bn Almalyk MMC copper plant with Eldridge/Ausenco. Many are preliminary or framework agreements. The gap to the presidential office's $33bn suggests treating the rest as pipeline. Almalyk MMC and Uzbekistan Airways are the key watchlist names.",
+    "also_ids": [
+     "72cdb13cde12046d"
+    ]
+   },
+   {
+    "id": "ea4be81475c40c1d",
+    "headline": "Energy ministry to restart stalled projects and expand wind to 12.2 GW",
+    "take": "The minister said suspended energy projects will be restarted, some of which were delayed by foreign investors' financial difficulties. Wind capacity of under 2,000 MW is to rise to 12,200 MW, a 6.4x increase, with no timeline. Solar output fell to about 200 MW from 4,250 MW installed on some December days, which highlights the need for firm capacity and storage. Expect project transfers and re-tenders, and watch the grid connection terms.",
+    "also_ids": []
+   },
+   {
+    "id": "1c5ed188ec14db3e",
+    "headline": "Hedging company created under National Clearing Center; launch planned for 2027",
+    "take": "Xedjirlash Kompaniyasi has been registered with 170bn soums of capital (about $14m), and its sole founder is the National Clearing Center. It is meant to offer FX and interest rate forwards and swaps under ISDA/GMRA frameworks, with a UZONIA-based swap market. The CBU guidelines also require banks to measure interest rate risk daily. This creates a derivatives market for banks and corporates, though operations start only in 2027.",
+    "also_ids": [
+     "d4d53cfb2989a1a4"
+    ]
+   },
+   {
+    "id": "dd35ea02023e128b",
+    "headline": "Holtec and Uzatom sign SMR-300 deal for two-unit, 680 MW plant study",
+    "take": "The technical cooperation agreement covers site assessment, capex estimates and a construction schedule for two SMR-300 units totalling over 680 MW. Uzatom also set up the Uz-Nukem Engineering owner's engineer JV with NUKEM. No costs, financing or construction contract have been disclosed. This is early-stage, but it gives the nuclear programme a US-linked track alongside its existing partners.",
+    "also_ids": [
+     "36e7d25049e918b7",
+     "af0fc3149c7c96ca",
+     "440c3c51bf14b6b9"
+    ]
+   },
+   {
+    "id": "da84174adac0f7ad",
+    "headline": "Draft decree moves petrol compensation to the state budget to stabilise Uzbekneftegaz",
+    "take": "The draft Cabinet resolution sets monthly petrol compensation at 50% of the base pension calculation amount, paid via social cards and funded from the republican budget. It aims to stabilise Uzbekneftegaz finances and cut its non-core costs. This adds a fiscal cost to the budget and supports the company's capex capacity. It comes as the company is selling petrol on the exchange to ease shortages of AI-92 in Tashkent.",
+    "also_ids": [
+     "9166364d9a1f426f"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "£3-4bn",
+    "meaning": "Expected raise from London listings of Uzbek state companies"
+   },
+   {
+    "figure": "14%",
+    "meaning": "CBU policy rate, unchanged since March 2025"
+   },
+   {
+    "figure": "4.5-5.5% of GDP",
+    "meaning": "CBU 2026 current account deficit forecast, up from 3-3.5%"
+   },
+   {
+    "figure": "$13.46bn",
+    "meaning": "Identifiable US-linked deals from G20 visit, versus $33bn headline"
+   },
+   {
+    "figure": "$1.82bn",
+    "meaning": "Gas imports in Jan-Oct 2026, up 62.3% y/y"
+   },
+   {
+    "figure": "87.3trn soums",
+    "meaning": "Average banking liquidity surplus in Q3, up 17.3% q/q"
+   },
+   {
+    "figure": "12,200 MW",
+    "meaning": "Target wind capacity, from under 2,000 MW now"
+   },
+   {
+    "figure": "$100m",
+    "meaning": "Block sale of 51% of Uztex Group on 17 December"
+   }
+  ],
+  "watch": [
+   "Which state companies, advisers and timetable the UK-Uzbekistan London listing programme names.",
+   "Whether the Energy Ministry announces a domestic gas tariff increase, and its effect on the CBU's inflation path.",
+   "Winter gas and power supply: whether the eastbound export halt extends beyond December, and the power-cut rules in the draft business-burden decree (comments close 1 January 2027).",
+   "Conversion of the G20 US framework agreements, such as Almalyk's $4bn copper plant and the Boeing orders, into binding contracts.",
+   "Tenders and investor reshuffles for the restarted energy projects and the 12.2 GW wind target."
+  ]
+ },
+ {
   "date": "2026-12-18",
   "label": "Fri 18 Dec 2026",
   "created": "2026-12-18T03:21:50Z",
