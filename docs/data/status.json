@@ -3,28 +3,28 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-19T17:32:21Z"
@@ -32,14 +32,14 @@
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-12T16:39:26Z"
@@ -47,14 +47,14 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 20,
    "error": null
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 100,
    "error": null,
    "last_error_at": "2026-12-19T00:03:59Z"
@@ -62,17 +62,17 @@
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-19T18:00:00Z",
+   "last_ok": "2026-12-19T18:41:51Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-12T09:57:16Z"
   }
  },
- "last_run": "2026-12-19T18:00:00Z",
- "last_run_new": 15,
- "last_run_relevant": 9,
+ "last_run": "2026-12-19T18:41:51Z",
+ "last_run_new": 2,
+ "last_run_relevant": 1,
  "usage_last_run": {
-  "input_tokens": 27804,
-  "output_tokens": 3433
+  "input_tokens": 11276,
+  "output_tokens": 832
  }
 }
