@@ -1,5 +1,106 @@
 [
  {
+  "date": "2026-12-20",
+  "label": "Sun 20 Dec 2026",
+  "created": "2026-12-20T03:15:04Z",
+  "sent": true,
+  "sent_at": "2026-12-20T03:15:04Z",
+  "count": 50,
+  "day_in_brief": "Sunday's flow is dominated by supply-side and regulatory items rather than macro data. Gas is the main pressure point. Output fell 16% in the first 10 months of 2026 and imports rose 62.3%. The state has set regional consumption limits, suspended exports and lengthened school holidays. The CBU followed with winter car-loan deferrals for taxi and courier drivers. Uzbekneftegaz signed a preliminary deal with Condor Energies and SLB, but no capex was disclosed, and the Sanoat Energetika licence cancellations show subsoil assets moving to state-linked hands. The draft 2027 budget gives the Ministry of Energy a fourfold rise in spending. Sanctions risk is the other theme: Asterium will contest its EU listing, which affects Uzbek banks and fintechs that partner with it. On the positive side, TBC joined the capital market sandbox, Uztex changed hands at about $200m for 100%, and EDB data confirms Uzbekistan as the top regional FDI recipient. For investors, the priorities are gas-supply risk, governance of asset transfers, and sanctions compliance. Gulf localisation talks remain early stage.",
+  "top_stories": [
+   {
+    "id": "d0e48fd250a11f0d",
+    "headline": "Gas shortage deepens: output down 16%, imports up 62%",
+    "take": "Gas output fell 16% in January–October 2026 while imports rose 62.3%, leaving domestic resources 12% lower year on year. The government has set regional consumption limits, suspended exports and extended winter school holidays to 4 weeks. Power generation, industry and fuel costs are exposed. Fuel-import and EV duty relaxations run to 1 April 2027. Gas-linked industrials and car and fuel importers carry the most risk; the supply response and import costs are the key variables."
+   },
+   {
+    "id": "ac5cc07c3782ddda",
+    "headline": "Uzbekneftegaz signs preliminary deal with Condor Energies and SLB",
+    "take": "Uzbekneftegaz agreed a preliminary trilateral cooperation framework with Canada's Condor Energies and Schlumberger to study new wells and higher output at existing fields. No investment amounts, field list or timeline were disclosed. Gas output is set to fall 1.5bn cubic metres to 40.2bn in 2026, with growth expected from 2027. Next step is feasibility work. The deal is relevant for oilfield services and for Condor's Uzbek exposure, but it has no committed capital yet.",
+    "also_ids": [
+     "51c41f55066b0684"
+    ]
+   },
+   {
+    "id": "55e12bd6b936422b",
+    "headline": "Sanoat Energetika loses licences; assets go to state-owned Turon Energy",
+    "take": "Sanoat Energetika Group lost its oil and gas rights. Assets pass to Turon Energy, which is 100% owned by the Reconstruction and Development Fund. In 2026, 138 permits from 19 decisions were cancelled early, covering 26 exploration blocks and 104 fields. The stated causes are unpaid tax and wages found in a prosecutor's inspection. Reserves moved to state-linked hands without an open tender, which raises governance and asset-transfer risk for private subsoil investors."
+   },
+   {
+    "id": "a8f40980d8d4d97b",
+    "headline": "Asterium to contest EU sanctions; Uzbek bank links in focus",
+    "take": "Asterium, an Uzbek crypto ecosystem, will challenge its listing in the EU's 22nd Russia package. The listing bans direct and indirect transactions from 18 December. It disputes TRM Labs' findings of $1.4bn in direct and up to $2bn in indirect flows tied to Russia's A7 network. Octobank is not listed. EU-linked counterparties must cut ties, so Uzbek banks and fintechs partnering with Asterium face compliance and reputational risk.",
+    "also_ids": [
+     "07ad37fbc489de39"
+    ]
+   },
+   {
+    "id": "988d7230c1fec230",
+    "headline": "TBC Bank joins capital market regulatory sandbox",
+    "take": "The National Agency for Prospective Projects registered Georgia's TBC Bank in the capital market sandbox on 17 December. TBC plans to act as a foreign investment intermediary, custodian and foreign nominee holder. This is a licensed route into custody and nominee services for foreign investors. It could serve as a template for other foreign brokers and custodians, and it supports deeper foreign participation on the local market."
+   },
+   {
+    "id": "5aaf15e3582ea45f",
+    "headline": "Uztex Group 51% stake sold for about $100m",
+    "take": "Shareholder Farkhod Mamatdjanov sold about 51% of Uztex Group (153.3m shares) for roughly $100m. That implies about 2.39trn soums (about $200m) for 100% of the knitwear maker. It is a sizeable private textile deal with a clear valuation marker. The buyer was not named. It suggests continued investor appetite for non-commodity manufacturers."
+   },
+   {
+    "id": "35dab8083e044b8d",
+    "headline": "Draft 2027 budget: 379.93trn soums for primary spenders",
+    "take": "The Ministry of Economy and Finance published the draft 2027 budget law. Primary spenders get 379.93trn soums: 273.99trn current spending, 39.4trn development programmes and 10.89trn capital construction. Education gets 76.72trn and social protection 23.62trn. Spending on health, energy, agriculture and digital ministries rises sharply, with a 4x increase for the Ministry of Energy. That signals a shift of funds towards energy, a likely source of project pipeline."
+   },
+   {
+    "id": "f26a75c2755eb1e6",
+    "headline": "EDB: Uzbekistan is top Eurasian mutual FDI recipient at $11.2bn",
+    "take": "The Eurasian Development Bank's report puts regional mutual FDI at $53.7bn by mid-2026. Uzbekistan leads with $11.2bn, ahead of Kazakhstan at $10.7bn, and Russian investors hold $9.8bn of it. Asian FDI in Uzbekistan is $33bn, with electricity at 60% of Asian investment. Annual FDI growth slowed to 2.7% over 2021 to mid-2026, from 10.5% in 2016–2020. Stock is large, but new-project momentum is weaker.",
+    "also_ids": [
+     "869c588fc7a860ec"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "-16% / +62.3%",
+    "meaning": "Gas output change vs gas imports change, Jan–Oct 2026"
+   },
+   {
+    "figure": "$11.2bn",
+    "meaning": "Uzbekistan's mutual FDI stock, largest in Eurasian region (EDB)"
+   },
+   {
+    "figure": "~$100m for 51%",
+    "meaning": "Uztex Group stake sale; implies about $200m for 100%"
+   },
+   {
+    "figure": "379.93trn soums",
+    "meaning": "Draft 2027 budget allocation to primary budget spenders"
+   },
+   {
+    "figure": "104 fields / 26 blocks",
+    "meaning": "Subsoil assets covered by licence cancellations in 2026"
+   },
+   {
+    "figure": "$350m",
+    "meaning": "FDI target by end-2028 for new Uzbekistan–Turkey zone in Fergana"
+   },
+   {
+    "figure": "$1.35bn",
+    "meaning": "Value of AMEA Power's three Uzbek projects"
+   },
+   {
+    "figure": "40.2bn m³",
+    "meaning": "Planned 2026 gas output, down 1.5bn m³"
+   }
+  ],
+  "watch": [
+   "Whether Uzbekneftegaz, Condor and SLB name fields and investment amounts after the feasibility stage.",
+   "How Uzbek banks and fintechs respond to EU sanctions on Asterium, and whether any other local entities are listed.",
+   "Further gas rationing steps and any power or industrial output impact through the winter.",
+   "Parliamentary passage of the 2027 budget, including the Ministry of Energy allocation.",
+   "Whether more licence cancellations and transfers to state entities follow the Sanoat Energetika case."
+  ]
+ },
+ {
   "date": "2026-12-19",
   "label": "Sat 19 Dec 2026",
   "created": "2026-12-19T03:16:25Z",
