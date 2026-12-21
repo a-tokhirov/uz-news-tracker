@@ -1,5 +1,97 @@
 [
  {
+  "date": "2026-12-21",
+  "label": "Mon 21 Dec 2026",
+  "created": "2026-12-21T03:28:02Z",
+  "sent": true,
+  "sent_at": "2026-12-21T03:28:02Z",
+  "count": 21,
+  "day_in_brief": "Growth is strong, but inflation and the energy system are the pressure points. The IMF's resident representative expects GDP growth of 8% in 2026 and nearly 7% in 2027, after real growth of 8.3% in January-September. Inflation edged up to 7% in November from 6.5% in October, and the IMF expects 7% at end-2026. It urges tighter fiscal-monetary coordination and privatisation of viable SOEs, so easing looks unlikely until inflation nears the 5% target. Energy supply is the constraint. National gas output fell 16.4% in January-September, and the 200 MW Karauzek-2 wind and storage plant ($263m private investment) will save about 186m cubic metres of gas a year. Condor Energies is growing against that trend and set a record 19,312 boepd, though a third-party compressor failure held December output to 14,704 boepd. On deals, 51% of Uztex Group sold on the exchange at about 8x nominal value, implying roughly $200m for the whole company. Chinese and Gulf outreach continues, but without amounts or signed deals. For investors, the signals are privatisation and gas-adjacent upstream and renewables plays, with tight policy and gas transport bottlenecks as the risks.",
+  "top_stories": [
+   {
+    "id": "d5641112a574a87c",
+    "headline": "IMF sees 8% growth in 2026 and urges SOE privatisation as inflation ticks up to 7%",
+    "take": "IMF resident representative Koba Gvenetadze expects GDP growth of 8% in 2026 and nearly 7% in 2027, after 8.3% real growth in January-September. Inflation fell to 6.5% in October but rose to 7% in November, and the IMF sees 7% at end-2026. It calls for tighter fiscal-monetary coordination, a stronger financial sector and privatisation of viable SOEs. Rates are likely to stay tight until inflation nears the 5% target. Privatisation and less directed lending point to future bank and SOE deal flow."
+   },
+   {
+    "id": "5e2b205509ee87f7",
+    "headline": "200 MW Karauzek-2 wind plant with 100 MWh storage commissioned in Karakalpakstan",
+    "take": "The plant was opened on 15 December with $263m of private investment. It is expected to generate over 700m kWh a year and save about 186m cubic metres of gas annually. It adds to the wind and storage pipeline in the Aral Sea region and eases domestic gas shortages. It is a useful reference for private renewable financing and for storage-linked projects as the winter gas shortage persists."
+   },
+   {
+    "id": "89f759289dc3a0bb",
+    "headline": "51% of Uztex Group sold on the exchange for about $100m",
+    "take": "On 17 December, 153.2m shares were sold at 7,943.47 soums each, about 8x nominal. The deal values the company at about 2.39trn soums (about $200m). The buyer was not disclosed. A month earlier, the Competition Committee had approved Uchkurgan Textile's acquisition of 100% of Uztex, which points to consolidation. It sets a valuation marker for textile assets. A VAT exemption on bank-held textile assets until 2029 may support similar deals."
+   },
+   {
+    "id": "2bc33e73d91b5f53",
+    "headline": "Condor Energies hits record 19,312 boepd in Uzbekistan after compressor outage",
+    "take": "Condor reached a record average of 19,312 boepd over two days. Its 2026 programme delivered 16 wells, 33% above target, and three more wells are due by early January 2027. Output since early December averaged 14,704 boepd after a third-party compressor failure, now repaired. Output could exceed the 20,000 boepd forecast top end. Extra compressor capacity due in Q2 2027 is a key dependency. Condor's Uzbek output rose 34.8% year on year in January-September while national output fell 16.4%.",
+    "also_ids": [
+     "1de2f83b223eb35e"
+    ]
+   },
+   {
+    "id": "b6e0ced3369f3c70",
+    "headline": "Uzbekistan seeks concessional FAB financing for industrial localisation fund",
+    "take": "On 18 December in Abu Dhabi, the Agency for Industrial Cooperation and Public Procurement discussed concessional financing and FDI from First Abu Dhabi Bank. The money would go to the Industrial Cooperation Development Fund on terms better than domestic foreign-currency lending. No amount or signed deal was disclosed. It is a possible new Gulf funding channel, but only at the discussion stage."
+   },
+   {
+    "id": "5552c3261fb4f907",
+    "headline": "Chinese outreach: Fuzhou forum with about 50 firms, plus JAC, pharma and logistics talks",
+    "take": "Foreign Minister Saidov met about 50 Chinese companies in Fuzhou. Interest covers renewables, autos, chemicals, metallurgy and agriculture. Separate talks covered JAC Motors localisation and EV production, antibiotic localisation with Baiyunshan, and logistics with Hebei land port. No amounts or signed agreements were reported. This is a pipeline indicator only.",
+    "also_ids": [
+     "70e4322e6110db01",
+     "78d43c25b1f56c3e",
+     "cfda5b09e8852291",
+     "c8391287ce27b893",
+     "9f2068bc9e027f61"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "8.3%",
+    "meaning": "Real GDP growth, January-September 2026"
+   },
+   {
+    "figure": "7%",
+    "meaning": "Annual inflation in November, up from 6.5% in October"
+   },
+   {
+    "figure": "$263m",
+    "meaning": "Private investment in the 200 MW Karauzek-2 wind plant"
+   },
+   {
+    "figure": "~$200m",
+    "meaning": "Implied value of 100% of Uztex Group (2.39trn soums)"
+   },
+   {
+    "figure": "7,943.47 soums",
+    "meaning": "Price per Uztex share, about 8x nominal"
+   },
+   {
+    "figure": "186m m³",
+    "meaning": "Annual gas saving expected from Karauzek-2"
+   },
+   {
+    "figure": "19,312 boepd",
+    "meaning": "Condor's record Uzbek output over two days"
+   },
+   {
+    "figure": "-16.4%",
+    "meaning": "National gas output change, January-September 2026"
+   }
+  ],
+  "watch": [
+   "Whether the CBU holds its tight stance as inflation sits at 7% against the 5% target, and what the IMF's fiscal-monetary coordination call changes in practice.",
+   "Identity of the Uztex buyer and whether Uchkurgan Textile completes its 100% acquisition.",
+   "Condor's three new wells due online by early January 2027, and compressor capacity due in Q2 2027.",
+   "Whether any Chinese or FAB talks (JAC, Baiyunshan, localisation fund) produce signed agreements with amounts.",
+   "How the winter gas shortage affects power supply and whether more renewable and storage capacity is accelerated."
+  ]
+ },
+ {
   "date": "2026-12-20",
   "label": "Sun 20 Dec 2026",
   "created": "2026-12-20T03:15:04Z",
