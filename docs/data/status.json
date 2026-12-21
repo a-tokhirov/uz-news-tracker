@@ -3,28 +3,28 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-21T14:56:33Z"
@@ -32,14 +32,14 @@
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-12T16:39:26Z"
@@ -47,32 +47,32 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 20,
    "error": null
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
-   "ok": false,
-   "last_ok": "2026-12-21T15:51:44Z",
+   "ok": true,
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 100,
-   "error": "unreadable feed: <unknown>:7:168: not well-formed (invalid token)",
+   "error": null,
    "last_error_at": "2026-12-21T16:50:27Z"
   },
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-21T16:50:27Z",
+   "last_ok": "2026-12-21T17:44:56Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-12T09:57:16Z"
   }
  },
- "last_run": "2026-12-21T16:50:27Z",
- "last_run_new": 7,
- "last_run_relevant": 3,
+ "last_run": "2026-12-21T17:44:56Z",
+ "last_run_new": 14,
+ "last_run_relevant": 10,
  "usage_last_run": {
-  "input_tokens": 19673,
-  "output_tokens": 2326
+  "input_tokens": 26270,
+  "output_tokens": 3690
  }
 }
