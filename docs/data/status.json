@@ -3,28 +3,28 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-22T20:46:54Z"
@@ -32,14 +32,14 @@
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-12T16:39:26Z"
@@ -47,29 +47,29 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-21T23:39:45Z"
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-22T22:42:11Z",
    "items": 100,
-   "error": null,
-   "last_error_at": "2026-12-22T09:24:11Z"
+   "error": "unreadable feed: <unknown>:7:168: not well-formed (invalid token)",
+   "last_error_at": "2026-12-22T23:39:53Z"
   },
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-22T22:42:11Z",
+   "last_ok": "2026-12-22T23:39:53Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-12T09:57:16Z"
   }
  },
- "last_run": "2026-12-22T22:42:11Z",
+ "last_run": "2026-12-22T23:39:53Z",
  "last_run_new": 0,
  "last_run_relevant": 2,
  "usage_last_run": {
