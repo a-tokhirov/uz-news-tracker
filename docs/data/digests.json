@@ -1,5 +1,136 @@
 [
  {
+  "date": "2026-12-22",
+  "label": "Tue 22 Dec 2026",
+  "created": "2026-12-22T03:26:43Z",
+  "sent": true,
+  "sent_at": "2026-12-22T03:26:43Z",
+  "count": 91,
+  "day_in_brief": "An ADB report prepared for its $300m financial sector reform loan dominates the day. It says Uzbek banks understate bad loans. Official NPLs reached 26.4trn soums (3.9% of loans) on 1 November, up about 46% since January. State banks hold about 69% of them. The report warns of possible state recapitalisation and points to the asset quality reviews and new classification rules due in early 2027. Those could reset NPL ratios and affect SQB and Asakabank privatisation valuations. The same report sets out a long-dated capital markets agenda: yuan dim sum bonds, sovereign sukuk, a Raiffeisen primary dealer role and a UZRSE Global platform for foreign shares. The 18 December precious metals decree creates a new regulator, a bar-level digital register, a 1% scrap tax and a TIFC exchange, and plans a windfall fund for gold export revenue. The 2027 tax rates stay unchanged and the Senate considers the 2027 budget today. Gas and power strain persists, and Uzbekneftegaz received a 363bn soum interest-free state loan. For investors, bank recapitalisation risk is the main item to price. The new gold market structure, the DFC co-investment vehicle and the Turkish industrial zone are the main deal-flow items.",
+  "top_stories": [
+   {
+    "id": "c64b011d623c9804",
+    "headline": "ADB: Uzbek banks understate NPLs; recapitalisation risk for state banks",
+    "take": "An ADB report for its $300m financial sector reform loan says weak reporting and CBU monitoring understate bad loans. Official NPLs were 26.4trn soums (3.9% of loans) on 1 November, up about 46% since January. State banks hold about 69%. Asset quality reviews of state banks are due by Q1 2027 and new classification rules take effect 1 January 2027. Both could push reported ratios up and add recapitalisation costs. That matters for SQB and Asakabank privatisation valuations.",
+    "also_ids": [
+     "6885c617a30dba26"
+    ]
+   },
+   {
+    "id": "d3269c49c13cb697",
+    "headline": "US DFC and Uzbekistan set up joint investment holding USIP Equity Holdco",
+    "take": "DFC's board approved up to $100m of equity on 11 December for a holding owned 40% by DFC and 60% by the Reconstruction and Development Fund. It is the first such vehicle in Central Asia. It will take minority stakes in joint ventures in energy, infrastructure, critical minerals, logistics and high-tech manufacturing. DFC also plans up to $2bn of credit financing for USIP projects. No individual projects are approved yet, so the deal pipeline is still to be defined."
+   },
+   {
+    "id": "e7add0267146cdf0",
+    "headline": "Decree creates precious metals regulator, council and bar-level digital register",
+    "take": "Decree PF-272 of 18 December creates a Precious Metals and Gemstones Market Supervision Agency and a National Council. Non-bank dealers will need licences. A unified digital register with an ID for each refined bar is due by 1 July 2027. Individuals pay 1% tax on scrap sales to refiners. A market operator will be chosen by tender under a 15-year investment agreement. A TIFC bullion exchange is planned, and VAT exemption for investment gold is to be drafted by 15 March 2027. This changes compliance and creates new deal slots.",
+    "also_ids": [
+     "ea1d986a68d2efc5",
+     "848d987a2dbc684f",
+     "96f8121c1f2bcacf",
+     "059494c538e22662",
+     "fb466697eb00847a",
+     "41ce25007b981bc1",
+     "f350f03d1fde3965",
+     "addf57e8f25112b6",
+     "dd67e3cec94947d4",
+     "9f464b2ea2030fb9",
+     "0b36f1ba4d1f8367"
+    ]
+   },
+   {
+    "id": "ecc641b639356805",
+    "headline": "Roadmap tasks fund to save gold export windfalls; proposal due April 2027",
+    "take": "The Ministry of Economy and Finance and the Reconstruction and Development Fund must design a mechanism to save precious metal export revenue above a benchmark price. The proposal is due in April 2027, and the benchmark and share are not set. Gold exports were $2.8bn in the first 10 months of 2026, against $9.9bn a year earlier. The rule could smooth budget revenue from gold and copper, though near-term effect is limited.",
+    "also_ids": [
+     "d06474f98c38068e"
+    ]
+   },
+   {
+    "id": "91c3f75b768f82bd",
+    "headline": "ADB reform plan: yuan dim sum bonds, sovereign sukuk, UZRSE Global",
+    "take": "The ADB programme envisages a pilot yuan dim sum bond in 2028-2030 and a sovereign sukuk framework, targeting 1trn soums (about $85m) by December 2031. Raiffeisen Bank International would become a primary dealer by 2028. The Tashkent exchange also plans UZRSE Global for trading foreign shares and T-bills, then an LLC stake platform in 2028-2030. Corporate bonds are only 0.21% of GDP and free float is 1.4% of listed capitalisation, so these are long-dated pipeline signals.",
+    "also_ids": [
+     "f5075d2e4336cec5",
+     "1585fdd9d80b2dec",
+     "f2811a08a2abf262",
+     "0f045b6a00b1e3c4",
+     "2396d24b63c9968c",
+     "c4f0c6d7950afaee"
+    ]
+   },
+   {
+    "id": "bbc6a32183989324",
+    "headline": "2027 tax rates unchanged; Senate takes up 2027 budget today",
+    "take": "Main 2027 rates stay at 12% VAT and personal income tax, 15% profit tax and 4% turnover tax. The threshold for moving to the general tax regime rises from 1bn soums to 12 BRV. Traders, caterers and service providers may opt for a 6% VAT regime until 1 January 2030. The Senate's 22 December plenary covers the 2027 budget law and 2026 budget amendments. Stable rates reduce planning uncertainty.",
+    "also_ids": [
+     "79a9bd1d2f32e9f7"
+    ]
+   },
+   {
+    "id": "b5dd54a382d329be",
+    "headline": "Regional power squeeze: Tashkent TPP burns fuel oil, school holidays extended",
+    "take": "Kyrgyz President Japarov said Uzbekistan, Kazakhstan and Kyrgyzstan face electricity deficits. Tashkent TPP unit 9 switched to fuel oil on 16 December on reduced gas supply, and gas exports were suspended in November and December. The energy agency also plans to tie tariffs to outage records, with tariff powers moving to it in 2028. Uzbekneftegaz received a 363bn soum interest-free budget loan amid fuel strain. The squeeze supports the case for new generation and grid investment.",
+    "also_ids": [
+     "5d906719f727afd0",
+     "3913047620d16750",
+     "f2630da326f86f13",
+     "f586d7bd5fee3006"
+    ]
+   },
+   {
+    "id": "8f19d6354d12c8f2",
+    "headline": "Uzbek-Turkish industrial zone in Fergana targets $350m FDI",
+    "take": "A presidential decree creates the Uzbekistan-Turkey industrial zone on 25.6 hectares in Kuvasay district. Heyal Holding and Nov Yonetim have committed to $350m of FDI by end-2028 and 2,000 jobs. Turan Turk Fergana will manage the zone. The deal is at commitment stage, so disbursement against the 2028 deadline is the thing to track.",
+    "also_ids": [
+     "ac9bbac77bf2a6af"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "26.4trn soums",
+    "meaning": "Official NPLs at 1 Nov 2026, 3.9% of loans, up ~46% YTD"
+   },
+   {
+    "figure": "$300m",
+    "meaning": "ADB financial sector reform loan approved 4 December"
+   },
+   {
+    "figure": "$100m / $2bn",
+    "meaning": "DFC equity for USIP Holdco / planned DFC credit financing"
+   },
+   {
+    "figure": "87trn soums",
+    "meaning": "Net profit of 20 strategic SOEs, Jan-Oct, 27% above plan"
+   },
+   {
+    "figure": "$350m",
+    "meaning": "Turkish FDI target for Fergana industrial zone by end-2028"
+   },
+   {
+    "figure": "$2.8bn vs $9.9bn",
+    "meaning": "Gold exports, first 10 months of 2026 vs a year earlier"
+   },
+   {
+    "figure": "363bn soums",
+    "meaning": "Interest-free budget loan to Uzbekneftegaz (~$29.7m)"
+   },
+   {
+    "figure": "18.11%",
+    "meaning": "Share of $385m Bukhara water loan disbursed in nearly six years"
+   }
+  ],
+  "watch": [
+   "Senate vote on the 2027 state budget law and 2026 budget amendments today (22 December).",
+   "CBU asset quality review of state banks (by Q1 2027) and new NPL classification rules from 1 January 2027.",
+   "Drafts due 15 March 2027 on VAT-exempt investment gold and TIFC precious metals exchange rules, and the market operator tender.",
+   "Gas and power supply through winter: further fuel oil switching, consumption limits or Uzbekneftegaz support.",
+   "First project approvals at USIP Equity Holdco and the April 2027 windfall-savings proposal."
+  ]
+ },
+ {
   "date": "2026-12-21",
   "label": "Mon 21 Dec 2026",
   "created": "2026-12-21T03:28:02Z",
