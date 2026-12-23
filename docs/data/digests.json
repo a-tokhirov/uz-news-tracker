@@ -1,5 +1,132 @@
 [
  {
+  "date": "2026-12-23",
+  "label": "Wed 23 Dec 2026",
+  "created": "2026-12-23T03:24:38Z",
+  "sent": true,
+  "sent_at": "2026-12-23T03:24:38Z",
+  "count": 103,
+  "day_in_brief": "The Senate passed the 2027 budget and tax package on 22 December, which set the fiscal frame for next year. The budget assumes 7% GDP growth, 6% inflation and a deficit within 3% of GDP. Reported spending figures conflict. Three outlets give spending of UZS 378.9trn against revenue of UZS 416trn, which is a paper surplus. Spot.uz gives about UZS 465trn, which fits the deficit target. Check the final law text. Gold is priced at $3,050/oz, well below spot, which cuts fiscal exposure to bullion. Tax rates are unchanged, but property, land and excise rates rise. The self-employed social tax becomes mandatory, and marketplaces become tax agents. A uranium rent-tax cut aims to draw investment away from Kazakhstan, though the Accounts Chamber says the revenue cost was not forecast. The state is also supporting Uzbekneftegaz liquidity with a UZS 363bn interest-free loan. Banks face new liability for cyberfraud losses. For investors: the budget looks conservative, but the unquantified tax concessions and quasi-fiscal support to SOEs are the risks to watch.",
+  "top_stories": [
+   {
+    "id": "4b6255aa2bdbc802",
+    "headline": "Senate approves 2027 budget: 7% growth, deficit within 3% of GDP, gold priced at $3,050/oz",
+    "also_ids": [
+     "316aa3472a7a7d3c",
+     "9ed3ff60b1aa2f1a",
+     "666747e57c24f598",
+     "ffbc8331230e1bd4",
+     "9cf52f64cea0ebea"
+    ],
+    "take": "The Senate approved the 2027 budget on 22 December. It assumes 7% growth, GDP of $232bn, 6% inflation and FDI of $65bn. Revenue is UZS 416trn. Spending is reported as UZS 378.9trn by most outlets but about UZS 465trn by Spot.uz, so the deficit-within-3% line cannot be reconciled with the lower figure. Social spending rises 15% to UZS 253.2trn. Gold revenue is priced at $3,050/oz and falls 39% to UZS 85trn, so spot gold above that level is a windfall. A 2026 amendment adds UZS 1.7trn for energy stabilisation."
+   },
+   {
+    "id": "8b621390e11a56bf",
+    "headline": "2027 tax package: main rates held, VAT threshold raised, self-employed social tax mandatory",
+    "also_ids": [
+     "77e2e0dd4faa58c6",
+     "d3300ab95440892d",
+     "f33dff05e310c1e2",
+     "227955a3c8b4bc7b",
+     "08427cd19f7b013e",
+     "ec8495f8335d657b"
+    ],
+    "take": "VAT (12%), profit tax (15%), PIT (12%) and turnover tax (4%) are unchanged. Property, land and fixed-rate excise rise 6%. The VAT and profit-tax threshold rises from UZS 1bn to 12,000 BRV (UZS 5.28bn). Small firms get a 6% simplified VAT option, and tour services for foreign tourists are zero-rated. Social tax becomes mandatory for the self-employed at a minimum of UZS 440,000 a year. Marketplaces and aggregators must withhold turnover tax. Recipients of presidential customs exemptions will pay a 1% duty. The Accounts Chamber says several measures were not in the Fiscal Strategy."
+   },
+   {
+    "id": "67fbca2915e4a45e",
+    "headline": "Uranium rent tax cut to 5% for 12 quarters to compete with Kazakhstan",
+    "also_ids": [
+     "47204bb14b103e32"
+    ],
+    "take": "Amendments cut the uranium rent tax to 5% for 12 quarters, then 10%, retroactive to 1 January 2026. The 25% minimum stays for state-dominated firms. Developers say the burden falls from 26.5% to 21.5% against Kazakhstan's 22.1%, lifting IRR from 17.3% to 20.8%. This favours private and foreign miners such as Itochu and JOGMEC. The Accounts Chamber says the cut was not in the Fiscal Strategy and that rent-tax liabilities on 43 projects were not forecast."
+   },
+   {
+    "id": "fbb3861504083930",
+    "headline": "Senate passes cybersecurity law making banks and payment firms liable for fraud losses",
+    "also_ids": [
+     "5a976e075c6ad5d0",
+     "605de8fa5dc6561c",
+     "c72aa748733e3afa"
+    ],
+    "take": "The law amends three codes and three laws. Customers will be compensated when banks or payment organisations fail to meet cybersecurity requirements. It adds liability for passing on accounts, cards or crypto wallets. It also sets procedures for suspending accounts, e-wallets and crypto assets in criminal cases. Card fraud losses were UZS 33.1bn in November and UZS 278.3bn in January–October. Banks and fintechs such as Uzum face higher compliance and fraud-prevention costs and a new loss-allocation risk."
+   },
+   {
+    "id": "bee80c0ba158dd30",
+    "headline": "Uzbekneftegaz gets UZS 363bn interest-free budget loan",
+    "take": "The Finance Ministry and Uzbekneftegaz signed the loan on 16 December. Purpose and repayment terms were not disclosed. At mid-2026 the company held UZS 6.9trn in cash against UZS 8.6trn in short-term debt, a gap of about UZS 1.7trn. The loan shows continuing state liquidity support for a key watchlist SOE. It also adds to energy-sector fiscal costs, alongside the UZS 1.7trn energy stabilisation in the 2026 budget amendment. Investors cannot yet judge the contingent exposure."
+   },
+   {
+    "id": "7a658046f4a1feb0",
+    "headline": "Uzagrosugurta 99.46% stake sold at UZS 197.7bn on Nego Board",
+    "take": "On 16 December a bidder represented by Mulk Sarmoya Brokerlik uyi offered UZS 197.7bn for 99.46% of the state insurer. That is only about 0.1% above the UZS 197.5bn starting price, and two bidders took part. A purchase agreement is still to be signed, and a reserve bidder exists. The thin premium points to limited price discovery for state insurance assets. The same brokerage's role on both sides may draw scrutiny of the process."
+   },
+   {
+    "id": "90455dcfe1956a34",
+    "headline": "2026 trade: CIS turnover up 15.8% to $27.4bn; Mirziyoyev pushes paperless EAEU trade",
+    "also_ids": [
+     "613fb74ce0b3a11c",
+     "4eff173b909a7a69",
+     "d43d2fb5734d421e",
+     "74fb93fe0eeb9dc2",
+     "a165d99dac64fd4f",
+     "2607f005ba33154f"
+    ],
+    "take": "Trade with the CIS reached $27.4bn in 2026: exports of $11.1bn (+19.4%) and imports of $16.3bn. Russia is 48% of the total. Trade with the EAEU was $20.2bn, with a $6.4bn deficit. At the EAEU summit on 22 December, Mirziyoyev, attending as an observer, proposed phased paperless trade, a pilot e-document exchange, one-stop customs corridors and a 2030 action plan. These are proposals with no funding or deadlines. The data show growing dependence on Russia and Kazakhstan."
+   },
+   {
+    "id": "80119cab002540d4",
+    "headline": "Power tariffs to factor in outage frequency; tariff-setting moves to energy agency in 2028",
+    "take": "The energy regulator's head, Umid Mamadaminov, said tariffs will reflect the frequency and duration of outages, tying prices to distribution companies' performance. Tariff-setting moves from the Interdepartmental Tariff Commission to the agency in 2028. Tariffs rose for a third year on 1 June 2026. Weak-reliability distributors could face lower allowed returns. Grid investors and privatisation bidders should price in performance-linked revenue."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "UZS 416trn",
+    "meaning": "2027 state budget revenue; deficit target within 3% of GDP"
+   },
+   {
+    "figure": "UZS 378.9trn",
+    "meaning": "2027 spending per most outlets; Spot.uz reports about UZS 465trn"
+   },
+   {
+    "figure": "$3,050/oz",
+    "meaning": "Gold price assumed in 2027 budget, versus spot about $3,600"
+   },
+   {
+    "figure": "UZS 197.7bn",
+    "meaning": "Winning bid for 99.46% of Uzagrosugurta"
+   },
+   {
+    "figure": "UZS 363bn",
+    "meaning": "Interest-free budget loan to Uzbekneftegaz"
+   },
+   {
+    "figure": "5% for 12 quarters",
+    "meaning": "New uranium rent tax rate; IRR rises from 17.3% to 20.8%"
+   },
+   {
+    "figure": "$27.4bn",
+    "meaning": "2026 trade with CIS, up 15.8%"
+   },
+   {
+    "figure": "UZS 5.28bn",
+    "meaning": "New VAT and profit-tax threshold (12,000 BRV), up from UZS 1bn"
+   },
+   {
+    "figure": "80.5m",
+    "meaning": "Bank cards in circulation on 1 December, up 13.7m year on year"
+   }
+  ],
+  "watch": [
+   "Whether the signed 2027 budget law clarifies spending (UZS 378.9trn vs about UZS 465trn) and the deficit.",
+   "Whether the Uzagrosugurta purchase agreement is signed or the reserve bidder steps in.",
+   "Terms and purpose of the Uzbekneftegaz loan, and any further SOE liquidity support.",
+   "Central bank implementing rules for the cyberfraud compensation law and bank cost estimates.",
+   "Whether the uranium rent-tax cut brings new foreign project announcements and how the Accounts Chamber's revenue concerns are handled."
+  ]
+ },
+ {
   "date": "2026-12-22",
   "label": "Tue 22 Dec 2026",
   "created": "2026-12-22T03:26:43Z",
