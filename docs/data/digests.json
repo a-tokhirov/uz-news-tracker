@@ -1,5 +1,130 @@
 [
  {
+  "date": "2026-12-24",
+  "label": "Thu 24 Dec 2026",
+  "created": "2026-12-24T03:27:54Z",
+  "sent": true,
+  "sent_at": "2026-12-24T03:27:54Z",
+  "count": 93,
+  "day_in_brief": "Parliament finished the 2027 budget, and it shows a bigger borrowing need. The state deficit is UZS 48.9trn, about 1.7% of GDP. The general fiscal deficit is UZS 83.4trn, or 2.98% of GDP, just under the 3% cap and up 52.5% on 2026. The external borrowing limit for investment projects rises 60% to $4bn, with about $2bn of concessional IFI money expected. That is consistent with the $6.5bn of IFI approvals in 2025. The Senate also heard a warning that debt service could reach 23.6% of revenue by 2029. The finance ministry replied that interest costs are only 4.7% of revenue and that gold revenue is budgeted at a conservative $3,050/oz. Gold itself is weakening. Domestic bars hit a 15-month low, and spot is near $3,600. A presidential decree opens a 15-year tender for a precious metals market operator, with a $200m escrow. Uzbekneftegaz's chairman was dismissed over winter preparations, after gas output fell 9.5% and fuel shortages appeared. For investors, the pipeline is large in infrastructure, IFI lending and gold. Execution and energy-supply risk are the main concerns.",
+  "top_stories": [
+   {
+    "id": "94a542814a40e44c",
+    "headline": "Parliament passes 2027 budget; general deficit near 3% of GDP cap",
+    "take": "The Senate approved the 2027 budget on 22 December. Revenue is UZS 416trn, spending UZS 464.9trn and the state deficit UZS 48.9trn (about 1.7% of GDP). The general fiscal deficit is UZS 83.4trn (2.98% of GDP), up 52.5% from 2026's UZS 54.7trn. Nominal GDP was revised up 13.7% to UZS 2,801.6trn, which lowers the ratio. Gold revenue is budgeted at $3,050/oz against spot near $3,650, so there is upside if prices hold. Headroom under the 3% cap is thin.",
+    "also_ids": [
+     "f62e58aac1cc7874",
+     "3005189c0f7ffd6b"
+    ]
+   },
+   {
+    "id": "496cb8759baf97d7",
+    "headline": "External borrowing limit for investment projects raised 60% to $4bn",
+    "take": "The 2027 budget lifts the external borrowing limit for investment projects from $2.5bn to $4bn. A combined UZS 85trn limit covers budget-support borrowing, with at least 45% (UZS 38trn) in soums. About $2bn of concessional IFI funds is expected. Priorities are toll roads, metro and energy modernisation. This points to more sovereign and IFI-backed infrastructure work for contractors and lenders, and to more soum government bond supply. No project list has been disclosed.",
+    "also_ids": [
+     "4fe1508fa6513ce2"
+    ]
+   },
+   {
+    "id": "ba46a99193b49966",
+    "headline": "15-year tender for precious metals market operator, $200m escrow required",
+    "take": "A decree of 18 December launches an open tender for an investor-operator of the precious metals market, on a 15-year investment agreement. NMMC and Almalyk will supply the gold. Within 90 days of signing, the winner must post at least $200m in escrow or a bank guarantee rated BBB+/Baa1 or better. Tender rules are due within two months. This is a large entry bar, but it opens a pipeline in gold refining, trading and jewellery.",
+    "also_ids": [
+     "b1b5a258a2794d97"
+    ]
+   },
+   {
+    "id": "3f503c9a02c189c5",
+    "headline": "Senate debate: debt service could hit 23.6% of revenue by 2029",
+    "take": "Senator Ermatov cited Accounts Chamber projections that debt payments rise from UZS 72.4trn (17.2% of revenue) in 2027 to UZS 132.4trn (23.6%) in 2029. The finance ministry said interest is 4.7% of revenue, against 12% for Kazakhstan and 18% for Turkey. It also noted total debt payments of 15% in Q3 2026 and cited S&P's November upgrade to BB+. Debt was $48.86bn, 23.6% of GDP, on 1 October. The sovereign story holds up, but the repayment path will be watched.",
+    "also_ids": [
+     "40df47df86b66eac"
+    ]
+   },
+   {
+    "id": "e68b962e760a6d41",
+    "headline": "Uzbekneftegaz chairman Sanginov dismissed; Agzamov acting head",
+    "take": "Sanginov was removed on 23 December after about a year, over poor autumn-winter preparation. Nodir Agzamov, a deputy presidential energy adviser, is acting chairman. Gas output is expected at 22.8bn cubic metres in 2026, down 9.5% on 2025 and 10.2% below the 25.4bn target. The energy adviser was also dismissed a week earlier. Separately, the company received a UZS 363bn (about $30m) interest-free budget loan. Execution risk is rising for gas supply and partnerships.",
+    "also_ids": [
+     "6c22c73eec1a9e92",
+     "6ec2a16b26fd9cd7",
+     "6ec8c4",
+     "a777251327d28ea9",
+     "6ec38d87a2b32cb5",
+     "172c8458a3ed7043",
+     "6c175de662442c33",
+     "98732c5af1604610",
+     "35ab1486c2cee902"
+    ]
+   },
+   {
+    "id": "94c0b747369f1733",
+    "headline": "FX supply up 23% to $56.2bn in Jan–Nov; demand $64.9bn",
+    "take": "CBU data show FX demand rose 20.6% to $64.9bn and supply rose 23% to $56.2bn in January–November 2026. That leaves a gap of about $8.7bn. The soum traded between 11,765 and 12,320 per dollar, with average volatility of 0.25%. The continuous auction now accounts for 53% of exchange trading. The market is deeper and increasingly bank-driven, but it remains net short of dollars.",
+    "also_ids": [
+     "1f30ffd0f44a1868"
+    ]
+   },
+   {
+    "id": "d4f7e2059da25ae1",
+    "headline": "Energy Ministry sees power demand at 348.5bn kWh by 2050",
+    "take": "Demand is forecast to rise 3.8 times from 91.6bn kWh in 2026, reaching 118.3bn kWh in 2030 and 148bn kWh in 2035. Installed capacity should grow from about 28.6GW to 70.6GW by 2050, with roughly 42GW to be added in 2026-2050. By 2030 the plan includes 16 large substations and about 5,000 km of power lines. This supports a long PPP and IFI pipeline in generation, storage and grids. The draft strategy is not yet published.",
+    "also_ids": [
+     "ebf7323cc11d731f"
+    ]
+   },
+   {
+    "id": "e7401b694878641c",
+    "headline": "Uzum Bank cleared to issue FX bonds domestically via sandbox",
+    "take": "The National Agency for Prospective Projects registered Uzum Bank in the capital markets sandbox, allowing it to sell foreign-currency bonds at home. Outstanding bonds are capped at $50m per issuer. No timetable or terms have been announced. Uzum's assets were UZS 4.31trn on 1 November. Sister company UB Assets Holding's $50m domestic bond at an 8.5% coupon is a pricing benchmark.",
+    "also_ids": [
+     "d3d8597c53351b66"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "UZS 83.4trn",
+    "meaning": "2027 general fiscal deficit, 2.98% of GDP, up 52.5%"
+   },
+   {
+    "figure": "$4bn",
+    "meaning": "2027 external borrowing limit for investment projects, up from $2.5bn"
+   },
+   {
+    "figure": "$6.5bn",
+    "meaning": "IFI approvals for Uzbekistan in 2025, highest in Eurasia"
+   },
+   {
+    "figure": "23.6%",
+    "meaning": "Projected debt service share of budget revenue in 2029"
+   },
+   {
+    "figure": "$200m",
+    "meaning": "Escrow or guarantee required of precious metals market operator"
+   },
+   {
+    "figure": "22.8bn m³",
+    "meaning": "Expected 2026 gas output, down 9.5% on 2025"
+   },
+   {
+    "figure": "$56.2bn vs $64.9bn",
+    "meaning": "FX supply and demand, Jan–Nov 2026"
+   },
+   {
+    "figure": "348.5bn kWh",
+    "meaning": "Forecast electricity demand in 2050, 3.8x the 2026 level"
+   }
+  ],
+  "watch": [
+   "President Mirziyoyev's address to parliament on 25 December may set 2027 economic and legislative priorities.",
+   "A permanent Uzbekneftegaz chairman and a gas supply recovery plan are still to come.",
+   "The tender rules for the precious metals market operator are due within two months.",
+   "The list of projects behind the $4bn external borrowing limit and the soum bond issuance calendar have not been published.",
+   "Whether gold stays near $3,600 against the $3,050 budget assumption affects 2027 revenue."
+  ]
+ },
+ {
   "date": "2026-12-23",
   "label": "Wed 23 Dec 2026",
   "created": "2026-12-23T03:24:38Z",
