@@ -1,5 +1,130 @@
 [
  {
+  "date": "2026-12-25",
+  "label": "Fri 25 Dec 2026",
+  "created": "2026-12-25T03:26:49Z",
+  "sent": true,
+  "sent_at": "2026-12-25T03:26:49Z",
+  "count": 90,
+  "day_in_brief": "Energy stress and the gold price dominate the day. The president moved quickly on energy governance. Uzbekneftegaz chairman Sanginov was fired over winter preparation, and Energy Minister Khodjaev became deputy PM for fuel and energy. The Finance Ministry now faces personal liability for funding delays, and strategic energy-security projects are exempt from the ban on direct investor talks. The cause is physical: gas output fell 16% in January–October, imports rose about 21% and gasoline imports quadrupled in December. Regulators are capping exchange fuel prices, which squeezes Uzbekneftegaz margins. The gold side is the macro risk. Reserves fell to $58.7bn from $77.1bn in March, and the 2027 budget assumes $3,050/oz against a 2026 average of $4,373. NMMC and Almalyk revenue is budgeted down 39%. Even so, NMMC broke ground on a $729.7m low-grade ore plant financed by foreign bank loans. Sovereign borrowing plans point to a unified limit with at least UZS 38trn in sum debt. For investors, the opportunities are lender syndication, energy-security projects and sum bonds. The risks are fuel-sector regulation and gold-linked FX and budget pressure.",
+  "top_stories": [
+   {
+    "id": "48bd0c2fb5c499e0",
+    "headline": "NMMC starts $729.7m eighth hydrometallurgical plant at Muruntau",
+    "take": "NMMC broke ground on 23 December on Hydrometallurgical Plant No. 8, which will process low-grade Muruntau ore. It costs $729.7m and is funded by foreign bank loans and company equity. Phase one handles 20m tonnes of ore a year and rises to 30m tonnes by 2030. It is large watchlist-company capex and a likely lender-syndication and equipment-supplier opportunity. Commissioning timing and the lenders were not disclosed.",
+    "also_ids": [
+     "b27a6655f4df7405",
+     "fb9849d5fc4ccd79",
+     "922c0e269b82d134"
+    ]
+   },
+   {
+    "id": "19c1214148073291",
+    "headline": "Gold slump hits reserves, exports and 2027 budget revenue",
+    "take": "Gold is down about 33% from its early-2026 peak. Reserves fell to $58.7bn on 1 December from $77.1bn in March, and about 90% of them ($52.7bn) are gold. Budget revenue is projected UZS 26trn lower, at UZS 416trn, in 2027. NMMC's H1 net profit rose 57.2% to $2.38bn on prices while output fell 1.8%. Gold is the main FX source, so further declines would pressure the sum and the external position.",
+    "also_ids": []
+   },
+   {
+    "id": "6ccd4f3a8429c999",
+    "headline": "2027 budget prices gold at $3,050/oz; NMMC and Almalyk revenue cut 39%",
+    "take": "Minister Kuchkarov told the Senate that the budget uses $3,050/oz under a three-year presidential rule, against an expected 2026 average of $4,373. Planned 2027 receipts from NMMC and Almalyk are UZS 85trn, down UZS 54trn (39%), even though gold output rises 6.2%. The conservative assumption protects the budget from price swings. Spot was about $3,600–3,650 at the time, so upside accrues outside the plan.",
+    "also_ids": [
+     "a523086ca5b0eb6f"
+    ]
+   },
+   {
+    "id": "6f17cfb5f55228be",
+    "headline": "Uzbekneftegaz chief fired; Khodjaev made deputy PM for energy with wider powers",
+    "take": "Sanginov was dismissed over winter unpreparedness, and Nodir Agzamov is acting chairman. Decree UP-277 makes Energy Minister Khodjaev deputy PM. It puts Finance, Investment and Mining deputy ministers under him and warns the Finance Ministry of personal liability for financing delays. It also exempts strategic energy-security projects from the direct-negotiation ban and adds a State Security Service deputy minister for energy security. Gas output fell 16% to 29.9bn m³ in January–October, and imports rose about 21% to 9.9bn m³ ($1.63bn). Expect faster funding decisions, tighter state control over procurement and contracts, and a permanent Uzbekneftegaz appointment to watch.",
+    "also_ids": [
+     "ab5d591e92cf24c5",
+     "6e3f31be72efa364",
+     "cd70ed71a1686eb7",
+     "fb5a3ff3beb07129",
+     "38abb2c197a68ef8",
+     "6b192d8d5edb0214",
+     "57a74870897f6e68",
+     "67053604b9f84d06",
+     "eea48e291519bf56",
+     "16026f838c8febc7"
+    ]
+   },
+   {
+    "id": "96795e0778385ac2",
+    "headline": "2027 plan: at least UZS 38trn in sum borrowing under a unified UZS 85trn limit",
+    "take": "Uzbekistan plans at least UZS 38trn of sum-denominated state debt in 2027, 45% of a proposed unified UZS 85trn borrowing limit. The Finance Ministry wants one cap rather than separate domestic and external limits. The Court of Audit warned this could sharply raise external debt. Three-year sum bonds yield about 12%, and foreign investors hold 20% of sum government bonds via local banks. A flexible limit affects the yield curve and FX risk.",
+    "also_ids": []
+   },
+   {
+    "id": "dc34b5b3cb6c5826",
+    "headline": "Fuel crunch: gasoline imports up over fourfold in December; price caps imposed",
+    "take": "Uzbekistan imported 40,000 tonnes of gasoline in 1–22 December, more than four times November, and plans to raise imports 2–3 times. Refinery output nearly doubled to 6,916 t/day. The Competition Committee capped the AI-92 exchange spread at 5%, following its 11 December action against Uzbekneftegaz over suspected price manipulation. Kazakh gasoline exports to Uzbekistan halved in January–October, and Kazakhstan describes 402 wagons en route as planned transit, not extra supply. Turkmenistan offered extra energy, with no volumes or terms. Import costs rise and Uzbekneftegaz margins and regulatory risk worsen.",
+    "also_ids": [
+     "bcae42187ef958dc",
+     "c2d8708d0d416a80",
+     "bb471d57c4b792cf",
+     "635f2b7c92a5e040",
+     "87db56588c8bc37d",
+     "e7ec8c89eed59091",
+     "111e487002edaacb"
+    ]
+   },
+   {
+    "id": "83df15f47765d373",
+    "headline": "ITFC extended $435m of Shariah trade finance to Uzbek banks in Jan–Nov",
+    "take": "The IsDB member ITFC provided $435m to Uzbek partner banks in January–November 2026. It has approved about $2bn since 2018, with about $1.3bn going to 14 local banks. Banks with Islamic licences will move to Direct Murabaha Financing. Open Bank received an Islamic licence in October and four more banks in November. This widens the funding channel for trade and SME lending, though the piece is largely promotional.",
+    "also_ids": []
+   },
+   {
+    "id": "c6c932442ea615ea",
+    "headline": "Kashkadarya targets $5bn FDI in 2027 on a $20bn project portfolio",
+    "take": "Mirziyoyev set a 9% regional growth target for 2027 (8.2% expected in 2026), exports above $1bn and $5bn of foreign investment. The portfolio includes a data centre in Nishan, an IT park in Karshi and an agro-drone plant. Investment forums are planned for January–February. Separately, Saida Mirziyoyeva discussed $20bn of new projects with Saudi Crown Prince Mohammed bin Salman, on top of $20bn of current ones. These are targets, not committed capital, and no specific deals were named.",
+    "also_ids": [
+     "8689350e1b9a0c1c",
+     "5f52f2957673bec7",
+     "3b5cc0dca418edc5"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$729.7m",
+    "meaning": "Cost of NMMC's new low-grade ore hydrometallurgical plant GMZ-8"
+   },
+   {
+    "figure": "$58.7bn",
+    "meaning": "International reserves on 1 Dec, down from $77.1bn in March"
+   },
+   {
+    "figure": "$3,050/oz",
+    "meaning": "Gold price assumed in 2027 budget, versus 2026 average of $4,373"
+   },
+   {
+    "figure": "UZS 85trn",
+    "meaning": "2027 planned revenue from NMMC and Almalyk, down 39%"
+   },
+   {
+    "figure": "UZS 38trn",
+    "meaning": "Minimum 2027 sum borrowing, 45% of proposed UZS 85trn limit"
+   },
+   {
+    "figure": "-16%",
+    "meaning": "Gas output fall to 29.9bn m³ in January–October 2026"
+   },
+   {
+    "figure": "40,000 t",
+    "meaning": "Gasoline imported 1–22 December, over four times November"
+   },
+   {
+    "figure": "$435m",
+    "meaning": "ITFC Shariah trade finance to Uzbek banks, January–November 2026"
+   }
+  ],
+  "watch": [
+   "Whether a permanent Uzbekneftegaz chairman is named, and what the Cabinet defines as strategic energy-security projects exempt from the direct-negotiation ban."
+  ]
+ },
+ {
   "date": "2026-12-24",
   "label": "Thu 24 Dec 2026",
   "created": "2026-12-24T03:27:54Z",
