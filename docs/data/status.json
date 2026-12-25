@@ -3,43 +3,43 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-25T10:23:24Z",
    "items": 20,
-   "error": null,
-   "last_error_at": "2026-12-25T02:54:12Z"
+   "error": "HTTPSConnectionPool(host='www.uzdaily.uz', port=443): Max retries exceeded with url: /en/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uzdaily.uz', port=443) at 0x7f48352c14f0>, 'Conne",
+   "last_error_at": "2026-12-25T11:17:25Z"
   },
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-12T16:39:26Z"
@@ -47,7 +47,7 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-21T23:39:45Z"
@@ -55,7 +55,7 @@
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 100,
    "error": null,
    "last_error_at": "2026-12-25T01:00:44Z"
@@ -63,17 +63,17 @@
   "cbu": {
    "name": "Central Bank of Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-25T10:23:24Z",
+   "last_ok": "2026-12-25T11:17:25Z",
    "items": 10,
    "error": null,
    "last_error_at": "2026-12-12T09:57:16Z"
   }
  },
- "last_run": "2026-12-25T10:23:24Z",
- "last_run_new": 21,
- "last_run_relevant": 16,
+ "last_run": "2026-12-25T11:17:25Z",
+ "last_run_new": 17,
+ "last_run_relevant": 11,
  "usage_last_run": {
-  "input_tokens": 130703,
-  "output_tokens": 9771
+  "input_tokens": 71349,
+  "output_tokens": 5511
  }
 }
