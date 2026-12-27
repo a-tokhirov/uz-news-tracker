@@ -1,5 +1,111 @@
 [
  {
+  "date": "2026-12-27",
+  "label": "Sun 27 Dec 2026",
+  "created": "2026-12-27T03:26:16Z",
+  "sent": true,
+  "sent_at": "2026-12-27T03:26:16Z",
+  "count": 47,
+  "day_in_brief": "President Mirziyoyev's 25 December address to parliament set the agenda. It named a 2027 pipeline of bank IPOs and privatisations: IPOs for Ozsanoatqurilishbank, Agrobank and National Bank, and sales of Asakabank, Turonbank and Aloqabank. It also set a BBB- sovereign rating goal and a $1bn-capital Development Bank. GDP is expected to pass $206bn this year, and the Ministry of Economy and Finance forecasts 8.1% growth. The IMF and EBRD expect 6.7% and 7.5% for 2027. The fiscal picture is less comfortable. Senators put debt service at 17.2% of 2027 budget revenue, rising to 23.6% by 2029, which cuts against the rating ambition. Energy had a large share of the announcements: six waste-to-energy plants worth $3bn, a $2bn 2 GW coal plant near Angren, and an Omsk–Bukhara oil pipeline proposal with no cost or timetable. Fuel import dependence is growing, with gasoline imports being lined up from four countries. Banks and telecoms face joint liability for data breaches. For investors, the bank privatisation timetable and the energy PPP pipeline are the main items, and debt-service costs are the main risk.",
+  "top_stories": [
+   {
+    "id": "63bdeab616dec1d0",
+    "headline": "Mirziyoyev sets 2027 bank IPO and privatisation list, BBB- rating goal, $1bn Development Bank",
+    "take": "In his annual address the president announced IPOs for Ozsanoatqurilishbank, Agrobank and National Bank, and privatisation of Asakabank, Turonbank and Aloqabank by 2027. He also announced a Development Bank with $1bn of capital, a National Investment Corporation targeting $70bn of investment, and a BBB- sovereign rating goal. GDP is to exceed $206bn this year, with a $460bn 10-year target. This gives a concrete 2027 capital markets pipeline. Execution timing, advisers and valuations are still open. EV and hybrid recycling fees under $20,000 are to be scrapped by 2029.",
+    "also_ids": [
+     "0bd27e5ce7aa9837"
+    ]
+   },
+   {
+    "id": "678ec2786c4cf611",
+    "headline": "2026 growth seen at 8.1%; IMF 6.7% and EBRD 7.5% for 2027",
+    "take": "GDP grew 8.3% in January–September to UZS 1,755.5trn. The Ministry of Economy and Finance expects 8.1% for the full year. For 2027 the IMF forecasts 6.7% and the EBRD 7.5%. The review flags inflation, credit expansion and the trade deficit as risks. The forecast gap is a useful reference for 2027 budget and rate assumptions.",
+    "also_ids": []
+   },
+   {
+    "id": "ef752f336c301b22",
+    "headline": "Debt service to take 17.2% of 2027 budget revenue, 23.6% by 2029",
+    "take": "Senator Ermatov said debt payments rise from 5.9% of budget revenue in 2021 to 17.2% in the 2027 budget and 23.6% by 2029. Including principal, debt service was 15% of revenue at end-Q3. A Finance Ministry adviser says Uzbekistan ranks 158th of 187 on IMF debt risk, and that interest is 4.7% of revenue against 8.3% for BB+ peers. The Chamber of Accounts treats 23% as the riskiest level. This is a fiscal constraint on the BBB- goal and on future Eurobond issuance.",
+    "also_ids": []
+   },
+   {
+    "id": "80ccb0683fd3b58c",
+    "headline": "Six $3bn waste-to-energy plants planned for 2027, with green investment passport",
+    "take": "Six plants are planned across the regions at a total cost of $3bn. They would burn 3.5m tonnes of waste a year and generate at least 1.5bn kWh. A new green investment passport will give priority for concessional loans and state support to projects with strong environmental performance. This points to PPP and IFI-financed deal flow. No tenders or financing partners have been named yet.",
+    "also_ids": []
+   },
+   {
+    "id": "ff09bf2e0b78eded",
+    "headline": "Coal output to rise 2.5x to 25m t; $2bn 2 GW Angren plant and hydropower overhaul",
+    "take": "The president wants coal output lifted 2.5 times to 25m tonnes, citing the $550m Nishbosh deposit. He also plans a 2 GW coal plant near Angren costing $2bn, with investors said to be ready. Past hydropower heads are blamed for the sector's problems, and two face up to 15 years in prison. Together these create thermal power and EPC opportunities. They also point to leadership and governance risk in state hydropower assets such as Uzbekhydroenergo.",
+    "also_ids": [
+     "190c166191df4f7a"
+    ]
+   },
+   {
+    "id": "22ffe4955fafd4a8",
+    "headline": "Banks, telecoms and payment systems to bear joint liability for data breaches",
+    "take": "The president said banks, telecom operators, payment systems and other infrastructure owners will share liability for vulnerabilities that expose citizens' personal and financial data. The compensation mechanism has not been specified. It follows a law approved by the Senate on 22 December on compensation for unauthorised card debits. Banks and operators face higher compliance and cyber-security costs and possible payouts. The implementing rules are the key unknown.",
+    "also_ids": []
+   },
+   {
+    "id": "7a8a3bf680ef381c",
+    "headline": "Uzbekistan raises gasoline imports from four neighbours as fuel supply tightens",
+    "take": "UNG Overseas, Uzbekneftegaz's Abu Dhabi unit, is lining up December–January gasoline imports. Sources are Kazakhstan (up to 10,000 t AI-92), CNPC (10,000 t in January), SOCAR (up to 5,000 t) and Turkmenistan. About 40,000 t were imported on 1–22 December, and the Ministry of Energy plans to raise imports 2–3 times. Higher import costs weigh on fuel margins and the budget. A gasoline export ban runs to 1 April 2027.",
+    "also_ids": [
+     "eb48eada9639142b"
+    ]
+   },
+   {
+    "id": "b8d668807b3ff5fb",
+    "headline": "Households sold $23bn of FX to banks in January–November; banks' auction share hits 53%",
+    "take": "FX purchases totalled $64.9bn (+20.6%) and sales $56.2bn (+23%). Households sold $23bn and companies $33.2bn. Banks' share of exchange-based continuous auction trading rose to 53% from 12% in 2024. The som traded between 11,765 and 12,320 per dollar. The data point to a deeper, bank-led FX market and a stable exchange rate.",
+    "also_ids": []
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$206bn",
+    "meaning": "Expected 2026 GDP; 10-year target is $460bn"
+   },
+   {
+    "figure": "8.1%",
+    "meaning": "Ministry's full-year 2026 growth forecast (8.3% in Jan–Sep)"
+   },
+   {
+    "figure": "17.2%",
+    "meaning": "Debt service as share of 2027 budget revenue, rising to 23.6% by 2029"
+   },
+   {
+    "figure": "$3bn",
+    "meaning": "Cost of six planned waste-to-energy plants"
+   },
+   {
+    "figure": "$2bn",
+    "meaning": "Planned 2 GW coal plant near Angren"
+   },
+   {
+    "figure": "$64.9bn",
+    "meaning": "FX bought by individuals and companies, Jan–Nov 2026 (+20.6%)"
+   },
+   {
+    "figure": "53%",
+    "meaning": "Banks' share of continuous FX auction trading, up from 12% in 2024"
+   },
+   {
+    "figure": "6.7% / 7.5%",
+    "meaning": "IMF and EBRD 2027 growth forecasts"
+   }
+  ],
+  "watch": [
+   "Timetable, advisers and structure for the 2027 IPOs of Ozsanoatqurilishbank, Agrobank and National Bank, and the sales of Asakabank, Turonbank and Aloqabank.",
+   "Implementing rules for joint liability on data breaches, including the compensation mechanism and the cost to banks and telecoms.",
+   "Tender launches and financing partners for the waste-to-energy plants and the $2bn Angren coal plant.",
+   "The 2027 budget's debt-service path and any sovereign rating response to the BBB- target.",
+   "Central Bank supervision of instalment-sales operators from 1 January 2027 (250 BRV cap per purchase) and the cut in the simplified customs rate for personal imports to 20%."
+  ]
+ },
+ {
   "date": "2026-12-26",
   "label": "Sat 26 Dec 2026",
   "created": "2026-12-26T03:20:09Z",
