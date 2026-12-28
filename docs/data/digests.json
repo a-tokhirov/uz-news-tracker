@@ -1,5 +1,101 @@
 [
  {
+  "date": "2026-12-28",
+  "label": "Mon 28 Dec 2026",
+  "created": "2026-12-28T03:29:50Z",
+  "sent": true,
+  "sent_at": "2026-12-28T03:29:50Z",
+  "count": 23,
+  "day_in_brief": "The day's main news is the 2027 financial sector plan. President Mirziyoyev set out international IPOs for the National Bank of Uzbekistan, SQB and Agrobank, and privatisation of Asakabank, Aloqabank and Turonbank. The plan also includes a $1bn Development Bank, a National Investment Corporation and a lending target of 460 trillion soums (about $38bn). The six state banks hold about $42bn of assets, or 62% of the system, and the plan targets a BBB- sovereign rating. Bilateral investment news was incremental. Japan's 75 projects worth $12bn (airport, Syrdarya gas power plant) are in implementation. China trade is up 24.7% to $16.98bn in ten months. Credit quality is a side theme. Microfinance NPLs are 2.87% of the portfolio, but bank lending to MFIs grew 185.7%. Uzbekneftegaz added gas wells with Condor, and a cold-related compressor outage at Surgil was fixed. For investors, bank equity supply and adviser mandates are the key story. Timing, valuations and the rating path are still unknown.",
+  "top_stories": [
+   {
+    "id": "aed36b946781692c",
+    "headline": "Uzbekistan plans IPOs for three state banks and privatisation of three more in 2027",
+    "take": "The President's 2027 financial sector plan calls for international IPOs of the National Bank of Uzbekistan, SQB and Agrobank, and privatisation of Asakabank, Aloqabank and Turonbank. It also includes a $1bn Development Bank, a National Investment Corporation and a 460 trillion soum (about $38bn) lending target. The six state banks hold about $42bn of assets, 62% of the system. This is the largest bank equity pipeline in years, with mandates for advisers and new paper for investors. The BBB- sovereign rating target matters for Eurobond pricing and funding costs. Timing and valuations are not yet given."
+   },
+   {
+    "id": "4782d342b771b0b0",
+    "headline": "Uzbekistan and Japan push 75 projects worth $12bn into implementation",
+    "take": "Deputy PM Khodjaev met Japan's ambassador to press delivery of 75 projects worth $12bn, agreed during the December 2025 presidential visit to Japan. They include a new Tashkent international airport, a Syrdarya combined-cycle power plant and a Samarkand hospital. Uzbek exports to Japan rose almost 74% in January–October. No new signings were announced. Watch for financing closes and tenders for Japanese contractors and lenders."
+   },
+   {
+    "id": "8346ef50c7f32c35",
+    "headline": "Uzbekistan–China trade hits $16.98bn in ten months, up 24.7%",
+    "take": "Bilateral trade reached $16.98bn in January–October, with Uzbek exports to China up almost 40%. Chinese investment totalled $25.7bn in 11 months, and more than 7,200 Chinese-capital enterprises operate in Uzbekistan. Stated priorities are industrial parks, renewable energy and the China–Kyrgyzstan–Uzbekistan railway. No specific deal was announced, but these are the likeliest sources of new Chinese-backed projects."
+   },
+   {
+    "id": "d7c14e0f850cbdfc",
+    "headline": "Bank lending to microfinance organisations nearly triples, while NPLs concentrate in small players",
+    "take": "Bank borrowing by MFIs rose 185.7% year on year to 5.7 trillion soums at 1 December. Total sector liabilities rose 155.4% to 19.8 trillion soums, and banks now lend to 72 of 145 MFIs. MFI NPLs are 660.6 billion soums, or 2.87% of the 23 trillion soum portfolio. That is modest in aggregate, but 33 MFIs exceed 10% and YANGI FINANS is at 74.8%. Leverage is rising quickly, so lending banks' exposure to MFIs is worth monitoring.",
+    "also_ids": [
+     "b3f0fdc797ea45c5"
+    ]
+   },
+   {
+    "id": "3c30c98522e6f0f9",
+    "headline": "Uzbekneftegaz and Condor bring in new gas wells in Bukhara",
+    "take": "Horizontal well No. 49 at Kumli is estimated at up to 300,000 m3/day. Vertical well No. 16 at Suzma is estimated at up to 150,000 m3/day. Neither is yet connected to the network, as they are being cleaned before testing. The volumes are preliminary and modest, with no deal value disclosed. They show continued upstream activity with Canada's Condor Energies.",
+    "also_ids": [
+     "9915dd704d1757be",
+     "d64a96eeb8b7b80c",
+     "6d1e71f984b5b37c",
+     "c09ce5d7108d7c49"
+    ]
+   },
+   {
+    "id": "e0db624a808bffd3",
+    "headline": "Uzbekneftegaz restores Surgil compressor after cold-related shutdown",
+    "take": "Compressor unit No. 100 at the Surgil booster station, run by the Uz-Kor Gas Chemical JV, was recommissioned on 27 December after an emergency shutdown. Cold weather had cut daily output to 0.6 million m3 from 2.4 million m3 capacity. Repairs were done with Baker Hughes. Market impact is limited, but the outage shows winter fragility at Uzbekneftegaz assets."
+   },
+   {
+    "id": "07d19810bd61e8ab",
+    "headline": "Draft framework for state subsidies on passenger rail routes",
+    "take": "The Transport Ministry's draft would replace the temporary reimbursement expiring 1 January 2027. Losses on regulated-fare routes would be compensated through annual state orders and 1–3 year operator contracts. It sets a minimum 5% profit margin and bonuses capped at 3%. Comments are open until 7 January. The scale of budget payments is not disclosed."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "460 trn soums (~$38bn)",
+    "meaning": "Planned 2027 lending target under the financial sector reform plan"
+   },
+   {
+    "figure": "$42bn / 62%",
+    "meaning": "Assets of six state banks and their share of system assets"
+   },
+   {
+    "figure": "$12bn",
+    "meaning": "Value of 75 Japan–Uzbekistan investment projects being implemented"
+   },
+   {
+    "figure": "$16.98bn (+24.7%)",
+    "meaning": "Uzbekistan–China trade, January–October 2026"
+   },
+   {
+    "figure": "$25.7bn",
+    "meaning": "Chinese investment in Uzbekistan in first 11 months of 2026"
+   },
+   {
+    "figure": "5.7 trn soums (+185.7%)",
+    "meaning": "MFI borrowing from banks at 1 December, year on year"
+   },
+   {
+    "figure": "2.87%",
+    "meaning": "Microfinance NPL ratio (660.6bn soums) at 1 December"
+   },
+   {
+    "figure": "300,000 m3/day",
+    "meaning": "Estimated output of new Kumli well No. 49 in Bukhara"
+   }
+  ],
+  "watch": [
+   "Which advisers, timetable and exchange venues are chosen for the NBU, SQB and Agrobank IPOs and the Asakabank, Aloqabank and Turonbank privatisations.",
+   "Whether the new $1bn Development Bank and National Investment Corporation are established by decree, and how they are capitalised.",
+   "Progress toward the BBB- sovereign rating target and any rating agency response.",
+   "Financing closes and tenders for the Tashkent airport and Syrdarya gas power plant under the Japan package.",
+   "CBU reaction to rapid bank–MFI leverage growth and the outcome of the Uzbekneftegaz leadership change."
+  ]
+ },
+ {
   "date": "2026-12-27",
   "label": "Sun 27 Dec 2026",
   "created": "2026-12-27T03:26:16Z",
