@@ -3,28 +3,28 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-29T00:22:40Z"
@@ -32,14 +32,14 @@
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-26T16:07:53Z"
@@ -47,7 +47,7 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-21T23:39:45Z"
@@ -55,25 +55,25 @@
   "kursiv": {
    "name": "Kursiv Uzbekistan",
    "ok": true,
-   "last_ok": "2026-12-29T18:54:32Z",
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 100,
    "error": null,
    "last_error_at": "2026-12-28T23:19:30Z"
   },
   "cbu": {
    "name": "Central Bank of Uzbekistan",
-   "ok": false,
-   "last_ok": "2026-12-29T17:47:21Z",
+   "ok": true,
+   "last_ok": "2026-12-29T19:53:01Z",
    "items": 10,
-   "error": "403 Client Error: Forbidden for url: https://cbu.uz/ru/press_center/news/",
+   "error": null,
    "last_error_at": "2026-12-29T18:54:32Z"
   }
  },
- "last_run": "2026-12-29T18:54:32Z",
- "last_run_new": 3,
- "last_run_relevant": 2,
+ "last_run": "2026-12-29T19:53:01Z",
+ "last_run_new": 2,
+ "last_run_relevant": 0,
  "usage_last_run": {
-  "input_tokens": 2704,
-  "output_tokens": 326
+  "input_tokens": 2458,
+  "output_tokens": 105
  }
 }
