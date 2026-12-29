@@ -3,43 +3,43 @@
   "gazeta": {
    "name": "Gazeta.uz",
    "ok": true,
-   "last_ok": "2026-12-28T23:19:30Z",
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 20,
    "error": null
   },
   "spot": {
    "name": "Spot.uz",
    "ok": true,
-   "last_ok": "2026-12-28T23:19:30Z",
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 20,
    "error": null
   },
   "kun": {
    "name": "Kun.uz",
    "ok": true,
-   "last_ok": "2026-12-28T23:19:30Z",
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 15,
    "error": null
   },
   "uzdaily": {
    "name": "UzDaily",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-28T23:19:30Z",
    "items": 20,
-   "error": null,
-   "last_error_at": "2026-12-28T08:46:19Z"
+   "error": "HTTPSConnectionPool(host='www.uzdaily.uz', port=443): Max retries exceeded with url: /en/rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uzdaily.uz', port=443) at 0x7fcb7fbd4cb0>, 'Conne",
+   "last_error_at": "2026-12-29T00:22:40Z"
   },
   "review": {
    "name": "Review.uz",
    "ok": true,
-   "last_ok": "2026-12-28T23:19:30Z",
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 60,
    "error": null
   },
   "podrobno": {
    "name": "Podrobno.uz",
    "ok": true,
-   "last_ok": "2026-12-28T23:19:30Z",
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 30,
    "error": null,
    "last_error_at": "2026-12-26T16:07:53Z"
@@ -47,17 +47,17 @@
   "uza": {
    "name": "UzA (national news agency)",
    "ok": true,
-   "last_ok": "2026-12-28T23:19:30Z",
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 20,
    "error": null,
    "last_error_at": "2026-12-21T23:39:45Z"
   },
   "kursiv": {
    "name": "Kursiv Uzbekistan",
-   "ok": false,
-   "last_ok": "2026-12-28T22:15:45Z",
+   "ok": true,
+   "last_ok": "2026-12-29T00:22:40Z",
    "items": 100,
-   "error": "unreadable feed: <unknown>:7:168: not well-formed (invalid token)",
+   "error": null,
    "last_error_at": "2026-12-28T23:19:30Z"
   },
   "cbu": {
@@ -65,11 +65,11 @@
    "ok": false,
    "last_ok": "2026-12-27T12:51:37Z",
    "items": 10,
-   "error": "HTTPSConnectionPool(host='cbu.uz', port=443): Max retries exceeded with url: /ru/press_center/news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='cbu.uz', port=443) at 0x7fadce111010>, 'Connec",
-   "last_error_at": "2026-12-28T23:19:30Z"
+   "error": "HTTPSConnectionPool(host='cbu.uz', port=443): Max retries exceeded with url: /ru/press_center/news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='cbu.uz', port=443) at 0x7fcb7fa227e0>, 'Connec",
+   "last_error_at": "2026-12-29T00:22:40Z"
   }
  },
- "last_run": "2026-12-28T23:19:30Z",
+ "last_run": "2026-12-29T00:22:40Z",
  "last_run_new": 0,
  "last_run_relevant": 0,
  "usage_last_run": {
