@@ -1,5 +1,112 @@
 [
  {
+  "date": "2026-12-29",
+  "label": "Tue 29 Dec 2026",
+  "created": "2026-12-29T04:46:27Z",
+  "sent": true,
+  "sent_at": "2026-12-29T04:46:27Z",
+  "count": 66,
+  "day_in_brief": "Policy direction and the fuel balance dominate a quiet pre-New Year day. The President's address to parliament sets the 2027 agenda: lending of UZS 460trn, a $1bn Development Bank, and offtake contracts for 50% of strategic SOEs' imports. Those SOEs are already performing well. The Accounting Chamber says the 20 largest delivered UZS 87trn net profit over ten months, 27% above plan, and pay 40% of tax receipts. That is a useful baseline for privatisation work. Winter fuel stress is the main operational risk. Gasoline imports hit 52,000 tonnes in December, Uzbekneftegaz cut exchange supply to 5,000 t/day, and new Bukhara wells add only modest gas against a 16% fall in output. Deal pipelines are growing but remain unsigned: Korea's $12.7bn portfolio, ADB's $146.6m Samarkand gas PPP and a $1bn Vietnamese zone in Jizzakh. For investors, watch Development Bank details, the PPP approval and fuel-price and FX effects.",
+  "top_stories": [
+   {
+    "id": "7736667153e256d0",
+    "headline": "President's address: $1bn Development Bank, UZS 460trn lending, 50% SOE offtake",
+    "take": "The President's address to parliament sets the 2027 reform stage. A Development Bank with $1bn authorised capital is to be created, lending is to reach UZS 460trn, and strategic enterprises must buy half their imports domestically (a UZS 50trn a year market). AI diagnostics of 20 strategic companies are due by 1 April 2027. This matters for bank credit growth, SME funding and local manufacturers, but no launch timetable is given for the bank."
+   },
+   {
+    "id": "48650de8c4459920",
+    "headline": "Accounting Chamber: 20 strategic SOEs post UZS 87trn net profit, 27% above plan",
+    "take": "The review covers Navoi and Almalyk mining combines, Uzbekneftegaz, Uzavtosanoat, Navoiuran and Uzbekiston temir yollari. Over ten months, net revenue was UZS 420.1trn (4.2% above plan) and net profit UZS 87trn (27% above plan). The group accounts for 40% of tax receipts. It is a useful baseline for privatisation and IPO candidate valuation, and shows how much the budget depends on these firms."
+   },
+   {
+    "id": "7bb891dc5f29130f",
+    "headline": "ADB weighs $146.6m PPP to cut Samarkand gas network losses",
+    "take": "ADB is considering a $100m loan under state guarantees, plus $46.6m from a private operator running the network for up to 10 years. About 11% of gas fed into the region's networks in 2024 (about 194m m3) was lost or unaccounted for. This is a template PPP for the 2027 distribution-privatisation model. Financing is not yet approved, so timing is uncertain."
+   },
+   {
+    "id": "61104ca12f535930",
+    "headline": "Uzbekistan and South Korea assemble $12.7bn pipeline of 151 projects",
+    "take": "The portfolio follows the President's September state visit to Seoul. Bilateral trade rose 7.4% to $1.56bn in ten months, with Uzbek exports up 21.2%. Tashkent proposed a preferential trade agreement and a deputy PM meeting in H1 2027. Korea Exim-linked projects are a likely channel, but no project-level funding has been disclosed."
+   },
+   {
+    "id": "f53f7c4ac6114245",
+    "headline": "Fuel squeeze: Bukhara output at 5,000 t/day, gasoline imports surge, exchange offers cut",
+    "take": "Bukhara refinery output rose from 3,000 to 5,000 t/day, and stocks exceed 100,000 tonnes, about a month's supply. Gasoline imports hit 52,000 tonnes in 27 days of December (six times November), and LPG imports reached 723,000 tonnes year to date. Uzbekneftegaz cut daily exchange offers to 5,000 t from 9,000-11,000 t, while AI-92 is held at UZS 12,000 a litre. Import costs and the retail price cap strain Uzbekneftegaz's margins and FX outflows.",
+    "also_ids": [
+     "2b742737d39826cb",
+     "952b2e3f820d1f97",
+     "e76817108b83b75e"
+    ]
+   },
+   {
+    "id": "ccdb32b064d138b5",
+    "headline": "Draft 2050 power concept: 115.4 GW, about 70% renewables",
+    "take": "The Energy Ministry's draft, now with the Cabinet, plans 43.7 GW of wind, 32.5 GW of solar and 21.2 GW of gas. Demand could reach 348.5bn kWh, nearly four times current levels. It signals a long-term pipeline for renewables, storage and grid PPPs and a shift away from gas. It is still a draft with no immediate deal flow."
+   },
+   {
+    "id": "1cb3d0cf306d94f0",
+    "headline": "Condor wells add gas in Bukhara, but national output keeps falling",
+    "take": "Three new Condor-drilled wells in Bukhara (including Qoshimcha No. 11) may yield about 700k m3/day combined. That is roughly 255.5m m3 a year, not enough to offset natural decline. National gas output fell 16% in January-October to 29.9bn m3. The wells are modest for the 2027 gas balance, though they show Condor's service contract delivering.",
+    "also_ids": [
+     "b9af79f20c39c7d8",
+     "3c2133d18394d229",
+     "d17c3d80a741a76e",
+     "04eab32f4be18fd6"
+    ]
+   },
+   {
+    "id": "fe1c31750daa73be",
+    "headline": "Jizzakh proposes $1bn Vietnamese-partnered industrial zone; targets $6.3bn FDI in 2027",
+    "take": "A 600 ha zone in Zomin district would create 3,000 jobs. Jizzakh targets UZS 86trn GRP, UZS 63trn industrial output and $6.3bn FDI in 2027. The plan also includes 80 large projects worth UZS 5.5tn. It is a proposal only, with no signed agreement. Project awards, not targets, will be the real signal.",
+    "also_ids": [
+     "95856da61c788713",
+     "739a8f0b10d9bae3"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$12.7bn",
+    "meaning": "Uzbekistan-Korea portfolio of 151 investment projects"
+   },
+   {
+    "figure": "UZS 460trn",
+    "meaning": "Targeted lending volume in 2027"
+   },
+   {
+    "figure": "$1bn",
+    "meaning": "Authorised capital of planned Development Bank"
+   },
+   {
+    "figure": "UZS 87trn",
+    "meaning": "Net profit of 20 strategic SOEs over ten months, 27% above plan"
+   },
+   {
+    "figure": "$146.6m",
+    "meaning": "ADB-considered PPP for Samarkand gas network"
+   },
+   {
+    "figure": "115.4 GW",
+    "meaning": "Planned power capacity by 2050, about 70% renewables"
+   },
+   {
+    "figure": "24,670",
+    "meaning": "Foreign-invested enterprises on 1 Dec, up 37.8% year on year"
+   },
+   {
+    "figure": "52,000 t",
+    "meaning": "Gasoline imported in first 27 days of December"
+   }
+  ],
+  "watch": [
+   "Whether the Development Bank gets a launch date, funding sources and mandate beyond the $1bn authorised capital.",
+   "ADB board decision on the $146.6m Samarkand gas PPP, and the tender for the private operator.",
+   "Whether Uzbekneftegaz restores exchange gasoline volumes above 5,000 t/day as promised, and whether the UZS 12,000 AI-92 price holds.",
+   "Cabinet approval of the 2050 electricity concept and the first wind and solar tenders that follow.",
+   "Comments on the CBU draft ijara standard close 2 January; watch the final text for Islamic banks."
+  ]
+ },
+ {
   "date": "2026-12-28",
   "label": "Mon 28 Dec 2026",
   "created": "2026-12-28T03:29:50Z",
