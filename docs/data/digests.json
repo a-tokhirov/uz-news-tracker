@@ -1,5 +1,136 @@
 [
  {
+  "date": "2026-12-31",
+  "label": "Thu 31 Dec 2026",
+  "created": "2026-12-31T03:29:11Z",
+  "sent": true,
+  "sent_at": "2026-12-31T03:29:11Z",
+  "count": 96,
+  "day_in_brief": "Uzbekistan closes 2026 with the 2027 fiscal framework set. The President signed the 2027 budget on 29 December. It assumes UZS 569.9tn revenue, UZS 644.5tn spending, a deficit capped at 3% of GDP (UZS 83.6tn overall), 7% growth and 6% inflation. The external investment borrowing cap rises to $4bn from $2.5bn, and the PPP commitment cap is $6bn. Dividend income from state companies is budgeted down 15.6%, while gold and copper miners must pay 100% of the state's share of profit for 2026-27. Tax law ZRU-1216 raises the VAT threshold, fuel excise and property taxes. External data are softer. Gold exports in January-November fell to $5.75bn from $9.8bn, imports grew 14.6% and the trade gap widened to $15.5bn. The som ended the year at 12,303.85, with most of the 2.32% depreciation in December. For investors, sovereign issuance and PPP capacity are larger. Miner dividend capacity is squeezed. The Chirchik riverfront (UZS 2.4tn, $7.1bn target) offers a land-led pipeline, but its direct, no-auction land sales raise governance questions.",
+  "top_stories": [
+   {
+    "id": "ecfd6b414e26682d",
+    "headline": "2027 budget signed: 3% deficit cap, external borrowing ceiling raised to $4bn",
+    "take": "The President signed the 2027 budget on 29 December, effective 1 January. Revenue is UZS 569.9tn and spending UZS 644.5tn. The overall deficit is UZS 83.6tn, capped at 3% of GDP. The plan assumes 7% growth and 6% inflation. External borrowing for investment projects is capped at $4bn (previously $2.5bn) and PPP state commitments at $6bn (previously $6.5bn). This sets the room for sovereign issuance and the PPP pipeline in 2027. Social spending is UZS 253.2tn, up 15%.",
+    "also_ids": [
+     "064b37dbe13e26fd",
+     "7163ab0e2219aba1",
+     "075b301c28d37bf6"
+    ]
+   },
+   {
+    "id": "3c887a85b71b56c1",
+    "headline": "Budget dividends fall 15.6% to UZS 39.6tn; gold and copper miners pay 100% of state share",
+    "take": "Dividend revenue is budgeted at UZS 39.6tn for 2027, down from UZS 47tn planned for 2026. Its share of republican revenue falls to 12% from 16%. State-controlled firms must pay 50% of 2026 net profit. Gold and copper miners, such as Navoi Mining and Almalyk MMC, must pay 100% of the state's share for 2026-27. That limits their cash for capex and debt service. The budget assumes gold at $3,050/oz against a 2026 average near $4,373, so revenue planning looks conservative.",
+    "also_ids": []
+   },
+   {
+    "id": "d7495ee0479335d2",
+    "headline": "Tax law ZRU-1216: higher VAT threshold, excise and property taxes, new 6% regime",
+    "take": "The law, signed 29 December, raises the VAT and profit-tax switch threshold from 1bn to 12,000 BCA (about 5.28bn soums). It adds an optional 6% regime for catering, retail and services. Fuel, tobacco and alcohol excise rise from 1 April, with petrol at 530 soums per litre. Residential property tax is 0.38-0.68%, and business-use real estate is taxed at 1.5%. Profit tax on market services falls to 15%, and VAT refunds are automated. Commercial landlords and developers face higher holding costs. Small retail and service businesses get relief.",
+    "also_ids": [
+     "a802d7b01b6f7f83",
+     "cc3c23c254f7d62a",
+     "9d3632f153701348",
+     "68e09b4f65f3c910"
+    ]
+   },
+   {
+    "id": "db3acec21984b6b6",
+    "headline": "Tashkent unveils 21 km Chirchik riverfront programme targeting $7.1bn of investment",
+    "take": "The programme covers 21 km across four districts and is costed at UZS 2.4tn of public money. It aims to attract $7.1bn and create 11,000-17,000 jobs. Investors would get land directly without auction, with a minimum $50m investment at $10,000 per sotka and height limits of 25-50 floors. The master plan is to be amended by July 2027. A UZS 300bn budget loan is attached. This is a large developer pipeline, but no-auction allocation and rezoning of conservation land raise transparency risks for bidders.",
+    "also_ids": [
+     "714c44ce8c083460"
+    ]
+   },
+   {
+    "id": "630a584949a58cdc",
+    "headline": "Trade deficit widens to $15.5bn as gold exports fall by about $4bn",
+    "take": "January-November trade turnover was $83.3bn, up 11%. Imports rose 14.6% to $49.4bn and exports 6.1% to $33.9bn. Non-monetary gold exports fell to about $4-5.75bn (sources differ) from $9.8bn. Gold's share of exports dropped to 11.9% from 30.6%. Exports excluding gold grew 37.6% to $17.8bn, led by textiles up 32.2%. Food imports rose 34.7% and fuel imports 19.4%. The gap adds to FX demand pressure and sharpens attention on reserves.",
+    "also_ids": [
+     "db20cca50963f55c",
+     "8554c7553a4ef05a",
+     "02bd170f0cb8feea",
+     "4aaee7fbf24ed1c5",
+     "88b9c8b01d69b026",
+     "990d86f5df931863"
+    ]
+   },
+   {
+    "id": "1af8a2f83e57450e",
+    "headline": "Som ends 2026 at 12,303.85 per dollar, down 2.32% on the year, mostly in December",
+    "take": "The official rate moved 278.52 sums over 2026, from 12,025.33. December alone accounted for a 2.38% move. FX demand rose 20.6% to $64.9bn in January-November and supply 23% to $56.2bn. Daily volatility eased, with an average absolute move of 29.86 sums against 34.74. The official rate methodology has included interbank OTC deals since 15 September. Watch repatriation and FX-linked deal pricing.",
+    "also_ids": []
+   },
+   {
+    "id": "55d2952bf3641162",
+    "headline": "CBU tightens bank cyber rules; some mobile app functions may be temporarily restricted",
+    "take": "After meeting banks on 30 December, the CBU said AI-linked threats may force temporary limits on some app functions. Accounts, cards and ATMs are unaffected. It tightened cybersecurity requirements, will publish monthly anti-fraud data and plans permanent inter-bank response groups. CardBlock stopped UZS 163.4tn of transfers in 11 months. Group-IB reports an AI-agent breach of 37 systems in October. The Senate law adds bank liability for customer fraud losses. Expect higher IT and compliance costs, and reputational risk for digital-first lenders.",
+    "also_ids": [
+     "c52b0daa9a646a10",
+     "442caa6b8baea657",
+     "363929249f5b54eb",
+     "392296139ceaf4a6",
+     "e1dfcb0add247e81"
+    ]
+   },
+   {
+    "id": "0e8166e594ed38c8",
+    "headline": "Aral Sea chairmanship: up to $5.6bn of proposed financing, including $2bn green bonds",
+    "take": "For its 2027-2029 chairmanship of IFAS, Uzbekistan presented four financing mechanisms. They are $2.5bn in IFI grants and concessional loans, $2bn in green and sustainability bonds, $100m from a regional carbon market and $1bn from corporate social programmes. The portfolio of 133 projects was valued at $3.3bn and the President ordered it raised to $5bn. Consultations with founding states and IFIs are ordered. These are proposals with no signed deals, but they point to possible IFI co-financing and green issuance.",
+    "also_ids": [
+     "46af96e14613542a",
+     "65a2db794c7843ef"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "UZS 644.5tn",
+    "meaning": "2027 consolidated budget spending against UZS 569.9tn revenue"
+   },
+   {
+    "figure": "3% of GDP",
+    "meaning": "Cap on 2027 overall deficit (UZS 83.6tn)"
+   },
+   {
+    "figure": "$4bn",
+    "meaning": "2027 external borrowing cap for investment projects, up from $2.5bn"
+   },
+   {
+    "figure": "UZS 39.6tn",
+    "meaning": "Budgeted 2027 SOE dividends, down 15.6%"
+   },
+   {
+    "figure": "$15.5bn",
+    "meaning": "Trade deficit, January-November 2026"
+   },
+   {
+    "figure": "12,303.85",
+    "meaning": "Official UZS/USD rate at end-2026, up 2.32% over the year"
+   },
+   {
+    "figure": "11.9%",
+    "meaning": "Gold share of exports in January-November, down from 30.6%"
+   },
+   {
+    "figure": "$7.1bn",
+    "meaning": "Investment targeted by the Chirchik riverfront programme"
+   },
+   {
+    "figure": "UZS 30.9tn",
+    "meaning": "State asset and land sales by AUGA in 11 months"
+   }
+  ],
+  "watch": [
+   "Whether the Chirchik riverfront decree is finalised, with the master-plan amendment due by July 2027 and any change to the no-auction land sales.",
+   "Early 2027 sovereign funding: use of the $4bn external borrowing ceiling and any Eurobond or IFI plans.",
+   "Whether CBU app restrictions spread to more banks, and the first monthly anti-fraud data release.",
+   "December and full-year trade, reserves and inflation data, for gold export recovery and FX pressure after the December som slide.",
+   "Large AUGA asset tenders that could close before year-end to meet the UZS 14tn disposal target."
+  ]
+ },
+ {
   "date": "2026-12-30",
   "label": "Wed 30 Dec 2026",
   "created": "2026-12-30T03:28:59Z",
