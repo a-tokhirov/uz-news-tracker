@@ -1,5 +1,121 @@
 [
  {
+  "date": "2027-01-01",
+  "label": "Fri 01 Jan 2027",
+  "created": "2027-01-01T03:29:47Z",
+  "sent": true,
+  "sent_at": "2027-01-01T03:29:47Z",
+  "count": 45,
+  "day_in_brief": "Uzbekistan entered 2027 with a new fiscal framework. The budget law, signed on 29 December, caps the consolidated deficit at 3% of GDP (UZS 83.6tn). State budget revenue is forecast down 5.9% to UZS 416tn, and Gazeta.uz links the wider gap to lower gold-price assumptions. The deficit definition has also changed, so 2026 and 2027 figures are not comparable. The tax side tightens. Self-employed workers must pay social tax from April, property and petrol excise rates rise, and the simplified 6% VAT regime is extended to 2030. Firms that move to that regime must reverse input VAT, and ElectEx says this is retroactive. A presidential decree (UP-285) expands the mortgage programme. It raises the cap to UZS 600m and adds a market-rate interest subsidy, with UZS 25tn of lending planned for 2027. Zero import duties on 56 consumer goods categories are extended to 2028 to contain inflation. For investors, the main themes are bank mortgage volumes, possible extra sovereign borrowing, new cyber-liability rules for banks, and a new private labour-recruitment market.",
+  "top_stories": [
+   {
+    "id": "f3fb2112cb32fca7",
+    "headline": "2027 budget signed: deficit capped at 3% of GDP, revenue down 5.9%",
+    "also_ids": [
+     "f8d00052d7d2746a",
+     "d6ee65b3461bccf3",
+     "36df3bef724cf62a"
+    ],
+    "take": "Mirziyoyev signed the 2027 budget on 29 December. State budget revenue is forecast at UZS 416tn, down 5.9% from the expected 2026 outturn. Consolidated spending is UZS 644.5tn against revenue of UZS 569.9tn, leaving a deficit of UZS 83.6tn, about 3% of GDP. Lower gold-price assumptions drive the gap, and the deficit definition has changed, so comparison with 2026 is not like-for-like. Allocations include UZS 22tn for pensions, UZS 9.2tn for health insurance and UZS 400bn for household solar feed-in payments. Expect continued sovereign borrowing."
+   },
+   {
+    "id": "1e53318313b78898",
+    "headline": "Mortgage cap raised to UZS 600m; market-rate interest compensation launched",
+    "also_ids": [
+     "b3ad1691d9c5cc41",
+     "8961021f4b38e09c",
+     "cbf325c31a2270a6"
+    ],
+    "take": "Decree UP-285 raises the maximum mortgage to UZS 600m in Tashkent and UZS 475m in the regions, with a 25% down payment. The state will compensate up to 4 points of interest above 17% for 10 years on market-rate new-build loans, for up to 20,000 borrowers in 2027. The 2027 plan is 79,318 loans worth UZS 25tn, rising to UZS 32tn a year by 2030. Banks gain a subsidised segment and refinancing at 14%. Budget capital injections into the refinancing company end from 2027. A new State Target Fund is created."
+   },
+   {
+    "id": "ef8c35eefe184fa1",
+    "headline": "Tax code changes: mandatory social tax for self-employed, higher property and excise rates",
+    "also_ids": [
+     "6bc424f43462d1ff",
+     "ff4f23b685efbc78",
+     "e632d4854090bd00"
+    ],
+    "take": "Tax code amendments signed on 29 December make the UZS 440,000 annual social tax mandatory for the self-employed from 1 April 2027. Only 11.6% of 5.66m registrants paid it as of 1 December. Home property tax rises to 0.38% and petrol excise to UZS 530 per litre from April. The State Audit Chamber warned the social tax was not in the Fiscal Strategy. The changes widen the revenue base but add costs for households and fuel retailers."
+   },
+   {
+    "id": "ee3e85bfcc464f13",
+    "headline": "Simplified 6% VAT regime: firms must reverse input VAT on stock and fixed assets",
+    "take": "Catering, trade and service firms moving to the 6% simplified VAT must write off input VAT previously credited on inventories and long-term assets. The rules apply from 1 June 2026 and run to 1 January 2030, and 1,700 businesses have already opted out. The cash-flow hit falls on retail and services. ElectEx argues the retroactive effect conflicts with Tax Code Article 4. That points to legal-certainty risk in tax changes."
+   },
+   {
+    "id": "5ba01a9d43961710",
+    "headline": "Senate debates cybersecurity law imposing bank liability for stolen client funds",
+    "also_ids": [
+     "427792f22a978336"
+    ],
+    "take": "The draft law would make banks and payment firms compensate customers when funds are stolen through breaches of cybersecurity requirements. It also adds liability for handing over accounts, e-payment instruments or crypto wallets, and allows temporary suspension of linked accounts. It raises compliance and security costs for banks and fintechs. Group-IB separately reported AI-driven intrusions into 37 Uzbek systems, including financial and government targets, in October."
+   },
+   {
+    "id": "0e29f185b1f0a8ea",
+    "headline": "Zero import duties on 56 consumer goods categories extended to January 2028",
+    "also_ids": [
+     "592d60fa7b250e58"
+    ],
+    "take": "Decree UP-289 extends zero import duties to 1 January 2028. All 56 categories stay, including nine groups the ministry proposed to put back under duty, such as dairy, pasta and chocolate. The aim is to contain prices and inflation. Importers and retailers benefit, and domestic food producers keep facing import competition."
+   },
+   {
+    "id": "d362de866b6e6604",
+    "headline": "Migration decree targets $25bn remittances in 2027 and $50bn by 2030; private recruiters take over",
+    "also_ids": [
+     "9f96d5e18534ec5e"
+    ],
+    "take": "Decree UP-282 sets remittance targets of $25bn in 2027 and $50bn in 2030, against $18.9bn in 2025. It allocates UZS 129.6bn for migration centres in 12 regions. From 1 March 2027 only licensed private agencies may place workers abroad, with per-worker bonuses funded from the Migration Fund. This opens a new fee-based recruitment market. The targets are aspirational."
+   },
+   {
+    "id": "9f93776e135b6366",
+    "headline": "CBU: average microloan rate 29.2%, mortgages 21.7%",
+    "take": "As of 28 December, banks charged an average 29.2% on microloans, in a range of 22–45.6%. Car loans averaged 21.5%, business fixed-asset loans 21.7% and working-capital loans 22.7%. Mortgages averaged 21.7%, which sits within the 22% ceiling for the new subsidised market-rate mortgage scheme. The figures are a pricing benchmark for retail and SME lenders."
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "UZS 83.6tn (~3% of GDP)",
+    "meaning": "2027 consolidated fiscal deficit under new budget law"
+   },
+   {
+    "figure": "UZS 416tn",
+    "meaning": "2027 state budget revenue forecast, down 5.9% from 2026"
+   },
+   {
+    "figure": "UZS 600m",
+    "meaning": "New maximum subsidised mortgage in Tashkent (25% down payment)"
+   },
+   {
+    "figure": "UZS 25tn / 79,318",
+    "meaning": "Planned 2027 mortgage volume and number of loans"
+   },
+   {
+    "figure": "$25bn → $50bn",
+    "meaning": "Remittance targets for 2027 and 2030 versus $18.9bn in 2025"
+   },
+   {
+    "figure": "UZS 400bn",
+    "meaning": "2027 budget for household solar feed-in subsidies, versus UZS 100bn originally planned for 2026"
+   },
+   {
+    "figure": "29.2%",
+    "meaning": "Average bank microloan rate, late December"
+   },
+   {
+    "figure": "56",
+    "meaning": "Consumer goods categories with zero import duty, extended to 2028"
+   }
+  ],
+  "watch": [
+   "Whether the Senate passes the cybersecurity law imposing bank compensation liability, and the final compensation rules.",
+   "Sovereign borrowing and Eurobond plans for 2027, given the UZS 83.6tn deficit and lower gold-price assumptions.",
+   "Bank uptake of the mortgage interest-compensation scheme and progress on the refinancing company and mortgage bond pilot.",
+   "Business reaction to the retroactive VAT reversal on simplified-regime switchers, and any clarification from the tax authorities.",
+   "Public consultation on the draft law suspending business fines during complaints, which runs to 13 January."
+  ]
+ },
+ {
   "date": "2026-12-31",
   "label": "Thu 31 Dec 2026",
   "created": "2026-12-31T03:29:11Z",
