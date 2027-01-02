@@ -1,5 +1,107 @@
 [
  {
+  "date": "2027-01-02",
+  "label": "Sat 02 Jan 2027",
+  "created": "2027-01-02T03:20:36Z",
+  "sent": true,
+  "sent_at": "2027-01-02T03:20:36Z",
+  "count": 25,
+  "day_in_brief": "Uzbekistan starts 2027 with a fiscal and regulatory reset, and a large energy capex plan. The 2027 tax law, signed on 29 December, raises excise duties on cigarettes, vodka, beer and fuel from 1 April. It raises property and land taxes, including a 1.5% rate on business-use and rented property. It adds a 6% simplified VAT regime for small service firms. It also offers incentives for $50m+ urban projects and strategic foreign investors. The Treasury decree tightens budget control: AI screening of payments, a ban on budget organisations holding accounts outside the Single Treasury Account, and a liabilities register. Administrative cuts of 2,347 management posts point the same way. Zero import duties on 36 staple goods run to January 2028, which supports disinflation. Instalment-sales operators now fall under Central Bank supervision. The energy sector plans $10.55bn of refining and fuel projects by 2030, though oil output fell 8% in 2025 and no financing timelines are given. For investors, commercial property holders and consumer-facing businesses face higher costs. Banks lose budget account balances. Infrastructure and energy EPC and financing opportunities are growing, but still lack tenders.",
+  "top_stories": [
+   {
+    "id": "89a25fdaa29e1e03",
+    "headline": "Mirziyoyev signs 2027 tax law: simplified VAT, higher excise, new investor incentives",
+    "take": "The law signed on 29 December amends the Budget Code, Tax Code and state duties law. It creates a 6% simplified VAT regime for catering, retail and services. Excise rises from 1 April on cigarettes, vodka, beer and fuel. Investors get a 1% CIT rate for $50m+ urban projects and 10-year exemptions for strategic foreign investors. Consumer and property-holding businesses bear higher costs. The incentives help the pipeline for New Tashkent and large FDI projects.",
+    "also_ids": []
+   },
+   {
+    "id": "4284a0678c7d69b6",
+    "headline": "Uzbekistan plans $10.55bn oil refining and fuel investment by 2030",
+    "take": "Plans include doubling Bukhara refinery capacity to 1.1m tonnes a year within over $2bn of projects, and a $1.8bn Syrdarya project targeting 2m tonnes a year. They also cover modernisation and sustainable aviation fuel. Oil output fell 8% in 2025 to 655,700 tonnes, which explains the push. The pipeline opens EPC, equipment and financing opportunities, but the article gives no tender or financing timelines, so deal flow is still some way off.",
+    "also_ids": []
+   },
+   {
+    "id": "3b5b5fd5c4443f54",
+    "headline": "Property and land taxes rise from 1 January 2027",
+    "take": "Individual property tax rises from 0.36% to 0.38% of cadastral value for homes up to 200 sq m. Business-use and rented property is taxed at 1.5%. Organisation land tax rises in all Tashkent zones, for example to 338.1m soums per hectare in zone one. Commercial owners face a larger holding cost, which may weigh on yields and valuations. Individual entrepreneurs' non-residential property is exempt.",
+    "also_ids": []
+   },
+   {
+    "id": "905707fd48e40c14",
+    "headline": "Treasury AI system and Single Treasury Account rules tighten budget control",
+    "take": "Decree PQ-458 introduces Treasury AI software from 2027 to flag suspicious contracts and halt high-risk payments in real time. Budget organisations may not open bank accounts outside the Single Treasury Account from 1 January 2027. A register of public liabilities starts on 1 July 2027, and REPO auctions will use surplus treasury funds. Banks lose budget-organisation balances. State contractors face stricter, automated payment checks.",
+    "also_ids": []
+   },
+   {
+    "id": "cf03ac912f3aa1a3",
+    "headline": "January rules: instalment sellers under Central Bank oversight, lower customs rate",
+    "take": "Instalment-plan operators now come under Central Bank supervision, with a cap of 250 BRV (UZS 110m) per item and real estate excluded. This tightens the consumer credit market. The single customs payment for individuals' excess imports falls from 30% to 20%. The Pension Fund also moves services online.",
+    "also_ids": []
+   },
+   {
+    "id": "d49501bd32a57d6f",
+    "headline": "Zero import duties on staple goods extended to January 2028",
+    "take": "Decree UP-289 of 30 December extends zero duty on 36 categories of socially significant goods, including meat, dairy, flour, bread, fruit and bottled water, to 1 January 2028. It aims to contain prices and cushion inflation. This supports disinflation and eases pressure on the CBU, but local producers face continued import competition. The list can be changed on proposal.",
+    "also_ids": [
+     "d84bd5f0647d4ef6"
+    ]
+   },
+   {
+    "id": "1844489206a7d99b",
+    "headline": "Russia to cancel migrant patents for low declared income from 2027",
+    "take": "From 1 January 2027 Russia checks the official income of patent-holding labour migrants. Patents are cancelled if income is very low or absent, and income must cover the regional subsistence minimum per migrant and per child. Checks for Kyrgyz, Kazakh and Armenian citizens start 1 March 2027. Uzbek migrants are a key remittance source, so inflows and household consumption could weaken.",
+    "also_ids": []
+   },
+   {
+    "id": "427792f22a978336",
+    "headline": "Group-IB: AI agents accessed 37 Uzbek systems in October campaign",
+    "take": "An attacker tracked as CaravanCrawler scanned Uzbek infrastructure on 12-13 October 2026 and gained access to 37 government, financial, telecom and hosting systems. It used default passwords, leaked credentials and unauthenticated services, not unknown vulnerabilities. Uzbek authorities had not commented. Banks and fintechs should expect more pressure on security spending and standards.",
+    "also_ids": []
+   }
+  ],
+  "numbers": [
+   {
+    "figure": "$10.55bn",
+    "meaning": "Planned oil refining and fuel investment by 2030"
+   },
+   {
+    "figure": "$1.8bn",
+    "meaning": "Syrdarya refining project targeting 2m tonnes a year"
+   },
+   {
+    "figure": "-8%",
+    "meaning": "Oil output change in 2025, to 655,700 tonnes"
+   },
+   {
+    "figure": "1.5%",
+    "meaning": "New property tax rate on business-use and rented property"
+   },
+   {
+    "figure": "6%",
+    "meaning": "Simplified VAT rate for catering, retail and service firms"
+   },
+   {
+    "figure": "1%",
+    "meaning": "CIT rate for urban projects of $50m or more"
+   },
+   {
+    "figure": "30% to 20%",
+    "meaning": "Cut in customs payment on individuals' excess imports"
+   },
+   {
+    "figure": "2,347",
+    "meaning": "Management posts cut across state bodies"
+   }
+  ],
+  "watch": [
+   "Financing structure and tender timelines for Bukhara, Syrdarya and the sustainable aviation fuel project, and the Omsk-Bukhara pipeline.",
+   "Impact of the 1 April excise increases and new property taxes on January-April inflation and the CBU's next rate decision.",
+   "How banks adjust to losing budget organisation accounts to the Single Treasury Account.",
+   "Early Central Bank supervision of instalment-sale operators and any new licensing or register rules.",
+   "Effect of Russia's migrant patent income checks on Uzbek remittance flows through 2027."
+  ]
+ },
+ {
   "date": "2027-01-01",
   "label": "Fri 01 Jan 2027",
   "created": "2027-01-01T03:29:47Z",
